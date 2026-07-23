@@ -10,7 +10,7 @@ const webRoot = path.join(projectRoot, "web_app");
 const sourceRoot = path.join(webRoot, "assets", "images", "card_art");
 const outputRoot = path.join(webRoot, "assets", "images", "card_art_webp");
 const customWebCrops = {
-  "ADV-035": { aspectRatio: 16 / 9, gravity: "north" },
+  "ADV-035": { aspectRatio: 2.2, topRatio: 0.045 },
 };
 const collectionFiles = {
   adventurers: "adventurers.json",
@@ -133,11 +133,21 @@ function updateRecord(records, idKey, id, webArtPath, collectionName) {
   if (record) record.webArtPath = webArtPath;
 }
 
-function buildSharpPipeline(sharp, sourcePath, image, args) {
+async function buildSharpPipeline(sharp, sourcePath, image, args) {
   const customCrop = customWebCrops[image.cardId];
   const base = sharp(sourcePath).rotate();
   if (!customCrop) {
     return base.resize({ width: args.width, withoutEnlargement: true });
+  }
+  if (Number.isFinite(customCrop.topRatio)) {
+    const metadata = await sharp(sourcePath).metadata();
+    const cropWidth = metadata.width;
+    const cropHeight = Math.min(metadata.height, Math.round(cropWidth / customCrop.aspectRatio));
+    const maxTop = Math.max(0, metadata.height - cropHeight);
+    const top = Math.min(Math.round(metadata.height * customCrop.topRatio), maxTop);
+    return base
+      .extract({ left: 0, top, width: cropWidth, height: cropHeight })
+      .resize({ width: args.width, withoutEnlargement: true });
   }
   return base.resize({
     width: args.width,
@@ -220,7 +230,7 @@ async function main() {
       }
     }
 
-    await buildSharpPipeline(sharp, sourcePath, image, args)
+    await (await buildSharpPipeline(sharp, sourcePath, image, args))
       .webp({ quality: args.quality, effort: 5 })
       .toFile(outputPath);
     const outputStat = await fs.stat(outputPath);

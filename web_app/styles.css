@@ -590,6 +590,10 @@ select {
   object-fit: cover;
 }
 
+[data-id="ADV-035"] .boardArtImage {
+  object-position: center top;
+}
+
 .hasBoardArt .boardArtImage {
   display: block;
 }
