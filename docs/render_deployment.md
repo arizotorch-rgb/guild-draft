@@ -19,7 +19,7 @@ Render の Web Service を作成し、以下を設定する。
 | 項目 | 値 |
 | --- | --- |
 | Runtime | Node |
-| Build Command | `npm install` |
+| Build Command | `npm install --omit=dev` |
 | Start Command | `npm start` |
 | Health Check Path | `/healthz` |
 | Auto Deploy | `commit` |
@@ -57,6 +57,7 @@ Render の Web Service を作成し、以下を設定する。
 - 無料プランではスリープ復帰が発生する可能性がある。
 - 安定して遊ぶ日は、デプロイ更新をせず、同時に1つのサーバーで運用する。
 - 複数インスタンスへスケールしない。メモリ上のルームを共有できなくなるため。
+- WebP画像はリポジトリへ含める。Render上で画像変換は行わない。
 
 ## いずれ必要になったら検討するもの
 

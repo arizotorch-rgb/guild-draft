@@ -1,6 +1,9 @@
 ﻿# Changelog
 
 ## 2026-07-23
+- Webアプリ用の画像軽量化を追加。紙カード用PNGは `web_app/assets/images/card_art/` に残し、Web表示用WebPを `web_app/assets/images/card_art_webp/` に198枚生成。カードデータに `webArtPath` を追加し、アプリ表示はWebP優先・PNGフォールバックに変更。
+- 画像軽量化スクリプト `tools/generate_web_art.mjs` と運用メモ `docs/image_optimization.md` を追加。今回の変換ではカード画像が約531.67MBから約20.39MBになり、約511.28MB削減。
+- WebP配信用に `web_app/server.mjs` のMIME定義と静的アセットキャッシュを調整。Render本番では変換用依存を入れないようBuild Commandを `npm install --omit=dev` に変更。
 - 今後の最新版作業用フォルダとして `C:\Users\有地\Documents\Codex\ギルド運営ドラフト` を作成。Webアプリ、カードデータ、画像、Excel、仕様書、ツール、Render設定、変更履歴をコピーし、GitHub/Render公開用の独立リポジトリとして初期化。
 - Render移行前チェックリスト `docs/render_preflight_checklist.md` を追加。ローカル確認、Git push、Render設定、公開後の同期確認を順番に確認できるよう整理。
 - Render運用方針を身内向け1ゲーム完結・DBなし構成として整理。`docs/render_deployment.md` にメモリ保持で最終運用する理由、単一サーバー運用の注意点、DBが必要になる条件を追記し、Node 20指定用の `.node-version` を追加。

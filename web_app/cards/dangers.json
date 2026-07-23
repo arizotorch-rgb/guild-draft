@@ -16,7 +16,8 @@
       "artPath": "assets/images/card_art/dangers/DNG-001.png",
       "framePath": "assets/images/card_frames/danger_default.png",
       "renderedPath": "assets/images/card_rendered/dangers/DNG-001.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-001.webp"
     },
     {
       "cardType": "danger",
@@ -34,7 +35,8 @@
       "artPath": "assets/images/card_art/dangers/DNG-002.png",
       "framePath": "assets/images/card_frames/danger_default.png",
       "renderedPath": "assets/images/card_rendered/dangers/DNG-002.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-002.webp"
     },
     {
       "cardType": "danger",
@@ -52,7 +54,8 @@
       "artPath": "assets/images/card_art/dangers/DNG-003.png",
       "framePath": "assets/images/card_frames/danger_default.png",
       "renderedPath": "assets/images/card_rendered/dangers/DNG-003.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-003.webp"
     },
     {
       "cardType": "danger",
@@ -70,7 +73,8 @@
       "artPath": "assets/images/card_art/dangers/DNG-004.png",
       "framePath": "assets/images/card_frames/danger_default.png",
       "renderedPath": "assets/images/card_rendered/dangers/DNG-004.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-004.webp"
     },
     {
       "cardType": "danger",
@@ -88,7 +92,8 @@
       "artPath": "assets/images/card_art/dangers/DNG-005.png",
       "framePath": "assets/images/card_frames/danger_default.png",
       "renderedPath": "assets/images/card_rendered/dangers/DNG-005.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-005.webp"
     },
     {
       "cardType": "danger",
@@ -106,7 +111,8 @@
       "artPath": "assets/images/card_art/dangers/DNG-006.png",
       "framePath": "assets/images/card_frames/danger_default.png",
       "renderedPath": "assets/images/card_rendered/dangers/DNG-006.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-006.webp"
     },
     {
       "cardType": "danger",
@@ -124,7 +130,8 @@
       "artPath": "assets/images/card_art/dangers/DNG-007.png",
       "framePath": "assets/images/card_frames/danger_default.png",
       "renderedPath": "assets/images/card_rendered/dangers/DNG-007.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-007.webp"
     },
     {
       "cardType": "danger",
@@ -142,7 +149,8 @@
       "artPath": "assets/images/card_art/dangers/DNG-008.png",
       "framePath": "assets/images/card_frames/danger_default.png",
       "renderedPath": "assets/images/card_rendered/dangers/DNG-008.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-008.webp"
     },
     {
       "cardType": "danger",
@@ -160,7 +168,8 @@
       "artPath": "assets/images/card_art/dangers/DNG-009.png",
       "framePath": "assets/images/card_frames/danger_default.png",
       "renderedPath": "assets/images/card_rendered/dangers/DNG-009.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-009.webp"
     },
     {
       "cardType": "danger",
@@ -178,7 +187,8 @@
       "artPath": "assets/images/card_art/dangers/DNG-010.png",
       "framePath": "assets/images/card_frames/danger_default.png",
       "renderedPath": "assets/images/card_rendered/dangers/DNG-010.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-010.webp"
     },
     {
       "cardType": "danger",
@@ -196,7 +206,8 @@
       "artPath": "assets/images/card_art/dangers/DNG-011.png",
       "framePath": "assets/images/card_frames/danger_default.png",
       "renderedPath": "assets/images/card_rendered/dangers/DNG-011.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-011.webp"
     },
     {
       "cardType": "danger",
@@ -214,7 +225,8 @@
       "artPath": "assets/images/card_art/dangers/DNG-012.png",
       "framePath": "assets/images/card_frames/danger_default.png",
       "renderedPath": "assets/images/card_rendered/dangers/DNG-012.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-012.webp"
     },
     {
       "cardType": "danger",
@@ -232,7 +244,8 @@
       "artPath": "assets/images/card_art/dangers/DNG-013.png",
       "framePath": "assets/images/card_frames/danger_default.png",
       "renderedPath": "assets/images/card_rendered/dangers/DNG-013.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-013.webp"
     },
     {
       "cardType": "danger",
@@ -250,7 +263,8 @@
       "artPath": "assets/images/card_art/dangers/DNG-014.png",
       "framePath": "assets/images/card_frames/danger_default.png",
       "renderedPath": "assets/images/card_rendered/dangers/DNG-014.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-014.webp"
     },
     {
       "cardType": "danger",
@@ -268,7 +282,8 @@
       "artPath": "assets/images/card_art/dangers/DNG-015.png",
       "framePath": "assets/images/card_frames/danger_default.png",
       "renderedPath": "assets/images/card_rendered/dangers/DNG-015.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-015.webp"
     },
     {
       "cardType": "danger",
@@ -286,7 +301,8 @@
       "artPath": "assets/images/card_art/dangers/DNG-016.png",
       "framePath": "assets/images/card_frames/danger_default.png",
       "renderedPath": "assets/images/card_rendered/dangers/DNG-016.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-016.webp"
     },
     {
       "cardType": "danger",
@@ -304,7 +320,8 @@
       "artPath": "assets/images/card_art/dangers/DNG-017.png",
       "framePath": "assets/images/card_frames/danger_default.png",
       "renderedPath": "assets/images/card_rendered/dangers/DNG-017.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-017.webp"
     },
     {
       "cardType": "danger",
@@ -322,7 +339,8 @@
       "artPath": "assets/images/card_art/dangers/DNG-018.png",
       "framePath": "assets/images/card_frames/danger_default.png",
       "renderedPath": "assets/images/card_rendered/dangers/DNG-018.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-018.webp"
     },
     {
       "cardType": "danger",
@@ -340,7 +358,8 @@
       "artPath": "assets/images/card_art/dangers/DNG-019.png",
       "framePath": "assets/images/card_frames/danger_default.png",
       "renderedPath": "assets/images/card_rendered/dangers/DNG-019.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-019.webp"
     },
     {
       "cardType": "danger",
@@ -358,7 +377,8 @@
       "artPath": "assets/images/card_art/dangers/DNG-020.png",
       "framePath": "assets/images/card_frames/danger_default.png",
       "renderedPath": "assets/images/card_rendered/dangers/DNG-020.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-020.webp"
     },
     {
       "cardType": "danger",
@@ -376,7 +396,8 @@
       "artPath": "assets/images/card_art/dangers/DNG-021.png",
       "framePath": "assets/images/card_frames/danger_default.png",
       "renderedPath": "assets/images/card_rendered/dangers/DNG-021.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-021.webp"
     },
     {
       "cardType": "danger",
@@ -394,7 +415,8 @@
       "artPath": "assets/images/card_art/dangers/DNG-022.png",
       "framePath": "assets/images/card_frames/danger_default.png",
       "renderedPath": "assets/images/card_rendered/dangers/DNG-022.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-022.webp"
     },
     {
       "cardType": "danger",
@@ -412,7 +434,8 @@
       "artPath": "assets/images/card_art/dangers/DNG-023.png",
       "framePath": "assets/images/card_frames/danger_default.png",
       "renderedPath": "assets/images/card_rendered/dangers/DNG-023.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-023.webp"
     },
     {
       "cardType": "danger",
@@ -430,7 +453,8 @@
       "artPath": "assets/images/card_art/dangers/DNG-024.png",
       "framePath": "assets/images/card_frames/danger_default.png",
       "renderedPath": "assets/images/card_rendered/dangers/DNG-024.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-024.webp"
     },
     {
       "cardType": "danger",
@@ -448,7 +472,8 @@
       "artPath": "assets/images/card_art/dangers/DNG-025.png",
       "framePath": "assets/images/card_frames/danger_default.png",
       "renderedPath": "assets/images/card_rendered/dangers/DNG-025.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-025.webp"
     },
     {
       "cardType": "danger",
@@ -466,7 +491,8 @@
       "artPath": "assets/images/card_art/dangers/DNG-026.png",
       "framePath": "assets/images/card_frames/danger_default.png",
       "renderedPath": "assets/images/card_rendered/dangers/DNG-026.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-026.webp"
     },
     {
       "cardType": "danger",
@@ -484,7 +510,8 @@
       "artPath": "assets/images/card_art/dangers/DNG-027.png",
       "framePath": "assets/images/card_frames/danger_default.png",
       "renderedPath": "assets/images/card_rendered/dangers/DNG-027.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-027.webp"
     },
     {
       "cardType": "danger",
@@ -502,7 +529,8 @@
       "artPath": "assets/images/card_art/dangers/DNG-028.png",
       "framePath": "assets/images/card_frames/danger_default.png",
       "renderedPath": "assets/images/card_rendered/dangers/DNG-028.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-028.webp"
     },
     {
       "cardType": "danger",
@@ -520,7 +548,8 @@
       "artPath": "assets/images/card_art/dangers/DNG-029.png",
       "framePath": "assets/images/card_frames/danger_default.png",
       "renderedPath": "assets/images/card_rendered/dangers/DNG-029.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-029.webp"
     },
     {
       "cardType": "danger",
@@ -538,7 +567,8 @@
       "artPath": "assets/images/card_art/dangers/DNG-030.png",
       "framePath": "assets/images/card_frames/danger_default.png",
       "renderedPath": "assets/images/card_rendered/dangers/DNG-030.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-030.webp"
     },
     {
       "cardType": "danger",
@@ -556,7 +586,8 @@
       "artPath": "assets/images/card_art/dangers/DNG-031.png",
       "framePath": "assets/images/card_frames/danger_default.png",
       "renderedPath": "assets/images/card_rendered/dangers/DNG-031.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-031.webp"
     },
     {
       "cardType": "danger",
@@ -574,7 +605,8 @@
       "artPath": "assets/images/card_art/dangers/DNG-032.png",
       "framePath": "assets/images/card_frames/danger_default.png",
       "renderedPath": "assets/images/card_rendered/dangers/DNG-032.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-032.webp"
     },
     {
       "cardType": "danger",
@@ -592,7 +624,8 @@
       "artPath": "assets/images/card_art/dangers/DNG-033.png",
       "framePath": "assets/images/card_frames/danger_default.png",
       "renderedPath": "assets/images/card_rendered/dangers/DNG-033.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-033.webp"
     },
     {
       "cardType": "danger",
@@ -610,7 +643,8 @@
       "artPath": "assets/images/card_art/dangers/DNG-034.png",
       "framePath": "assets/images/card_frames/danger_default.png",
       "renderedPath": "assets/images/card_rendered/dangers/DNG-034.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-034.webp"
     },
     {
       "cardType": "danger",
@@ -628,7 +662,8 @@
       "artPath": "assets/images/card_art/dangers/DNG-035.png",
       "framePath": "assets/images/card_frames/danger_default.png",
       "renderedPath": "assets/images/card_rendered/dangers/DNG-035.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-035.webp"
     },
     {
       "cardType": "danger",
@@ -646,7 +681,8 @@
       "artPath": "assets/images/card_art/dangers/DNG-036.png",
       "framePath": "assets/images/card_frames/danger_default.png",
       "renderedPath": "assets/images/card_rendered/dangers/DNG-036.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-036.webp"
     },
     {
       "cardType": "danger",
@@ -664,7 +700,8 @@
       "artPath": "assets/images/card_art/dangers/DNG-037.png",
       "framePath": "assets/images/card_frames/danger_default.png",
       "renderedPath": "assets/images/card_rendered/dangers/DNG-037.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-037.webp"
     },
     {
       "cardType": "danger",
@@ -682,7 +719,8 @@
       "artPath": "assets/images/card_art/dangers/DNG-038.png",
       "framePath": "assets/images/card_frames/danger_default.png",
       "renderedPath": "assets/images/card_rendered/dangers/DNG-038.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-038.webp"
     },
     {
       "cardType": "danger",
@@ -700,7 +738,8 @@
       "artPath": "assets/images/card_art/dangers/DNG-039.png",
       "framePath": "assets/images/card_frames/danger_default.png",
       "renderedPath": "assets/images/card_rendered/dangers/DNG-039.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-039.webp"
     },
     {
       "cardType": "danger",
@@ -718,7 +757,8 @@
       "artPath": "assets/images/card_art/dangers/DNG-040.png",
       "framePath": "assets/images/card_frames/danger_default.png",
       "renderedPath": "assets/images/card_rendered/dangers/DNG-040.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-040.webp"
     },
     {
       "cardType": "danger",
@@ -736,7 +776,8 @@
       "artPath": "assets/images/card_art/dangers/DNG-041.png",
       "framePath": "assets/images/card_frames/danger_default.png",
       "renderedPath": "assets/images/card_rendered/dangers/DNG-041.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-041.webp"
     },
     {
       "cardType": "danger",
@@ -754,7 +795,8 @@
       "artPath": "assets/images/card_art/dangers/DNG-042.png",
       "framePath": "assets/images/card_frames/danger_default.png",
       "renderedPath": "assets/images/card_rendered/dangers/DNG-042.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-042.webp"
     },
     {
       "cardType": "danger",
@@ -772,7 +814,8 @@
       "artPath": "assets/images/card_art/dangers/DNG-043.png",
       "framePath": "assets/images/card_frames/danger_default.png",
       "renderedPath": "assets/images/card_rendered/dangers/DNG-043.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-043.webp"
     },
     {
       "cardType": "danger",
@@ -790,7 +833,8 @@
       "artPath": "assets/images/card_art/dangers/DNG-044.png",
       "framePath": "assets/images/card_frames/danger_default.png",
       "renderedPath": "assets/images/card_rendered/dangers/DNG-044.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-044.webp"
     },
     {
       "cardType": "danger",
@@ -808,7 +852,8 @@
       "artPath": "assets/images/card_art/dangers/DNG-045.png",
       "framePath": "assets/images/card_frames/danger_default.png",
       "renderedPath": "assets/images/card_rendered/dangers/DNG-045.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-045.webp"
     },
     {
       "cardType": "danger",
@@ -826,7 +871,8 @@
       "artPath": "assets/images/card_art/dangers/DNG-046.png",
       "framePath": "assets/images/card_frames/danger_default.png",
       "renderedPath": "assets/images/card_rendered/dangers/DNG-046.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-046.webp"
     },
     {
       "cardType": "danger",
@@ -844,7 +890,8 @@
       "artPath": "assets/images/card_art/dangers/DNG-047.png",
       "framePath": "assets/images/card_frames/danger_default.png",
       "renderedPath": "assets/images/card_rendered/dangers/DNG-047.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-047.webp"
     },
     {
       "cardType": "danger",
@@ -862,7 +909,8 @@
       "artPath": "assets/images/card_art/dangers/DNG-048.png",
       "framePath": "assets/images/card_frames/danger_default.png",
       "renderedPath": "assets/images/card_rendered/dangers/DNG-048.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-048.webp"
     },
     {
       "cardType": "danger",
@@ -880,7 +928,8 @@
       "artPath": "assets/images/card_art/dangers/DNG-049.png",
       "framePath": "assets/images/card_frames/danger_default.png",
       "renderedPath": "assets/images/card_rendered/dangers/DNG-049.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-049.webp"
     },
     {
       "cardType": "danger",
@@ -898,7 +947,8 @@
       "artPath": "assets/images/card_art/dangers/DNG-050.png",
       "framePath": "assets/images/card_frames/danger_default.png",
       "renderedPath": "assets/images/card_rendered/dangers/DNG-050.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-050.webp"
     },
     {
       "cardType": "danger",
@@ -916,7 +966,8 @@
       "artPath": "assets/images/card_art/dangers/DNG-051.png",
       "framePath": "assets/images/card_frames/danger_default.png",
       "renderedPath": "assets/images/card_rendered/dangers/DNG-051.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-051.webp"
     },
     {
       "cardType": "danger",
@@ -934,7 +985,8 @@
       "artPath": "assets/images/card_art/dangers/DNG-052.png",
       "framePath": "assets/images/card_frames/danger_default.png",
       "renderedPath": "assets/images/card_rendered/dangers/DNG-052.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-052.webp"
     }
   ],
   "count": 52

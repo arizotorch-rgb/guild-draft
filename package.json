@@ -5,9 +5,13 @@
   "type": "module",
   "scripts": {
     "start": "node web_app/server.mjs",
-    "check": "node --check web_app/app.js && node --check web_app/server.mjs"
+    "check": "node --check web_app/app.js && node --check web_app/server.mjs && node --check tools/generate_web_art.mjs",
+    "optimize:images": "node tools/generate_web_art.mjs"
   },
   "engines": {
     "node": ">=20"
+  },
+  "devDependencies": {
+    "sharp": "^0.34.5"
   }
 }

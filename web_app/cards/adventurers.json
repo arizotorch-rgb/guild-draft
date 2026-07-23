@@ -41,7 +41,8 @@
     "adventurerFormationAutomationCondition": "なし",
     "adventurerFormationImplementationStatus": "対象外",
     "adventurerFormationAutomationConfidence": "高",
-    "adventurerFormationAutomationNote": "隊列効果なし。"
+    "adventurerFormationAutomationNote": "隊列効果なし。",
+    "webArtPath": "assets/images/card_art_webp/adventurers/ADV-001.webp"
   },
   {
     "cardType": "adventurer",
@@ -85,7 +86,8 @@
     "adventurerFormationAutomationCondition": "なし",
     "adventurerFormationImplementationStatus": "対象外",
     "adventurerFormationAutomationConfidence": "高",
-    "adventurerFormationAutomationNote": "隊列効果なし。"
+    "adventurerFormationAutomationNote": "隊列効果なし。",
+    "webArtPath": "assets/images/card_art_webp/adventurers/ADV-004.webp"
   },
   {
     "cardType": "adventurer",
@@ -129,7 +131,8 @@
     "adventurerFormationAutomationCondition": "護衛 / カード本文参照",
     "adventurerFormationImplementationStatus": "部分実装済み",
     "adventurerFormationAutomationConfidence": "高",
-    "adventurerFormationAutomationNote": "危険カードの対象確定時に選択UIを出し、対象変更や代替離脱を処理する。"
+    "adventurerFormationAutomationNote": "危険カードの対象確定時に選択UIを出し、対象変更や代替離脱を処理する。",
+    "webArtPath": "assets/images/card_art_webp/adventurers/ADV-006.webp"
   },
   {
     "cardType": "adventurer",
@@ -173,7 +176,8 @@
     "adventurerFormationAutomationCondition": "殿特性 / 最後尾",
     "adventurerFormationImplementationStatus": "要フラグ追加",
     "adventurerFormationAutomationConfidence": "高",
-    "adventurerFormationAutomationNote": "隊列参加中の防御フラグとして保持し、危険カード処理時に参照する。"
+    "adventurerFormationAutomationNote": "隊列参加中の防御フラグとして保持し、危険カード処理時に参照する。",
+    "webArtPath": "assets/images/card_art_webp/adventurers/ADV-007.webp"
   },
   {
     "cardType": "adventurer",
@@ -217,7 +221,8 @@
     "adventurerFormationAutomationCondition": "なし",
     "adventurerFormationImplementationStatus": "対象外",
     "adventurerFormationAutomationConfidence": "高",
-    "adventurerFormationAutomationNote": "隊列効果なし。"
+    "adventurerFormationAutomationNote": "隊列効果なし。",
+    "webArtPath": "assets/images/card_art_webp/adventurers/ADV-008.webp"
   },
   {
     "cardType": "adventurer",
@@ -261,7 +266,8 @@
     "adventurerFormationAutomationCondition": "遊撃 / 隊列内",
     "adventurerFormationImplementationStatus": "部分実装済み",
     "adventurerFormationAutomationConfidence": "高",
-    "adventurerFormationAutomationNote": "危険カードの対象確定時に選択UIを出し、対象変更や代替離脱を処理する。"
+    "adventurerFormationAutomationNote": "危険カードの対象確定時に選択UIを出し、対象変更や代替離脱を処理する。",
+    "webArtPath": "assets/images/card_art_webp/adventurers/ADV-016.webp"
   },
   {
     "cardType": "adventurer",
@@ -305,7 +311,8 @@
     "adventurerFormationAutomationCondition": "護衛 / カード本文参照",
     "adventurerFormationImplementationStatus": "要フラグ追加",
     "adventurerFormationAutomationConfidence": "高",
-    "adventurerFormationAutomationNote": "隊列参加中の防御フラグとして保持し、危険カード処理時に参照する。"
+    "adventurerFormationAutomationNote": "隊列参加中の防御フラグとして保持し、危険カード処理時に参照する。",
+    "webArtPath": "assets/images/card_art_webp/adventurers/ADV-017.webp"
   },
   {
     "cardType": "adventurer",
@@ -349,7 +356,8 @@
     "adventurerFormationAutomationCondition": "遊撃 / 隊列内",
     "adventurerFormationImplementationStatus": "要フラグ追加",
     "adventurerFormationAutomationConfidence": "高",
-    "adventurerFormationAutomationNote": "クエスト成功/失敗/終了時に発火するafterQuest系フラグとして保持する。"
+    "adventurerFormationAutomationNote": "クエスト成功/失敗/終了時に発火するafterQuest系フラグとして保持する。",
+    "webArtPath": "assets/images/card_art_webp/adventurers/ADV-020.webp"
   },
   {
     "cardType": "adventurer",
@@ -393,7 +401,8 @@
     "adventurerFormationAutomationCondition": "なし",
     "adventurerFormationImplementationStatus": "対象外",
     "adventurerFormationAutomationConfidence": "高",
-    "adventurerFormationAutomationNote": "隊列効果なし。"
+    "adventurerFormationAutomationNote": "隊列効果なし。",
+    "webArtPath": "assets/images/card_art_webp/adventurers/ADV-021.webp"
   },
   {
     "cardType": "adventurer",
@@ -437,7 +446,8 @@
     "adventurerFormationAutomationCondition": "殿特性 / 最後尾",
     "adventurerFormationImplementationStatus": "要フラグ追加",
     "adventurerFormationAutomationConfidence": "高",
-    "adventurerFormationAutomationNote": "隊列参加中の防御フラグとして保持し、危険カード処理時に参照する。"
+    "adventurerFormationAutomationNote": "隊列参加中の防御フラグとして保持し、危険カード処理時に参照する。",
+    "webArtPath": "assets/images/card_art_webp/adventurers/ADV-025.webp"
   },
   {
     "cardType": "adventurer",
@@ -481,7 +491,8 @@
     "adventurerFormationAutomationCondition": "遊撃 / 隊列内",
     "adventurerFormationImplementationStatus": "要フラグ追加",
     "adventurerFormationAutomationConfidence": "高",
-    "adventurerFormationAutomationNote": "クエスト成功/失敗/終了時に発火するafterQuest系フラグとして保持する。"
+    "adventurerFormationAutomationNote": "クエスト成功/失敗/終了時に発火するafterQuest系フラグとして保持する。",
+    "webArtPath": "assets/images/card_art_webp/adventurers/ADV-005.webp"
   },
   {
     "cardType": "adventurer",
@@ -525,7 +536,8 @@
     "adventurerFormationAutomationCondition": "遊撃 / 隊列内",
     "adventurerFormationImplementationStatus": "部分実装済み",
     "adventurerFormationAutomationConfidence": "高",
-    "adventurerFormationAutomationNote": "危険カードの対象確定時に選択UIを出し、対象変更や代替離脱を処理する。"
+    "adventurerFormationAutomationNote": "危険カードの対象確定時に選択UIを出し、対象変更や代替離脱を処理する。",
+    "webArtPath": "assets/images/card_art_webp/adventurers/ADV-009.webp"
   },
   {
     "cardType": "adventurer",
@@ -569,7 +581,8 @@
     "adventurerFormationAutomationCondition": "なし",
     "adventurerFormationImplementationStatus": "対象外",
     "adventurerFormationAutomationConfidence": "高",
-    "adventurerFormationAutomationNote": "隊列効果なし。"
+    "adventurerFormationAutomationNote": "隊列効果なし。",
+    "webArtPath": "assets/images/card_art_webp/adventurers/ADV-010.webp"
   },
   {
     "cardType": "adventurer",
@@ -613,7 +626,8 @@
     "adventurerFormationAutomationCondition": "なし",
     "adventurerFormationImplementationStatus": "対象外",
     "adventurerFormationAutomationConfidence": "高",
-    "adventurerFormationAutomationNote": "隊列効果なし。"
+    "adventurerFormationAutomationNote": "隊列効果なし。",
+    "webArtPath": "assets/images/card_art_webp/adventurers/ADV-018.webp"
   },
   {
     "cardType": "adventurer",
@@ -657,7 +671,8 @@
     "adventurerFormationAutomationCondition": "護衛 / カード本文参照",
     "adventurerFormationImplementationStatus": "要フラグ追加",
     "adventurerFormationAutomationConfidence": "高",
-    "adventurerFormationAutomationNote": "隊列参加中の防御フラグとして保持し、危険カード処理時に参照する。"
+    "adventurerFormationAutomationNote": "隊列参加中の防御フラグとして保持し、危険カード処理時に参照する。",
+    "webArtPath": "assets/images/card_art_webp/adventurers/ADV-019.webp"
   },
   {
     "cardType": "adventurer",
@@ -701,7 +716,8 @@
     "adventurerFormationAutomationCondition": "殿特性 / 最後尾",
     "adventurerFormationImplementationStatus": "要フラグ追加",
     "adventurerFormationAutomationConfidence": "高",
-    "adventurerFormationAutomationNote": "隊列参加中の防御フラグとして保持し、危険カード処理時に参照する。"
+    "adventurerFormationAutomationNote": "隊列参加中の防御フラグとして保持し、危険カード処理時に参照する。",
+    "webArtPath": "assets/images/card_art_webp/adventurers/ADV-022.webp"
   },
   {
     "cardType": "adventurer",
@@ -745,7 +761,8 @@
     "adventurerFormationAutomationCondition": "なし",
     "adventurerFormationImplementationStatus": "対象外",
     "adventurerFormationAutomationConfidence": "高",
-    "adventurerFormationAutomationNote": "隊列効果なし。"
+    "adventurerFormationAutomationNote": "隊列効果なし。",
+    "webArtPath": "assets/images/card_art_webp/adventurers/ADV-024.webp"
   },
   {
     "cardType": "adventurer",
@@ -789,7 +806,8 @@
     "adventurerFormationAutomationCondition": "先頭特性 / 先頭",
     "adventurerFormationImplementationStatus": "部分実装済み",
     "adventurerFormationAutomationConfidence": "高",
-    "adventurerFormationAutomationNote": "危険カードの対象確定時に選択UIを出し、対象変更や代替離脱を処理する。"
+    "adventurerFormationAutomationNote": "危険カードの対象確定時に選択UIを出し、対象変更や代替離脱を処理する。",
+    "webArtPath": "assets/images/card_art_webp/adventurers/ADV-003.webp"
   },
   {
     "cardType": "adventurer",
@@ -833,7 +851,8 @@
     "adventurerFormationAutomationCondition": "先頭特性 / 先頭",
     "adventurerFormationImplementationStatus": "部分実装済み",
     "adventurerFormationAutomationConfidence": "高",
-    "adventurerFormationAutomationNote": "危険カードの対象確定時に選択UIを出し、対象変更や代替離脱を処理する。"
+    "adventurerFormationAutomationNote": "危険カードの対象確定時に選択UIを出し、対象変更や代替離脱を処理する。",
+    "webArtPath": "assets/images/card_art_webp/adventurers/ADV-023.webp"
   },
   {
     "cardType": "adventurer",
@@ -877,7 +896,8 @@
     "adventurerFormationAutomationCondition": "遊撃 / 隊列内",
     "adventurerFormationImplementationStatus": "部分実装済み",
     "adventurerFormationAutomationConfidence": "高",
-    "adventurerFormationAutomationNote": "危険カードの対象確定時に選択UIを出し、対象変更や代替離脱を処理する。"
+    "adventurerFormationAutomationNote": "危険カードの対象確定時に選択UIを出し、対象変更や代替離脱を処理する。",
+    "webArtPath": "assets/images/card_art_webp/adventurers/ADV-011.webp"
   },
   {
     "cardType": "adventurer",
@@ -921,7 +941,8 @@
     "adventurerFormationAutomationCondition": "護衛 / カード本文参照",
     "adventurerFormationImplementationStatus": "要フラグ追加",
     "adventurerFormationAutomationConfidence": "高",
-    "adventurerFormationAutomationNote": "隊列参加中の防御フラグとして保持し、危険カード処理時に参照する。"
+    "adventurerFormationAutomationNote": "隊列参加中の防御フラグとして保持し、危険カード処理時に参照する。",
+    "webArtPath": "assets/images/card_art_webp/adventurers/ADV-013.webp"
   },
   {
     "cardType": "adventurer",
@@ -965,7 +986,8 @@
     "adventurerFormationAutomationCondition": "支援 / カード本文参照",
     "adventurerFormationImplementationStatus": "要フラグ追加",
     "adventurerFormationAutomationConfidence": "高",
-    "adventurerFormationAutomationNote": "隊列参加中の防御フラグとして保持し、危険カード処理時に参照する。"
+    "adventurerFormationAutomationNote": "隊列参加中の防御フラグとして保持し、危険カード処理時に参照する。",
+    "webArtPath": "assets/images/card_art_webp/adventurers/ADV-014.webp"
   },
   {
     "cardType": "adventurer",
@@ -1009,7 +1031,8 @@
     "adventurerFormationAutomationCondition": "支援 / カード本文参照",
     "adventurerFormationImplementationStatus": "要フラグ追加",
     "adventurerFormationAutomationConfidence": "高",
-    "adventurerFormationAutomationNote": "隊列参加中の防御フラグとして保持し、危険カード処理時に参照する。"
+    "adventurerFormationAutomationNote": "隊列参加中の防御フラグとして保持し、危険カード処理時に参照する。",
+    "webArtPath": "assets/images/card_art_webp/adventurers/ADV-026.webp"
   },
   {
     "cardType": "adventurer",
@@ -1053,7 +1076,8 @@
     "adventurerFormationAutomationCondition": "先頭特性 / 先頭",
     "adventurerFormationImplementationStatus": "要フラグ追加",
     "adventurerFormationAutomationConfidence": "高",
-    "adventurerFormationAutomationNote": "隊列参加中の防御フラグとして保持し、危険カード処理時に参照する。"
+    "adventurerFormationAutomationNote": "隊列参加中の防御フラグとして保持し、危険カード処理時に参照する。",
+    "webArtPath": "assets/images/card_art_webp/adventurers/ADV-027.webp"
   },
   {
     "cardType": "adventurer",
@@ -1097,7 +1121,8 @@
     "adventurerFormationAutomationCondition": "なし",
     "adventurerFormationImplementationStatus": "対象外",
     "adventurerFormationAutomationConfidence": "高",
-    "adventurerFormationAutomationNote": "隊列効果なし。"
+    "adventurerFormationAutomationNote": "隊列効果なし。",
+    "webArtPath": "assets/images/card_art_webp/adventurers/ADV-028.webp"
   },
   {
     "cardType": "adventurer",
@@ -1141,7 +1166,8 @@
     "adventurerFormationAutomationCondition": "遊撃 / 隊列内",
     "adventurerFormationImplementationStatus": "実装済み",
     "adventurerFormationAutomationConfidence": "高",
-    "adventurerFormationAutomationNote": "危険カードによる離脱/除外後に山札を1枚公開し、冒険者なら手札に加えて元位置へ参加。冒険者以外は捨て札。"
+    "adventurerFormationAutomationNote": "危険カードによる離脱/除外後に山札を1枚公開し、冒険者なら手札に加えて元位置へ参加。冒険者以外は捨て札。",
+    "webArtPath": "assets/images/card_art_webp/adventurers/ADV-031.webp"
   },
   {
     "cardType": "adventurer",
@@ -1185,7 +1211,8 @@
     "adventurerFormationAutomationCondition": "殿特性 / 最後尾",
     "adventurerFormationImplementationStatus": "実装済み",
     "adventurerFormationAutomationConfidence": "高",
-    "adventurerFormationAutomationNote": "危険カードを引く直前、最後尾にいる場合に危険カード山札の一番上を確認し、上か下へ戻してから危険カードを引く。"
+    "adventurerFormationAutomationNote": "危険カードを引く直前、最後尾にいる場合に危険カード山札の一番上を確認し、上か下へ戻してから危険カードを引く。",
+    "webArtPath": "assets/images/card_art_webp/adventurers/ADV-012.webp"
   },
   {
     "cardType": "adventurer",
@@ -1229,7 +1256,8 @@
     "adventurerFormationAutomationCondition": "支援 / カード本文参照",
     "adventurerFormationImplementationStatus": "実装済み",
     "adventurerFormationAutomationConfidence": "高",
-    "adventurerFormationAutomationNote": "隊列にいる場合、危険カード公開後かつ効果発動前に確認し、任意で1枚引き直す。クエスト中1回のみ。"
+    "adventurerFormationAutomationNote": "隊列にいる場合、危険カード公開後かつ効果発動前に確認し、任意で1枚引き直す。クエスト中1回のみ。",
+    "webArtPath": "assets/images/card_art_webp/adventurers/ADV-029.webp"
   },
   {
     "cardType": "adventurer",
@@ -1273,7 +1301,8 @@
     "adventurerFormationAutomationCondition": "なし",
     "adventurerFormationImplementationStatus": "対象外",
     "adventurerFormationAutomationConfidence": "高",
-    "adventurerFormationAutomationNote": "隊列効果なし。"
+    "adventurerFormationAutomationNote": "隊列効果なし。",
+    "webArtPath": "assets/images/card_art_webp/adventurers/ADV-030.webp"
   },
   {
     "cardType": "adventurer",
@@ -1317,7 +1346,8 @@
     "adventurerFormationAutomationCondition": "殿特性 / 最後尾",
     "adventurerFormationImplementationStatus": "実装済み",
     "adventurerFormationAutomationConfidence": "高",
-    "adventurerFormationAutomationNote": "クエスト成功時に次手札補正としてnextHandSize=6を設定する。"
+    "adventurerFormationAutomationNote": "クエスト成功時に次手札補正としてnextHandSize=6を設定する。",
+    "webArtPath": "assets/images/card_art_webp/adventurers/ADV-037.webp"
   },
   {
     "cardType": "adventurer",
@@ -1361,7 +1391,8 @@
     "adventurerFormationAutomationCondition": "支援 / カード本文参照",
     "adventurerFormationImplementationStatus": "要フラグ追加",
     "adventurerFormationAutomationConfidence": "高",
-    "adventurerFormationAutomationNote": "クエスト危険カード枚数計算または危険公開前処理で参照する。"
+    "adventurerFormationAutomationNote": "クエスト危険カード枚数計算または危険公開前処理で参照する。",
+    "webArtPath": "assets/images/card_art_webp/adventurers/ADV-032.webp"
   },
   {
     "cardType": "adventurer",
@@ -1405,7 +1436,8 @@
     "adventurerFormationAutomationCondition": "支援 / カード本文参照",
     "adventurerFormationImplementationStatus": "実装済み",
     "adventurerFormationAutomationConfidence": "高",
-    "adventurerFormationAutomationNote": "未公開クエスト失敗時のみ公開を保留し、使用時に公開せず未公開クエスト山札の一番下へ戻す。"
+    "adventurerFormationAutomationNote": "未公開クエスト失敗時のみ公開を保留し、使用時に公開せず未公開クエスト山札の一番下へ戻す。",
+    "webArtPath": "assets/images/card_art_webp/adventurers/ADV-033.webp"
   },
   {
     "cardType": "adventurer",
@@ -1449,7 +1481,8 @@
     "adventurerFormationAutomationCondition": "遊撃 / 隊列内",
     "adventurerFormationImplementationStatus": "実装済み",
     "adventurerFormationAutomationConfidence": "高",
-    "adventurerFormationAutomationNote": "危険カードで自身が離脱/除外対象になった時に割り込み確認。使用後はクエスト中、危険カードによるパーティの離脱/除外を自動無効化。"
+    "adventurerFormationAutomationNote": "危険カードで自身が離脱/除外対象になった時に割り込み確認。使用後はクエスト中、危険カードによるパーティの離脱/除外を自動無効化。",
+    "webArtPath": "assets/images/card_art_webp/adventurers/ADV-038.webp"
   },
   {
     "cardType": "adventurer",
@@ -1495,7 +1528,8 @@
     "adventurerFormationAutomationConfidence": "高",
     "adventurerFormationAutomationNote": "未公開クエスト挑戦開始時、隊列にいる場合に危険カード枚数を2枚減らす。",
     "adventurerFormationStateType": "継続",
-    "adventurerFormationStateNote": "未公開クエスト挑戦時の危険カード枚数補正として結果に保持。"
+    "adventurerFormationStateNote": "未公開クエスト挑戦時の危険カード枚数補正として結果に保持。",
+    "webArtPath": "assets/images/card_art_webp/adventurers/ADV-015.webp"
   },
   {
     "cardType": "adventurer",
@@ -1539,7 +1573,8 @@
     "adventurerFormationAutomationCondition": "先頭特性 / 先頭",
     "adventurerFormationImplementationStatus": "要フラグ追加",
     "adventurerFormationAutomationConfidence": "高",
-    "adventurerFormationAutomationNote": "隊列参加中の防御フラグとして保持し、危険カード処理時に参照する。"
+    "adventurerFormationAutomationNote": "隊列参加中の防御フラグとして保持し、危険カード処理時に参照する。",
+    "webArtPath": "assets/images/card_art_webp/adventurers/ADV-034.webp"
   },
   {
     "cardType": "adventurer",
@@ -1583,7 +1618,8 @@
     "adventurerFormationAutomationCondition": "先頭特性 / 先頭",
     "adventurerFormationImplementationStatus": "要フラグ追加",
     "adventurerFormationAutomationConfidence": "高",
-    "adventurerFormationAutomationNote": "隊列参加中の防御フラグとして保持し、危険カード処理時に参照する。"
+    "adventurerFormationAutomationNote": "隊列参加中の防御フラグとして保持し、危険カード処理時に参照する。",
+    "webArtPath": "assets/images/card_art_webp/adventurers/ADV-036.webp"
   },
   {
     "cardType": "adventurer",
@@ -1627,7 +1663,8 @@
     "adventurerFormationAutomationCondition": "支援 / カード本文参照",
     "adventurerFormationImplementationStatus": "要フラグ追加",
     "adventurerFormationAutomationConfidence": "高",
-    "adventurerFormationAutomationNote": "隊列参加中の防御フラグとして保持し、危険カード処理時に参照する。"
+    "adventurerFormationAutomationNote": "隊列参加中の防御フラグとして保持し、危険カード処理時に参照する。",
+    "webArtPath": "assets/images/card_art_webp/adventurers/ADV-039.webp"
   },
   {
     "cardType": "adventurer",
@@ -1671,7 +1708,8 @@
     "adventurerFormationAutomationCondition": "護衛 / カード本文参照",
     "adventurerFormationImplementationStatus": "要フラグ追加",
     "adventurerFormationAutomationConfidence": "高",
-    "adventurerFormationAutomationNote": "隊列参加中の防御フラグとして保持し、危険カード処理時に参照する。"
+    "adventurerFormationAutomationNote": "隊列参加中の防御フラグとして保持し、危険カード処理時に参照する。",
+    "webArtPath": "assets/images/card_art_webp/adventurers/ADV-035.webp"
   },
   {
     "cardType": "adventurer",
@@ -1715,7 +1753,8 @@
     "adventurerFormationAutomationCondition": "支援 / カード本文参照",
     "adventurerFormationImplementationStatus": "要フラグ追加",
     "adventurerFormationAutomationConfidence": "高",
-    "adventurerFormationAutomationNote": "隊列参加中の防御フラグとして保持し、危険カード処理時に参照する。"
+    "adventurerFormationAutomationNote": "隊列参加中の防御フラグとして保持し、危険カード処理時に参照する。",
+    "webArtPath": "assets/images/card_art_webp/adventurers/ADV-040.webp"
   },
   {
     "cardType": "adventurer",
@@ -1759,7 +1798,8 @@
     "adventurerFormationAutomationCondition": "遊撃 / 隊列内",
     "adventurerFormationImplementationStatus": "要フラグ追加",
     "adventurerFormationAutomationConfidence": "高",
-    "adventurerFormationAutomationNote": "隊列参加中の防御フラグとして保持し、危険カード処理時に参照する。"
+    "adventurerFormationAutomationNote": "隊列参加中の防御フラグとして保持し、危険カード処理時に参照する。",
+    "webArtPath": "assets/images/card_art_webp/adventurers/ADV-041.webp"
   },
   {
     "cardType": "adventurer",
@@ -1803,7 +1843,8 @@
     "adventurerFormationAutomationCondition": "なし",
     "adventurerFormationImplementationStatus": "対象外",
     "adventurerFormationAutomationConfidence": "高",
-    "adventurerFormationAutomationNote": "隊列効果なし。"
+    "adventurerFormationAutomationNote": "隊列効果なし。",
+    "webArtPath": "assets/images/card_art_webp/adventurers/ADV-042.webp"
   },
   {
     "cardType": "adventurer",
@@ -1847,7 +1888,8 @@
     "adventurerFormationAutomationCondition": "なし",
     "adventurerFormationImplementationStatus": "対象外",
     "adventurerFormationAutomationConfidence": "高",
-    "adventurerFormationAutomationNote": "隊列効果なし。"
+    "adventurerFormationAutomationNote": "隊列効果なし。",
+    "webArtPath": "assets/images/card_art_webp/adventurers/ADV-043.webp"
   },
   {
     "cardType": "adventurer",
@@ -1891,7 +1933,8 @@
     "adventurerFormationAutomationCondition": "なし",
     "adventurerFormationImplementationStatus": "対象外",
     "adventurerFormationAutomationConfidence": "高",
-    "adventurerFormationAutomationNote": "隊列効果なし。"
+    "adventurerFormationAutomationNote": "隊列効果なし。",
+    "webArtPath": "assets/images/card_art_webp/adventurers/ADV-044.webp"
   },
   {
     "cardType": "adventurer",
@@ -1935,7 +1978,8 @@
     "adventurerFormationAutomationCondition": "なし",
     "adventurerFormationImplementationStatus": "対象外",
     "adventurerFormationAutomationConfidence": "高",
-    "adventurerFormationAutomationNote": "隊列効果なし。"
+    "adventurerFormationAutomationNote": "隊列効果なし。",
+    "webArtPath": "assets/images/card_art_webp/adventurers/ADV-045.webp"
   },
   {
     "cardType": "adventurer",
@@ -1979,7 +2023,8 @@
     "adventurerFormationAutomationCondition": "先頭特性 / 先頭",
     "adventurerFormationImplementationStatus": "要フラグ追加",
     "adventurerFormationAutomationConfidence": "高",
-    "adventurerFormationAutomationNote": "隊列参加中の防御フラグとして保持し、危険カード処理時に参照する。"
+    "adventurerFormationAutomationNote": "隊列参加中の防御フラグとして保持し、危険カード処理時に参照する。",
+    "webArtPath": "assets/images/card_art_webp/adventurers/ADV-046.webp"
   },
   {
     "cardType": "adventurer",
@@ -2023,7 +2068,8 @@
     "adventurerFormationAutomationCondition": "なし",
     "adventurerFormationImplementationStatus": "対象外",
     "adventurerFormationAutomationConfidence": "高",
-    "adventurerFormationAutomationNote": "隊列効果なし。"
+    "adventurerFormationAutomationNote": "隊列効果なし。",
+    "webArtPath": "assets/images/card_art_webp/adventurers/ADV-047.webp"
   },
   {
     "cardType": "adventurer",
@@ -2067,7 +2113,8 @@
     "adventurerFormationAutomationCondition": "遊撃 / 隊列内",
     "adventurerFormationImplementationStatus": "部分実装済み",
     "adventurerFormationAutomationConfidence": "高",
-    "adventurerFormationAutomationNote": "危険カードの対象確定時に選択UIを出し、対象変更や代替離脱を処理する。"
+    "adventurerFormationAutomationNote": "危険カードの対象確定時に選択UIを出し、対象変更や代替離脱を処理する。",
+    "webArtPath": "assets/images/card_art_webp/adventurers/ADV-048.webp"
   },
   {
     "cardType": "adventurer",
@@ -2111,7 +2158,8 @@
     "adventurerFormationAutomationCondition": "支援 / カード本文参照",
     "adventurerFormationImplementationStatus": "要フラグ追加",
     "adventurerFormationAutomationConfidence": "高",
-    "adventurerFormationAutomationNote": "クエスト成功/失敗/終了時に発火するafterQuest系フラグとして保持する。"
+    "adventurerFormationAutomationNote": "クエスト成功/失敗/終了時に発火するafterQuest系フラグとして保持する。",
+    "webArtPath": "assets/images/card_art_webp/adventurers/ADV-049.webp"
   },
   {
     "cardType": "adventurer",
@@ -2155,7 +2203,8 @@
     "adventurerFormationAutomationCondition": "支援 / カード本文参照",
     "adventurerFormationImplementationStatus": "要フラグ追加",
     "adventurerFormationAutomationConfidence": "高",
-    "adventurerFormationAutomationNote": "クエスト成功/失敗/終了時に発火するafterQuest系フラグとして保持する。"
+    "adventurerFormationAutomationNote": "クエスト成功/失敗/終了時に発火するafterQuest系フラグとして保持する。",
+    "webArtPath": "assets/images/card_art_webp/adventurers/ADV-050.webp"
   },
   {
     "cardType": "adventurer",
@@ -2199,7 +2248,8 @@
     "adventurerFormationAutomationCondition": "遊撃 / 隊列内",
     "adventurerFormationImplementationStatus": "要フラグ追加",
     "adventurerFormationAutomationConfidence": "高",
-    "adventurerFormationAutomationNote": "隊列参加中の防御フラグとして保持し、危険カード処理時に参照する。"
+    "adventurerFormationAutomationNote": "隊列参加中の防御フラグとして保持し、危険カード処理時に参照する。",
+    "webArtPath": "assets/images/card_art_webp/adventurers/ADV-051.webp"
   },
   {
     "cardType": "adventurer",
@@ -2243,7 +2293,8 @@
     "adventurerFormationAutomationCondition": "殿特性 / 最後尾",
     "adventurerFormationImplementationStatus": "要フラグ追加",
     "adventurerFormationAutomationConfidence": "高",
-    "adventurerFormationAutomationNote": "クエスト成功/失敗/終了時に発火するafterQuest系フラグとして保持する。"
+    "adventurerFormationAutomationNote": "クエスト成功/失敗/終了時に発火するafterQuest系フラグとして保持する。",
+    "webArtPath": "assets/images/card_art_webp/adventurers/ADV-052.webp"
   },
   {
     "cardType": "adventurer",
@@ -2287,6 +2338,7 @@
     "adventurerFormationAutomationCondition": "なし",
     "adventurerFormationImplementationStatus": "対象外",
     "adventurerFormationAutomationConfidence": "高",
-    "adventurerFormationAutomationNote": "隊列効果なし。"
+    "adventurerFormationAutomationNote": "隊列効果なし。",
+    "webArtPath": "assets/images/card_art_webp/adventurers/ADV-053.webp"
   }
 ]

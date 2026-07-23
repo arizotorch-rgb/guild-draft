@@ -17,7 +17,7 @@
 
 - Web Service として作成する。
 - Runtime は Node。
-- Build Command は `npm install`。
+- Build Command は `npm install --omit=dev`。
 - Start Command は `npm start`。
 - Health Check Path は `/healthz`。
 - 環境変数 `NODE_ENV=production` を設定する。

@@ -17,6 +17,7 @@ const MIME_TYPES = {
   ".png": "image/png",
   ".jpg": "image/jpeg",
   ".jpeg": "image/jpeg",
+  ".webp": "image/webp",
   ".svg": "image/svg+xml",
   ".ico": "image/x-icon",
 };
@@ -618,9 +619,11 @@ function serveStatic(req, res, url) {
       return;
     }
     const ext = path.extname(filePath).toLowerCase();
+    const isStaticAsset = /\.(?:css|js|mjs|json|png|jpe?g|webp|svg|ico)$/i.test(filePath);
+    const cacheControl = ext === ".html" ? "no-store" : isStaticAsset ? "public, max-age=31536000, immutable" : "public, max-age=60";
     res.writeHead(200, {
       "content-type": MIME_TYPES[ext] || "application/octet-stream",
-      "cache-control": ext === ".html" ? "no-store" : "public, max-age=60",
+      "cache-control": cacheControl,
     });
     res.end(data);
   });

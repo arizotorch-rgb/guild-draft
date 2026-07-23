@@ -211,6 +211,10 @@ function escapeHtml(value) {
     .replaceAll("'", "&#039;");
 }
 
+function cardArtPath(card) {
+  return card?.webArtPath || card?.artPath || "";
+}
+
 function serializeGameState() {
   const snapshot = {};
   for (const [key, value] of Object.entries(gameState)) {
@@ -1357,10 +1361,11 @@ function openCardDetail(card, options = {}) {
       </div>
     `
     : "";
-  const detailArt = card.artPath
+  const detailArtPath = cardArtPath(card);
+  const detailArt = detailArtPath
     ? `
       <figure class="detailArt">
-        <img src="${escapeHtml(card.artPath)}" alt="${escapeHtml(card.name || "カード")} イラスト" loading="lazy">
+        <img src="${escapeHtml(detailArtPath)}" alt="${escapeHtml(card.name || "カード")} イラスト" loading="lazy">
       </figure>
     `
     : "";
@@ -1624,7 +1629,7 @@ function showDangerFlip(danger) {
           <small>カード公開</small>
         </div>
         <div class="dangerFlipFace dangerFlipFront">
-          ${danger.artPath ? `<img src="${escapeHtml(danger.artPath)}" alt="">` : ""}
+          ${cardArtPath(danger) ? `<img src="${escapeHtml(cardArtPath(danger))}" alt="">` : ""}
           <strong>${escapeHtml(danger.name || "危険カード")}</strong>
           <span>${escapeHtml(danger.dangerType || danger.rank || "")}</span>
         </div>
@@ -1688,7 +1693,7 @@ function showCardPresentation(event) {
       <div class="cardPresentationCard">
         <div class="cardPresentationBack">${escapeHtml(typeLabel)}</div>
         <div class="cardPresentationFront">
-          ${card.artPath ? `<img src="${escapeHtml(card.artPath)}" alt="">` : ""}
+          ${cardArtPath(card) ? `<img src="${escapeHtml(cardArtPath(card))}" alt="">` : ""}
           <span>${escapeHtml(typeLabel)}</span>
           <strong>${escapeHtml(card.name || "カード")}</strong>
           <small>${escapeHtml([card.rank, card.cost != null ? `${card.cost}金` : ""].filter(Boolean).join(" / "))}</small>
@@ -1714,8 +1719,8 @@ function showQuestChallengePresentation(event) {
   overlay.innerHTML = `
     <div class="questChallengePanel">
       <div class="questChallengeAura"></div>
-      <div class="questChallengeArt ${quest.artPath ? "" : "missing"}">
-        ${quest.artPath ? `<img src="${escapeHtml(quest.artPath)}" alt="">` : `<span>クエスト</span>`}
+      <div class="questChallengeArt ${cardArtPath(quest) ? "" : "missing"}">
+        ${cardArtPath(quest) ? `<img src="${escapeHtml(cardArtPath(quest))}" alt="">` : `<span>クエスト</span>`}
       </div>
       <div class="questChallengeText">
         <span>${escapeHtml(playerName)} が挑戦</span>
@@ -1734,8 +1739,8 @@ function showQuestChallengePresentation(event) {
 function gameStartCardThumb(card) {
   if (!card) return "";
   return `
-    <div class="gameStartCardThumb ${card.artPath ? "" : "noArt"}">
-      ${card.artPath ? `<img src="${escapeHtml(card.artPath)}" alt="">` : ""}
+    <div class="gameStartCardThumb ${cardArtPath(card) ? "" : "noArt"}">
+      ${cardArtPath(card) ? `<img src="${escapeHtml(cardArtPath(card))}" alt="">` : ""}
       <span>${escapeHtml(TYPE_LABELS[card.cardType] || card.cardType || "カード")}</span>
       <strong>${escapeHtml(card.name || "カード")}</strong>
     </div>
@@ -1844,7 +1849,7 @@ function showGuildFlip(guild) {
       <div class="guildFlipCard">
         <div class="guildFlipFace guildFlipBack">Guild</div>
         <div class="guildFlipFace guildFlipFront">
-          ${guild.artPath ? `<img src="${escapeHtml(guild.artPath)}" alt="">` : ""}
+          ${cardArtPath(guild) ? `<img src="${escapeHtml(cardArtPath(guild))}" alt="">` : ""}
           <strong>${escapeHtml(guild.name || "ギルドカード")}</strong>
           <span>${escapeHtml(guild.effect || guild.victoryCondition || "")}</span>
         </div>
@@ -2019,7 +2024,8 @@ function createBoardArtFrame(card, mode = "market") {
   placeholder.innerHTML = `<span>${type}</span><strong>イラスト枠</strong>`;
   frame.append(placeholder);
 
-  if (card.artPath) {
+  const artPath = cardArtPath(card);
+  if (artPath) {
     frame.classList.add("hasBoardArt");
     const image = document.createElement("img");
     image.className = "boardArtImage";
@@ -2033,7 +2039,7 @@ function createBoardArtFrame(card, mode = "market") {
       frame.classList.remove("hasBoardArt");
       frame.classList.add("missingBoardArt");
     });
-    image.src = card.artPath;
+    image.src = artPath;
     frame.append(image);
   } else {
     frame.classList.add("missingBoardArt");
@@ -3791,8 +3797,9 @@ function renderEvaluation(result) {
 
 function renderQuestDangerRevealCard(danger, index, total) {
   const isLatest = index === total - 1;
-  const image = danger.artPath
-    ? `<img class="questDangerRevealImage" src="${escapeHtml(danger.artPath)}" alt="${escapeHtml(danger.name)} イラスト" loading="lazy">`
+  const artPath = cardArtPath(danger);
+  const image = artPath
+    ? `<img class="questDangerRevealImage" src="${escapeHtml(artPath)}" alt="${escapeHtml(danger.name)} イラスト" loading="lazy">`
     : `<div class="questDangerRevealPlaceholder"><span>危険</span><strong>イラスト未実装</strong></div>`;
   return `
     <article class="questDangerRevealCard ${isLatest ? "latest" : ""}">
@@ -3812,10 +3819,11 @@ function renderQuestDangerRevealCard(danger, index, total) {
 
 function renderQuestShowcase(quest) {
   if (!quest) return "";
+  const artPath = cardArtPath(quest);
   return `
     <div class="questShowcase">
-      <div class="questShowcaseArt ${quest.artPath ? "" : "missing"}">
-        ${quest.artPath ? `<img src="${escapeHtml(quest.artPath)}" alt="">` : `<span>クエスト</span>`}
+      <div class="questShowcaseArt ${artPath ? "" : "missing"}">
+        ${artPath ? `<img src="${escapeHtml(artPath)}" alt="">` : `<span>クエスト</span>`}
       </div>
       <div class="questShowcaseText">
         <span>${escapeHtml(quest.questType || "クエスト")}</span>
@@ -3856,9 +3864,10 @@ function renderQuestPartyPortraits(entries, result = null) {
           const position = index === 0 ? "先頭" : index === list.length - 1 ? "最後尾" : `${index + 1}番`;
           const auraType = formationAuraType(card);
           const debuffed = portraitHasDebuff(card, index, result);
+          const artPath = cardArtPath(card);
           const classes = [
             "questPartyPortrait",
-            card.artPath ? "" : "missing",
+            artPath ? "" : "missing",
             auraType ? `hasAura aura-${auraType}` : "",
             debuffed ? "debuffed" : "",
           ]
@@ -3866,7 +3875,7 @@ function renderQuestPartyPortraits(entries, result = null) {
             .join(" ");
           return `
             <div class="${classes}" title="${escapeHtml(card.formationEffect || "隊列効果なし")}">
-              ${card.artPath ? `<img src="${escapeHtml(card.artPath)}" alt="">` : `<span>${escapeHtml(card.name?.slice(0, 2) || "冒険")}</span>`}
+              ${artPath ? `<img src="${escapeHtml(artPath)}" alt="">` : `<span>${escapeHtml(card.name?.slice(0, 2) || "冒険")}</span>`}
               <small>${escapeHtml(position)}</small>
               ${auraType ? `<em>${escapeHtml(card.formationKeyword || "隊列")}</em>` : ""}
               ${debuffed ? `<b>${escapeHtml(debuffLabel(card, index, result))}</b>` : ""}

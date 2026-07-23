@@ -24,7 +24,8 @@
     "operationAutomationCondition": "このカードを除外してもよい",
     "operationImplementationStatus": "選択UI",
     "operationAutomationNote": "金獲得は自動。自己除外は任意選択で処理する。",
-    "operationAutomationConfidence": "高"
+    "operationAutomationConfidence": "高",
+    "webArtPath": "assets/images/card_art_webp/operations/OPR-001.webp"
   },
   {
     "cardType": "operation",
@@ -51,7 +52,8 @@
     "operationAutomationCondition": "なし",
     "operationImplementationStatus": "実装済み",
     "operationAutomationNote": "即時に1金を得る。",
-    "operationAutomationConfidence": "高"
+    "operationAutomationConfidence": "高",
+    "webArtPath": "assets/images/card_art_webp/operations/OPR-002.webp"
   },
   {
     "cardType": "operation",
@@ -78,7 +80,8 @@
     "operationAutomationCondition": "手札1枚を選ぶ",
     "operationImplementationStatus": "実装済み",
     "operationAutomationNote": "選択した手札1枚を捨て札にして2枚ドロー。",
-    "operationAutomationConfidence": "高"
+    "operationAutomationConfidence": "高",
+    "webArtPath": "assets/images/card_art_webp/operations/OPR-003.webp"
   },
   {
     "cardType": "operation",
@@ -105,7 +108,8 @@
     "operationAutomationCondition": "冒険者がある場合",
     "operationImplementationStatus": "要UI追加",
     "operationAutomationNote": "山札上3枚を表示し、冒険者1枚を選択して手札へ。残りは捨て札。",
-    "operationAutomationConfidence": "高"
+    "operationAutomationConfidence": "高",
+    "webArtPath": "assets/images/card_art_webp/operations/OPR-004.webp"
   },
   {
     "cardType": "operation",
@@ -132,7 +136,8 @@
     "operationAutomationCondition": "なし",
     "operationImplementationStatus": "実装済み",
     "operationAutomationNote": "即時に2金を得る。",
-    "operationAutomationConfidence": "高"
+    "operationAutomationConfidence": "高",
+    "webArtPath": "assets/images/card_art_webp/operations/OPR-006.webp"
   },
   {
     "cardType": "operation",
@@ -159,7 +164,8 @@
     "operationAutomationCondition": "市場入替は任意",
     "operationImplementationStatus": "部分実装済み",
     "operationAutomationNote": "ドローは自動。市場山札上を表示し、市場カード1枚との入替を選択。",
-    "operationAutomationConfidence": "高"
+    "operationAutomationConfidence": "高",
+    "webArtPath": "assets/images/card_art_webp/operations/OPR-009.webp"
   },
   {
     "cardType": "operation",
@@ -186,7 +192,8 @@
     "operationAutomationCondition": "任意",
     "operationImplementationStatus": "実装済み",
     "operationAutomationNote": "除外する手札を選んだ場合のみ1枚ドロー。",
-    "operationAutomationConfidence": "高"
+    "operationAutomationConfidence": "高",
+    "webArtPath": "assets/images/card_art_webp/operations/OPR-012.webp"
   },
   {
     "cardType": "operation",
@@ -213,7 +220,8 @@
     "operationAutomationCondition": "このターン",
     "operationImplementationStatus": "要フラグ追加",
     "operationAutomationNote": "turnModifiers.leadershipBonus += 1。クエスト挑戦時に参照。",
-    "operationAutomationConfidence": "高"
+    "operationAutomationConfidence": "高",
+    "webArtPath": "assets/images/card_art_webp/operations/OPR-014.webp"
   },
   {
     "cardType": "operation",
@@ -240,7 +248,8 @@
     "operationAutomationCondition": "このターン",
     "operationImplementationStatus": "部分実装済み",
     "operationAutomationNote": "ドローは自動。統率+1は継続フラグに積む。",
-    "operationAutomationConfidence": "高"
+    "operationAutomationConfidence": "高",
+    "webArtPath": "assets/images/card_art_webp/operations/OPR-019.webp"
   },
   {
     "cardType": "operation",
@@ -267,7 +276,8 @@
     "operationAutomationCondition": "公開クエストが6枚未満",
     "operationImplementationStatus": "部分実装済み",
     "operationAutomationNote": "金は自動。未公開クエスト1枚を公開するか選択。",
-    "operationAutomationConfidence": "高"
+    "operationAutomationConfidence": "高",
+    "webArtPath": "assets/images/card_art_webp/operations/OPR-023.webp"
   },
   {
     "cardType": "operation",
@@ -294,7 +304,8 @@
     "operationAutomationCondition": "このターン",
     "operationImplementationStatus": "要フラグ追加",
     "operationAutomationNote": "金は自動。turnModifiers.ignoreDangerNullify = true。",
-    "operationAutomationConfidence": "高"
+    "operationAutomationConfidence": "高",
+    "webArtPath": "assets/images/card_art_webp/operations/OPR-024.webp"
   },
   {
     "cardType": "operation",
@@ -321,7 +332,8 @@
     "operationAutomationCondition": "手札2枚を選ぶ",
     "operationImplementationStatus": "実装済み",
     "operationAutomationNote": "選択後に2枚ドローし1金を得る。",
-    "operationAutomationConfidence": "高"
+    "operationAutomationConfidence": "高",
+    "webArtPath": "assets/images/card_art_webp/operations/OPR-025.webp"
   },
   {
     "cardType": "operation",
@@ -348,7 +360,8 @@
     "operationAutomationCondition": "任意/このターン",
     "operationImplementationStatus": "要フラグ追加",
     "operationAutomationNote": "turnModifiers.preventNextDangerLeave = true。危険処理時に消費。",
-    "operationAutomationConfidence": "高"
+    "operationAutomationConfidence": "高",
+    "webArtPath": "assets/images/card_art_webp/operations/OPR-026.webp"
   },
   {
     "cardType": "operation",
@@ -375,7 +388,8 @@
     "operationAutomationCondition": "なし",
     "operationImplementationStatus": "要UI追加",
     "operationAutomationNote": "危険山札上1枚を表示し、上/下を選ぶ。1金は自動。",
-    "operationAutomationConfidence": "高"
+    "operationAutomationConfidence": "高",
+    "webArtPath": "assets/images/card_art_webp/operations/OPR-027.webp"
   },
   {
     "cardType": "operation",
@@ -402,7 +416,8 @@
     "operationAutomationCondition": "市場に候補がある",
     "operationImplementationStatus": "実装済み",
     "operationAutomationNote": "市場から2コスト以下のカードを選んで捨て札へ。",
-    "operationAutomationConfidence": "高"
+    "operationAutomationConfidence": "高",
+    "webArtPath": "assets/images/card_art_webp/operations/OPR-028.webp"
   },
   {
     "cardType": "operation",
@@ -429,7 +444,8 @@
     "operationAutomationCondition": "任意",
     "operationImplementationStatus": "要UI追加",
     "operationAutomationNote": "除外する手札を選んだ場合のみ1金を得る。",
-    "operationAutomationConfidence": "高"
+    "operationAutomationConfidence": "高",
+    "webArtPath": "assets/images/card_art_webp/operations/OPR-029.webp"
   },
   {
     "cardType": "operation",
@@ -456,7 +472,8 @@
     "operationAutomationCondition": "対象選択",
     "operationImplementationStatus": "部分実装済み",
     "operationAutomationNote": "対象プレイヤー選択後、手札からランダム1枚を捨て札へ。",
-    "operationAutomationConfidence": "高"
+    "operationAutomationConfidence": "高",
+    "webArtPath": "assets/images/card_art_webp/operations/OPR-038.webp"
   },
   {
     "cardType": "operation",
@@ -483,7 +500,8 @@
     "operationAutomationCondition": "なければ手札公開",
     "operationImplementationStatus": "部分実装済み",
     "operationAutomationNote": "各相手に金策カード候補を出し、なければ公開確認ログ。",
-    "operationAutomationConfidence": "中"
+    "operationAutomationConfidence": "中",
+    "webArtPath": "assets/images/card_art_webp/operations/OPR-039.webp"
   },
   {
     "cardType": "operation",
@@ -510,7 +528,8 @@
     "operationAutomationCondition": "このターン/なければ手札公開",
     "operationImplementationStatus": "部分実装済み",
     "operationAutomationNote": "turnModifiers.cannotQuest = true。相手は冒険者1枚選択。",
-    "operationAutomationConfidence": "高"
+    "operationAutomationConfidence": "高",
+    "webArtPath": "assets/images/card_art_webp/operations/OPR-040.webp"
   },
   {
     "cardType": "operation",
@@ -537,7 +556,8 @@
     "operationAutomationCondition": "候補選択",
     "operationImplementationStatus": "要UI追加",
     "operationAutomationNote": "市場ではなく全冒険者候補から選ぶ想定。使用カード自身は除外。",
-    "operationAutomationConfidence": "中"
+    "operationAutomationConfidence": "中",
+    "webArtPath": "assets/images/card_art_webp/operations/OPR-005.webp"
   },
   {
     "cardType": "operation",
@@ -564,7 +584,8 @@
     "operationAutomationCondition": "なし",
     "operationImplementationStatus": "実装済み",
     "operationAutomationNote": "即時に3金を得る。",
-    "operationAutomationConfidence": "高"
+    "operationAutomationConfidence": "高",
+    "webArtPath": "assets/images/card_art_webp/operations/OPR-007.webp"
   },
   {
     "cardType": "operation",
@@ -591,7 +612,8 @@
     "operationAutomationCondition": "なし",
     "operationImplementationStatus": "要自己移動追加",
     "operationAutomationNote": "2金獲得後、このカード自身を除外。",
-    "operationAutomationConfidence": "高"
+    "operationAutomationConfidence": "高",
+    "webArtPath": "assets/images/card_art_webp/operations/OPR-008.webp"
   },
   {
     "cardType": "operation",
@@ -618,7 +640,8 @@
     "operationAutomationCondition": "任意",
     "operationImplementationStatus": "要UI追加",
     "operationAutomationNote": "山札上2枚を表示し、除外する枚数を選ぶ。残りの戻し先はルール確認が必要。",
-    "operationAutomationConfidence": "中"
+    "operationAutomationConfidence": "中",
+    "webArtPath": "assets/images/card_art_webp/operations/OPR-010.webp"
   },
   {
     "cardType": "operation",
@@ -645,7 +668,8 @@
     "operationAutomationCondition": "捨て札に冒険者がある",
     "operationImplementationStatus": "部分実装済み",
     "operationAutomationNote": "ドロー後、捨て札の冒険者1枚を選択して除外。",
-    "operationAutomationConfidence": "高"
+    "operationAutomationConfidence": "高",
+    "webArtPath": "assets/images/card_art_webp/operations/OPR-013.webp"
   },
   {
     "cardType": "operation",
@@ -672,7 +696,8 @@
     "operationAutomationCondition": "手札提示",
     "operationImplementationStatus": "部分実装済み",
     "operationAutomationNote": "提示タイミングで妨害無効を記録し、2金を得る。",
-    "operationAutomationConfidence": "中"
+    "operationAutomationConfidence": "中",
+    "webArtPath": "assets/images/card_art_webp/operations/OPR-015.webp"
   },
   {
     "cardType": "operation",
@@ -699,7 +724,8 @@
     "operationAutomationCondition": "なし",
     "operationImplementationStatus": "実装済み",
     "operationAutomationNote": "即時に2金を得て1枚ドロー。",
-    "operationAutomationConfidence": "高"
+    "operationAutomationConfidence": "高",
+    "webArtPath": "assets/images/card_art_webp/operations/OPR-020.webp"
   },
   {
     "cardType": "operation",
@@ -726,7 +752,8 @@
     "operationAutomationCondition": "このターン",
     "operationImplementationStatus": "要フラグ追加",
     "operationAutomationNote": "1金は自動。turnModifiers.marketInspectThenBuy = true。",
-    "operationAutomationConfidence": "中"
+    "operationAutomationConfidence": "中",
+    "webArtPath": "assets/images/card_art_webp/operations/OPR-030.webp"
   },
   {
     "cardType": "operation",
@@ -753,7 +780,8 @@
     "operationAutomationCondition": "このターン/任意",
     "operationImplementationStatus": "要フラグ追加",
     "operationAutomationNote": "turnModifiers.exileAsLeave = true。危険/効果処理時に選択可。",
-    "operationAutomationConfidence": "高"
+    "operationAutomationConfidence": "高",
+    "webArtPath": "assets/images/card_art_webp/operations/OPR-031.webp"
   },
   {
     "cardType": "operation",
@@ -780,7 +808,8 @@
     "operationAutomationCondition": "なし",
     "operationImplementationStatus": "要実装",
     "operationAutomationNote": "1金は自動。相手ごとに山札上を公開し、種類で移動。",
-    "operationAutomationConfidence": "高"
+    "operationAutomationConfidence": "高",
+    "webArtPath": "assets/images/card_art_webp/operations/OPR-032.webp"
   },
   {
     "cardType": "operation",
@@ -807,7 +836,8 @@
     "operationAutomationCondition": "このターン/任意",
     "operationImplementationStatus": "要フラグ追加",
     "operationAutomationNote": "3金は自動。turnModifiers.buyToDeckTop = true。",
-    "operationAutomationConfidence": "高"
+    "operationAutomationConfidence": "高",
+    "webArtPath": "assets/images/card_art_webp/operations/OPR-033.webp"
   },
   {
     "cardType": "operation",
@@ -834,7 +864,8 @@
     "operationAutomationCondition": "手札提示/このターン",
     "operationImplementationStatus": "部分実装済み",
     "operationAutomationNote": "提示時に妨害無効。turnModifiers.preventDangerLeaveAll = true。",
-    "operationAutomationConfidence": "高"
+    "operationAutomationConfidence": "高",
+    "webArtPath": "assets/images/card_art_webp/operations/OPR-034.webp"
   },
   {
     "cardType": "operation",
@@ -861,7 +892,8 @@
     "operationAutomationCondition": "対象選択",
     "operationImplementationStatus": "部分実装済み",
     "operationAutomationNote": "対象プレイヤー選択後、相手の手札1枚を選んで捨て札。自分は1金。",
-    "operationAutomationConfidence": "高"
+    "operationAutomationConfidence": "高",
+    "webArtPath": "assets/images/card_art_webp/operations/OPR-041.webp"
   },
   {
     "cardType": "operation",
@@ -888,7 +920,8 @@
     "operationAutomationCondition": "手札提示",
     "operationImplementationStatus": "要UI追加",
     "operationAutomationNote": "提示時に妨害無効。山札上3枚から1枚選び手札へ、残り捨て札、1金。",
-    "operationAutomationConfidence": "高"
+    "operationAutomationConfidence": "高",
+    "webArtPath": "assets/images/card_art_webp/operations/OPR-042.webp"
   },
   {
     "cardType": "operation",
@@ -915,7 +948,8 @@
     "operationAutomationCondition": "相手が運営カードを持つ",
     "operationImplementationStatus": "部分実装済み",
     "operationAutomationNote": "自分は1枚ドロー。各相手は運営1枚を捨て、捨てた人数分ドロー。",
-    "operationAutomationConfidence": "中"
+    "operationAutomationConfidence": "中",
+    "webArtPath": "assets/images/card_art_webp/operations/OPR-043.webp"
   },
   {
     "cardType": "operation",
@@ -942,7 +976,8 @@
     "operationAutomationCondition": "手札提示",
     "operationImplementationStatus": "部分実装済み",
     "operationAutomationNote": "提示タイミングで妨害無効を記録し、3金を得る。",
-    "operationAutomationConfidence": "中"
+    "operationAutomationConfidence": "中",
+    "webArtPath": "assets/images/card_art_webp/operations/OPR-044.webp"
   },
   {
     "cardType": "operation",
@@ -969,7 +1004,8 @@
     "operationAutomationCondition": "市場に候補がある",
     "operationImplementationStatus": "実装済み",
     "operationAutomationNote": "市場から3コスト以下のカードを選んで捨て札へ。",
-    "operationAutomationConfidence": "高"
+    "operationAutomationConfidence": "高",
+    "webArtPath": "assets/images/card_art_webp/operations/OPR-045.webp"
   },
   {
     "cardType": "operation",
@@ -996,7 +1032,8 @@
     "operationAutomationCondition": "任意除外",
     "operationImplementationStatus": "実装済み",
     "operationAutomationNote": "1枚ドローと2金は自動。任意枚数の手札除外を選択。",
-    "operationAutomationConfidence": "高"
+    "operationAutomationConfidence": "高",
+    "webArtPath": "assets/images/card_art_webp/operations/OPR-011.webp"
   },
   {
     "cardType": "operation",
@@ -1023,7 +1060,8 @@
     "operationAutomationCondition": "なし",
     "operationImplementationStatus": "実装済み",
     "operationAutomationNote": "即時に4金を得て1枚ドロー。",
-    "operationAutomationConfidence": "高"
+    "operationAutomationConfidence": "高",
+    "webArtPath": "assets/images/card_art_webp/operations/OPR-016.webp"
   },
   {
     "cardType": "operation",
@@ -1050,7 +1088,8 @@
     "operationAutomationCondition": "このターンから次の自分ターン開始時まで",
     "operationImplementationStatus": "要フラグ追加",
     "operationAutomationNote": "turnModifiers.leadershipBonus += 2、preventNextCalamityUntilNextTurn = true。",
-    "operationAutomationConfidence": "高"
+    "operationAutomationConfidence": "高",
+    "webArtPath": "assets/images/card_art_webp/operations/OPR-017.webp"
   },
   {
     "cardType": "operation",
@@ -1077,7 +1116,8 @@
     "operationAutomationCondition": "このターン",
     "operationImplementationStatus": "要フラグ追加",
     "operationAutomationNote": "turnModifiers.extraQuest += 1、afterQuestExileParticipants = true。",
-    "operationAutomationConfidence": "高"
+    "operationAutomationConfidence": "高",
+    "webArtPath": "assets/images/card_art_webp/operations/OPR-021.webp"
   },
   {
     "cardType": "operation",
@@ -1104,7 +1144,8 @@
     "operationAutomationCondition": "このターン/任意",
     "operationImplementationStatus": "部分実装済み",
     "operationAutomationNote": "ドローと金は自動。turnModifiers.rerollNextDanger = true。",
-    "operationAutomationConfidence": "高"
+    "operationAutomationConfidence": "高",
+    "webArtPath": "assets/images/card_art_webp/operations/OPR-022.webp"
   },
   {
     "cardType": "operation",
@@ -1131,7 +1172,8 @@
     "operationAutomationCondition": "購入しない場合/このターン",
     "operationImplementationStatus": "要フラグ追加",
     "operationAutomationNote": "4金は自動。購入しなかった場合のみpreventNextDanger = true。",
-    "operationAutomationConfidence": "中"
+    "operationAutomationConfidence": "中",
+    "webArtPath": "assets/images/card_art_webp/operations/OPR-035.webp"
   },
   {
     "cardType": "operation",
@@ -1158,7 +1200,8 @@
     "operationAutomationCondition": "確認したクエストに挑戦する場合",
     "operationImplementationStatus": "要UI追加",
     "operationAutomationNote": "未公開クエストを表示し、対象を保持。挑戦時に危険枚数-1。",
-    "operationAutomationConfidence": "中"
+    "operationAutomationConfidence": "中",
+    "webArtPath": "assets/images/card_art_webp/operations/OPR-036.webp"
   },
   {
     "cardType": "operation",
@@ -1185,7 +1228,8 @@
     "operationAutomationCondition": "自分手札1枚選択",
     "operationImplementationStatus": "要UI追加",
     "operationAutomationNote": "自分の手札1枚を選択。相手はランダム1枚を捨て、冒険者なら除外へ変更。",
-    "operationAutomationConfidence": "高"
+    "operationAutomationConfidence": "高",
+    "webArtPath": "assets/images/card_art_webp/operations/OPR-046.webp"
   },
   {
     "cardType": "operation",
@@ -1212,7 +1256,8 @@
     "operationAutomationCondition": "手札提示",
     "operationImplementationStatus": "部分実装済み",
     "operationAutomationNote": "提示タイミングで妨害無効を記録し、3金と1枚ドロー。",
-    "operationAutomationConfidence": "中"
+    "operationAutomationConfidence": "中",
+    "webArtPath": "assets/images/card_art_webp/operations/OPR-047.webp"
   },
   {
     "cardType": "operation",
@@ -1239,7 +1284,8 @@
     "operationAutomationCondition": "メインフェイズ開始時のみ",
     "operationImplementationStatus": "実装済み",
     "operationAutomationNote": "使用カード以外の手札を全除外。未公開クエスト山札の一番上から1枚を自分の捨て札へ。購入/クエスト不可フラグ。",
-    "operationAutomationConfidence": "中"
+    "operationAutomationConfidence": "中",
+    "webArtPath": "assets/images/card_art_webp/operations/OPR-018.webp"
   },
   {
     "cardType": "operation",
@@ -1266,6 +1312,7 @@
     "operationAutomationCondition": "戦闘または探索クエスト",
     "operationImplementationStatus": "要フラグ追加",
     "operationAutomationNote": "4金は自動。turnModifiers.leadershipBonus += 2、battleExploreDangerCountDelta = -1。",
-    "operationAutomationConfidence": "高"
+    "operationAutomationConfidence": "高",
+    "webArtPath": "assets/images/card_art_webp/operations/OPR-037.webp"
   }
 ]

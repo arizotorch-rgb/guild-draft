@@ -15,7 +15,8 @@
       "artPath": "assets/images/card_art/guilds/GLD-001.png",
       "framePath": "assets/images/card_frames/guild_default.png",
       "renderedPath": "assets/images/card_rendered/guilds/GLD-001.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/guilds/GLD-001.webp"
     },
     {
       "cardType": "guild",
@@ -32,7 +33,8 @@
       "artPath": "assets/images/card_art/guilds/GLD-002.png",
       "framePath": "assets/images/card_frames/guild_default.png",
       "renderedPath": "assets/images/card_rendered/guilds/GLD-002.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/guilds/GLD-002.webp"
     },
     {
       "cardType": "guild",
@@ -49,7 +51,8 @@
       "artPath": "assets/images/card_art/guilds/GLD-003.png",
       "framePath": "assets/images/card_frames/guild_default.png",
       "renderedPath": "assets/images/card_rendered/guilds/GLD-003.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/guilds/GLD-003.webp"
     },
     {
       "cardType": "guild",
@@ -66,7 +69,8 @@
       "artPath": "assets/images/card_art/guilds/GLD-004.png",
       "framePath": "assets/images/card_frames/guild_default.png",
       "renderedPath": "assets/images/card_rendered/guilds/GLD-004.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/guilds/GLD-004.webp"
     },
     {
       "cardType": "guild",
@@ -83,7 +87,8 @@
       "artPath": "assets/images/card_art/guilds/GLD-005.png",
       "framePath": "assets/images/card_frames/guild_default.png",
       "renderedPath": "assets/images/card_rendered/guilds/GLD-005.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/guilds/GLD-005.webp"
     },
     {
       "cardType": "guild",
@@ -100,7 +105,8 @@
       "artPath": "assets/images/card_art/guilds/GLD-006.png",
       "framePath": "assets/images/card_frames/guild_default.png",
       "renderedPath": "assets/images/card_rendered/guilds/GLD-006.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/guilds/GLD-006.webp"
     },
     {
       "cardType": "guild",
@@ -117,7 +123,8 @@
       "artPath": "assets/images/card_art/guilds/GLD-007.png",
       "framePath": "assets/images/card_frames/guild_default.png",
       "renderedPath": "assets/images/card_rendered/guilds/GLD-007.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/guilds/GLD-007.webp"
     },
     {
       "cardType": "guild",
@@ -134,7 +141,8 @@
       "artPath": "assets/images/card_art/guilds/GLD-008.png",
       "framePath": "assets/images/card_frames/guild_default.png",
       "renderedPath": "assets/images/card_rendered/guilds/GLD-008.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/guilds/GLD-008.webp"
     },
     {
       "cardType": "guild",
@@ -151,7 +159,8 @@
       "artPath": "assets/images/card_art/guilds/GLD-009.png",
       "framePath": "assets/images/card_frames/guild_default.png",
       "renderedPath": "assets/images/card_rendered/guilds/GLD-009.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/guilds/GLD-009.webp"
     },
     {
       "cardType": "guild",
@@ -168,7 +177,8 @@
       "artPath": "assets/images/card_art/guilds/GLD-010.png",
       "framePath": "assets/images/card_frames/guild_default.png",
       "renderedPath": "assets/images/card_rendered/guilds/GLD-010.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/guilds/GLD-010.webp"
     },
     {
       "cardType": "guild",
@@ -185,7 +195,8 @@
       "artPath": "assets/images/card_art/guilds/GLD-011.png",
       "framePath": "assets/images/card_frames/guild_default.png",
       "renderedPath": "assets/images/card_rendered/guilds/GLD-011.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/guilds/GLD-011.webp"
     }
   ],
   "count": 11

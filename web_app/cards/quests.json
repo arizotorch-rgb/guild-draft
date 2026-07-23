@@ -30,7 +30,8 @@
     "questOperationAutomationCondition": "なし",
     "questOperationImplementationStatus": "実装済み",
     "questOperationAutomationConfidence": "高",
-    "questOperationAutomationNote": "クエスト成功/獲得時に1枚ドロー。"
+    "questOperationAutomationNote": "クエスト成功/獲得時に1枚ドロー。",
+    "webArtPath": "assets/images/card_art_webp/quests/QST-001.webp"
   },
   {
     "cardType": "quest",
@@ -63,7 +64,8 @@
     "questOperationAutomationCondition": "なし",
     "questOperationImplementationStatus": "実装済み",
     "questOperationAutomationConfidence": "高",
-    "questOperationAutomationNote": "クエスト成功/獲得時に2金を得る。"
+    "questOperationAutomationNote": "クエスト成功/獲得時に2金を得る。",
+    "webArtPath": "assets/images/card_art_webp/quests/QST-002.webp"
   },
   {
     "cardType": "quest",
@@ -96,7 +98,8 @@
     "questOperationAutomationCondition": "なし",
     "questOperationImplementationStatus": "対象外",
     "questOperationAutomationConfidence": "高",
-    "questOperationAutomationNote": "運営効果なし。"
+    "questOperationAutomationNote": "運営効果なし。",
+    "webArtPath": "assets/images/card_art_webp/quests/QST-003.webp"
   },
   {
     "cardType": "quest",
@@ -129,7 +132,8 @@
     "questOperationAutomationCondition": "なし",
     "questOperationImplementationStatus": "実装済み",
     "questOperationAutomationConfidence": "高",
-    "questOperationAutomationNote": "クエスト成功/獲得時に1枚ドロー。"
+    "questOperationAutomationNote": "クエスト成功/獲得時に1枚ドロー。",
+    "webArtPath": "assets/images/card_art_webp/quests/QST-007.webp"
   },
   {
     "cardType": "quest",
@@ -162,7 +166,8 @@
     "questOperationAutomationCondition": "このターン",
     "questOperationImplementationStatus": "要フラグ追加",
     "questOperationAutomationConfidence": "高",
-    "questOperationAutomationNote": "turnModifiers.leadershipBonus += 1。クエスト挑戦時に参照。"
+    "questOperationAutomationNote": "turnModifiers.leadershipBonus += 1。クエスト挑戦時に参照。",
+    "webArtPath": "assets/images/card_art_webp/quests/QST-010.webp"
   },
   {
     "cardType": "quest",
@@ -195,7 +200,8 @@
     "questOperationAutomationCondition": "なし",
     "questOperationImplementationStatus": "実装済み",
     "questOperationAutomationConfidence": "高",
-    "questOperationAutomationNote": "クエスト成功/獲得時に2金を得る。"
+    "questOperationAutomationNote": "クエスト成功/獲得時に2金を得る。",
+    "webArtPath": "assets/images/card_art_webp/quests/QST-014.webp"
   },
   {
     "cardType": "quest",
@@ -228,7 +234,8 @@
     "questOperationAutomationCondition": "なし",
     "questOperationImplementationStatus": "実装済み",
     "questOperationAutomationConfidence": "高",
-    "questOperationAutomationNote": "クエスト成功/獲得時に1金を得る。"
+    "questOperationAutomationNote": "クエスト成功/獲得時に1金を得る。",
+    "webArtPath": "assets/images/card_art_webp/quests/QST-015.webp"
   },
   {
     "cardType": "quest",
@@ -261,7 +268,8 @@
     "questOperationAutomationCondition": "なし",
     "questOperationImplementationStatus": "実装済み",
     "questOperationAutomationConfidence": "高",
-    "questOperationAutomationNote": "クエスト成功/獲得時に2金と1枚ドロー。"
+    "questOperationAutomationNote": "クエスト成功/獲得時に2金と1枚ドロー。",
+    "webArtPath": "assets/images/card_art_webp/quests/QST-018.webp"
   },
   {
     "cardType": "quest",
@@ -294,7 +302,8 @@
     "questOperationAutomationCondition": "なし",
     "questOperationImplementationStatus": "実装済み",
     "questOperationAutomationConfidence": "高",
-    "questOperationAutomationNote": "クエスト成功/獲得時に1金を得る。"
+    "questOperationAutomationNote": "クエスト成功/獲得時に1金を得る。",
+    "webArtPath": "assets/images/card_art_webp/quests/QST-019.webp"
   },
   {
     "cardType": "quest",
@@ -327,7 +336,8 @@
     "questOperationAutomationCondition": "なし",
     "questOperationImplementationStatus": "実装済み",
     "questOperationAutomationConfidence": "高",
-    "questOperationAutomationNote": "クエスト成功/獲得時に1枚ドロー。"
+    "questOperationAutomationNote": "クエスト成功/獲得時に1枚ドロー。",
+    "webArtPath": "assets/images/card_art_webp/quests/QST-020.webp"
   },
   {
     "cardType": "quest",
@@ -360,7 +370,8 @@
     "questOperationAutomationCondition": "なし",
     "questOperationImplementationStatus": "実装済み",
     "questOperationAutomationConfidence": "高",
-    "questOperationAutomationNote": "クエスト成功/獲得時に1金を得る。"
+    "questOperationAutomationNote": "クエスト成功/獲得時に1金を得る。",
+    "webArtPath": "assets/images/card_art_webp/quests/QST-028.webp"
   },
   {
     "cardType": "quest",
@@ -393,7 +404,8 @@
     "questOperationAutomationCondition": "なし",
     "questOperationImplementationStatus": "対象外",
     "questOperationAutomationConfidence": "高",
-    "questOperationAutomationNote": "運営効果なし。"
+    "questOperationAutomationNote": "運営効果なし。",
+    "webArtPath": "assets/images/card_art_webp/quests/QST-004.webp"
   },
   {
     "cardType": "quest",
@@ -426,7 +438,8 @@
     "questOperationAutomationCondition": "なし",
     "questOperationImplementationStatus": "実装済み",
     "questOperationAutomationConfidence": "高",
-    "questOperationAutomationNote": "クエスト成功/獲得時に1金を得る。"
+    "questOperationAutomationNote": "クエスト成功/獲得時に1金を得る。",
+    "webArtPath": "assets/images/card_art_webp/quests/QST-009.webp"
   },
   {
     "cardType": "quest",
@@ -459,7 +472,8 @@
     "questOperationAutomationCondition": "任意",
     "questOperationImplementationStatus": "実装済み",
     "questOperationAutomationConfidence": "高",
-    "questOperationAutomationNote": "手札の運営カード1枚を選択して除外した場合、2枚ドロー。"
+    "questOperationAutomationNote": "手札の運営カード1枚を選択して除外した場合、2枚ドロー。",
+    "webArtPath": "assets/images/card_art_webp/quests/QST-011.webp"
   },
   {
     "cardType": "quest",
@@ -492,7 +506,8 @@
     "questOperationAutomationCondition": "置き先選択",
     "questOperationImplementationStatus": "要UI追加",
     "questOperationAutomationConfidence": "高",
-    "questOperationAutomationNote": "手札の冒険者1枚を選び、自分または他プレイヤーの捨て札に置く。置き先選択UIが必要。"
+    "questOperationAutomationNote": "手札の冒険者1枚を選び、自分または他プレイヤーの捨て札に置く。置き先選択UIが必要。",
+    "webArtPath": "assets/images/card_art_webp/quests/QST-012.webp"
   },
   {
     "cardType": "quest",
@@ -525,7 +540,8 @@
     "questOperationAutomationCondition": "なし",
     "questOperationImplementationStatus": "実装済み",
     "questOperationAutomationConfidence": "高",
-    "questOperationAutomationNote": "クエスト成功/獲得時に2金と1枚ドロー。"
+    "questOperationAutomationNote": "クエスト成功/獲得時に2金と1枚ドロー。",
+    "webArtPath": "assets/images/card_art_webp/quests/QST-016.webp"
   },
   {
     "cardType": "quest",
@@ -558,7 +574,8 @@
     "questOperationAutomationCondition": "なし",
     "questOperationImplementationStatus": "対象外",
     "questOperationAutomationConfidence": "高",
-    "questOperationAutomationNote": "運営効果なし。"
+    "questOperationAutomationNote": "運営効果なし。",
+    "webArtPath": "assets/images/card_art_webp/quests/QST-021.webp"
   },
   {
     "cardType": "quest",
@@ -591,7 +608,8 @@
     "questOperationAutomationCondition": "なし",
     "questOperationImplementationStatus": "部分実装済み",
     "questOperationAutomationConfidence": "高",
-    "questOperationAutomationNote": "未公開クエスト山札上1枚を確認表示し、戻す。"
+    "questOperationAutomationNote": "未公開クエスト山札上1枚を確認表示し、戻す。",
+    "webArtPath": "assets/images/card_art_webp/quests/QST-022.webp"
   },
   {
     "cardType": "quest",
@@ -624,7 +642,8 @@
     "questOperationAutomationCondition": "なし",
     "questOperationImplementationStatus": "実装済み",
     "questOperationAutomationConfidence": "高",
-    "questOperationAutomationNote": "クエスト成功/獲得時に1枚ドロー。"
+    "questOperationAutomationNote": "クエスト成功/獲得時に1枚ドロー。",
+    "webArtPath": "assets/images/card_art_webp/quests/QST-024.webp"
   },
   {
     "cardType": "quest",
@@ -657,7 +676,8 @@
     "questOperationAutomationCondition": "なし",
     "questOperationImplementationStatus": "対象外",
     "questOperationAutomationConfidence": "高",
-    "questOperationAutomationNote": "運営効果なし。"
+    "questOperationAutomationNote": "運営効果なし。",
+    "webArtPath": "assets/images/card_art_webp/quests/QST-026.webp"
   },
   {
     "cardType": "quest",
@@ -690,7 +710,8 @@
     "questOperationAutomationCondition": "候補選択",
     "questOperationImplementationStatus": "実装済み",
     "questOperationAutomationConfidence": "高",
-    "questOperationAutomationNote": "市場から条件に合うカード1枚を選び、自分の捨て札に置く。"
+    "questOperationAutomationNote": "市場から条件に合うカード1枚を選び、自分の捨て札に置く。",
+    "webArtPath": "assets/images/card_art_webp/quests/QST-005.webp"
   },
   {
     "cardType": "quest",
@@ -723,7 +744,8 @@
     "questOperationAutomationCondition": "このターン",
     "questOperationImplementationStatus": "要フラグ追加",
     "questOperationAutomationConfidence": "高",
-    "questOperationAutomationNote": "ドローは自動。turnModifiers.extraQuest += 1。"
+    "questOperationAutomationNote": "ドローは自動。turnModifiers.extraQuest += 1。",
+    "webArtPath": "assets/images/card_art_webp/quests/QST-006.webp"
   },
   {
     "cardType": "quest",
@@ -756,7 +778,8 @@
     "questOperationAutomationCondition": "なし",
     "questOperationImplementationStatus": "対象外",
     "questOperationAutomationConfidence": "高",
-    "questOperationAutomationNote": "運営効果なし。"
+    "questOperationAutomationNote": "運営効果なし。",
+    "webArtPath": "assets/images/card_art_webp/quests/QST-008.webp"
   },
   {
     "cardType": "quest",
@@ -789,7 +812,8 @@
     "questOperationAutomationCondition": "なし",
     "questOperationImplementationStatus": "対象外",
     "questOperationAutomationConfidence": "高",
-    "questOperationAutomationNote": "運営効果なし。"
+    "questOperationAutomationNote": "運営効果なし。",
+    "webArtPath": "assets/images/card_art_webp/quests/QST-013.webp"
   },
   {
     "cardType": "quest",
@@ -822,7 +846,8 @@
     "questOperationAutomationCondition": "なし",
     "questOperationImplementationStatus": "対象外",
     "questOperationAutomationConfidence": "高",
-    "questOperationAutomationNote": "運営効果なし。"
+    "questOperationAutomationNote": "運営効果なし。",
+    "webArtPath": "assets/images/card_art_webp/quests/QST-017.webp"
   },
   {
     "cardType": "quest",
@@ -855,7 +880,8 @@
     "questOperationAutomationCondition": "なし",
     "questOperationImplementationStatus": "実装済み",
     "questOperationAutomationConfidence": "高",
-    "questOperationAutomationNote": "クエスト成功/獲得時に2金を得る。"
+    "questOperationAutomationNote": "クエスト成功/獲得時に2金を得る。",
+    "webArtPath": "assets/images/card_art_webp/quests/QST-023.webp"
   },
   {
     "cardType": "quest",
@@ -888,7 +914,8 @@
     "questOperationAutomationCondition": "なし",
     "questOperationImplementationStatus": "実装済み",
     "questOperationAutomationConfidence": "高",
-    "questOperationAutomationNote": "クエスト成功/獲得時に2金を得る。"
+    "questOperationAutomationNote": "クエスト成功/獲得時に2金を得る。",
+    "webArtPath": "assets/images/card_art_webp/quests/QST-025.webp"
   },
   {
     "cardType": "quest",
@@ -921,7 +948,8 @@
     "questOperationAutomationCondition": "なし",
     "questOperationImplementationStatus": "対象外",
     "questOperationAutomationConfidence": "高",
-    "questOperationAutomationNote": "運営効果なし。"
+    "questOperationAutomationNote": "運営効果なし。",
+    "webArtPath": "assets/images/card_art_webp/quests/QST-027.webp"
   },
   {
     "cardType": "quest",
@@ -954,7 +982,8 @@
     "questOperationAutomationCondition": "なし",
     "questOperationImplementationStatus": "実装済み",
     "questOperationAutomationConfidence": "高",
-    "questOperationAutomationNote": "クエスト成功/獲得時に1金を得る。"
+    "questOperationAutomationNote": "クエスト成功/獲得時に1金を得る。",
+    "webArtPath": "assets/images/card_art_webp/quests/QST-029.webp"
   },
   {
     "cardType": "quest",
@@ -987,7 +1016,8 @@
     "questOperationAutomationCondition": "任意",
     "questOperationImplementationStatus": "部分実装済み",
     "questOperationAutomationConfidence": "高",
-    "questOperationAutomationNote": "任意で手札1枚を選んで除外。"
+    "questOperationAutomationNote": "任意で手札1枚を選んで除外。",
+    "webArtPath": "assets/images/card_art_webp/quests/QST-030.webp"
   },
   {
     "cardType": "quest",
@@ -1020,7 +1050,8 @@
     "questOperationAutomationCondition": "このターン",
     "questOperationImplementationStatus": "要フラグ追加",
     "questOperationAutomationConfidence": "高",
-    "questOperationAutomationNote": "turnModifiers.ignoreDangerNullify = true。"
+    "questOperationAutomationNote": "turnModifiers.ignoreDangerNullify = true。",
+    "webArtPath": "assets/images/card_art_webp/quests/QST-031.webp"
   },
   {
     "cardType": "quest",
@@ -1053,7 +1084,8 @@
     "questOperationAutomationCondition": "手札提示",
     "questOperationImplementationStatus": "要フラグ追加",
     "questOperationAutomationConfidence": "高",
-    "questOperationAutomationNote": "手札提示タイミングで防御フラグとして処理。"
+    "questOperationAutomationNote": "手札提示タイミングで防御フラグとして処理。",
+    "webArtPath": "assets/images/card_art_webp/quests/QST-032.webp"
   },
   {
     "cardType": "quest",
@@ -1086,7 +1118,8 @@
     "questOperationAutomationCondition": "なし",
     "questOperationImplementationStatus": "要実装",
     "questOperationAutomationConfidence": "高",
-    "questOperationAutomationNote": "自分は2枚ドロー、他プレイヤー全員は1枚ドロー。"
+    "questOperationAutomationNote": "自分は2枚ドロー、他プレイヤー全員は1枚ドロー。",
+    "webArtPath": "assets/images/card_art_webp/quests/QST-033.webp"
   },
   {
     "cardType": "quest",
@@ -1120,7 +1153,8 @@
     "questOperationImplementationStatus": "実装済み",
     "questOperationAutomationConfidence": "高",
     "questOperationAutomationNote": "OPR-039 先買いの約束と同じ処理。各相手に金策カード候補を出し、なければ公開確認ログ。",
-    "questOperationAutomationPriority": 0
+    "questOperationAutomationPriority": 0,
+    "webArtPath": "assets/images/card_art_webp/quests/QST-034.webp"
   },
   {
     "cardType": "quest",
@@ -1153,7 +1187,8 @@
     "questOperationAutomationCondition": "なし",
     "questOperationImplementationStatus": "対象外",
     "questOperationAutomationConfidence": "高",
-    "questOperationAutomationNote": "運営効果なし。"
+    "questOperationAutomationNote": "運営効果なし。",
+    "webArtPath": "assets/images/card_art_webp/quests/QST-035.webp"
   },
   {
     "cardType": "quest",
@@ -1186,6 +1221,7 @@
     "questOperationAutomationCondition": "なし",
     "questOperationImplementationStatus": "実装済み",
     "questOperationAutomationConfidence": "高",
-    "questOperationAutomationNote": "クエスト成功/獲得時に3金を得る。"
+    "questOperationAutomationNote": "クエスト成功/獲得時に3金を得る。",
+    "webArtPath": "assets/images/card_art_webp/quests/QST-036.webp"
   }
 ]

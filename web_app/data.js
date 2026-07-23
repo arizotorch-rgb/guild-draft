@@ -48,7 +48,8 @@ window.BOARDGAME_DATA = {
       "adventurerFormationStateType": "なし",
       "adventurerFormationInterventionKind": "なし",
       "adventurerFormationInterventionOrder": "対象変更→身代わり→無効化",
-      "adventurerFormationStateNote": "隊列効果なし。"
+      "adventurerFormationStateNote": "隊列効果なし。",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-001.webp"
     },
     {
       "cardType": "adventurer",
@@ -98,7 +99,8 @@ window.BOARDGAME_DATA = {
       "adventurerFormationStateType": "なし",
       "adventurerFormationInterventionKind": "なし",
       "adventurerFormationInterventionOrder": "対象変更→身代わり→無効化",
-      "adventurerFormationStateNote": "隊列効果なし。"
+      "adventurerFormationStateNote": "隊列効果なし。",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-004.webp"
     },
     {
       "cardType": "adventurer",
@@ -148,7 +150,8 @@ window.BOARDGAME_DATA = {
       "adventurerFormationStateType": "単発",
       "adventurerFormationInterventionKind": "身代わり",
       "adventurerFormationInterventionOrder": "対象変更→身代わり→無効化",
-      "adventurerFormationStateNote": "単発効果として危険解決レイヤーで管理。"
+      "adventurerFormationStateNote": "単発効果として危険解決レイヤーで管理。",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-006.webp"
     },
     {
       "cardType": "adventurer",
@@ -198,7 +201,8 @@ window.BOARDGAME_DATA = {
       "adventurerFormationStateType": "単発",
       "adventurerFormationInterventionKind": "無効化",
       "adventurerFormationInterventionOrder": "対象変更→身代わり→無効化",
-      "adventurerFormationStateNote": "単発効果として危険解決レイヤーで管理。"
+      "adventurerFormationStateNote": "単発効果として危険解決レイヤーで管理。",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-007.webp"
     },
     {
       "cardType": "adventurer",
@@ -248,7 +252,8 @@ window.BOARDGAME_DATA = {
       "adventurerFormationStateType": "なし",
       "adventurerFormationInterventionKind": "なし",
       "adventurerFormationInterventionOrder": "対象変更→身代わり→無効化",
-      "adventurerFormationStateNote": "隊列効果なし。"
+      "adventurerFormationStateNote": "隊列効果なし。",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-008.webp"
     },
     {
       "cardType": "adventurer",
@@ -298,7 +303,8 @@ window.BOARDGAME_DATA = {
       "adventurerFormationStateType": "単発",
       "adventurerFormationInterventionKind": "対象変更",
       "adventurerFormationInterventionOrder": "対象変更→身代わり→無効化",
-      "adventurerFormationStateNote": "単発効果として危険解決レイヤーで管理。"
+      "adventurerFormationStateNote": "単発効果として危険解決レイヤーで管理。",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-016.webp"
     },
     {
       "cardType": "adventurer",
@@ -348,7 +354,8 @@ window.BOARDGAME_DATA = {
       "adventurerFormationStateType": "単発",
       "adventurerFormationInterventionKind": "無効化",
       "adventurerFormationInterventionOrder": "対象変更→身代わり→無効化",
-      "adventurerFormationStateNote": "単発効果として危険解決レイヤーで管理。"
+      "adventurerFormationStateNote": "単発効果として危険解決レイヤーで管理。",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-017.webp"
     },
     {
       "cardType": "adventurer",
@@ -398,7 +405,8 @@ window.BOARDGAME_DATA = {
       "adventurerFormationStateType": "単発",
       "adventurerFormationInterventionKind": "通常",
       "adventurerFormationInterventionOrder": "対象変更→身代わり→無効化",
-      "adventurerFormationStateNote": "単発効果として危険解決レイヤーで管理。"
+      "adventurerFormationStateNote": "単発効果として危険解決レイヤーで管理。",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-020.webp"
     },
     {
       "cardType": "adventurer",
@@ -448,7 +456,8 @@ window.BOARDGAME_DATA = {
       "adventurerFormationStateType": "なし",
       "adventurerFormationInterventionKind": "なし",
       "adventurerFormationInterventionOrder": "対象変更→身代わり→無効化",
-      "adventurerFormationStateNote": "隊列効果なし。"
+      "adventurerFormationStateNote": "隊列効果なし。",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-021.webp"
     },
     {
       "cardType": "adventurer",
@@ -498,7 +507,8 @@ window.BOARDGAME_DATA = {
       "adventurerFormationStateType": "単発",
       "adventurerFormationInterventionKind": "無効化",
       "adventurerFormationInterventionOrder": "対象変更→身代わり→無効化",
-      "adventurerFormationStateNote": "単発効果として危険解決レイヤーで管理。"
+      "adventurerFormationStateNote": "単発効果として危険解決レイヤーで管理。",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-025.webp"
     },
     {
       "cardType": "adventurer",
@@ -548,7 +558,8 @@ window.BOARDGAME_DATA = {
       "adventurerFormationStateType": "単発",
       "adventurerFormationInterventionKind": "通常",
       "adventurerFormationInterventionOrder": "対象変更→身代わり→無効化",
-      "adventurerFormationStateNote": "単発効果として危険解決レイヤーで管理。"
+      "adventurerFormationStateNote": "単発効果として危険解決レイヤーで管理。",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-005.webp"
     },
     {
       "cardType": "adventurer",
@@ -598,7 +609,8 @@ window.BOARDGAME_DATA = {
       "adventurerFormationStateType": "単発",
       "adventurerFormationInterventionKind": "対象変更",
       "adventurerFormationInterventionOrder": "対象変更→身代わり→無効化",
-      "adventurerFormationStateNote": "単発効果として危険解決レイヤーで管理。"
+      "adventurerFormationStateNote": "単発効果として危険解決レイヤーで管理。",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-009.webp"
     },
     {
       "cardType": "adventurer",
@@ -648,7 +660,8 @@ window.BOARDGAME_DATA = {
       "adventurerFormationStateType": "なし",
       "adventurerFormationInterventionKind": "なし",
       "adventurerFormationInterventionOrder": "対象変更→身代わり→無効化",
-      "adventurerFormationStateNote": "隊列効果なし。"
+      "adventurerFormationStateNote": "隊列効果なし。",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-010.webp"
     },
     {
       "cardType": "adventurer",
@@ -698,7 +711,8 @@ window.BOARDGAME_DATA = {
       "adventurerFormationStateType": "なし",
       "adventurerFormationInterventionKind": "なし",
       "adventurerFormationInterventionOrder": "対象変更→身代わり→無効化",
-      "adventurerFormationStateNote": "隊列効果なし。"
+      "adventurerFormationStateNote": "隊列効果なし。",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-018.webp"
     },
     {
       "cardType": "adventurer",
@@ -748,7 +762,8 @@ window.BOARDGAME_DATA = {
       "adventurerFormationStateType": "常時",
       "adventurerFormationInterventionKind": "無効化",
       "adventurerFormationInterventionOrder": "対象変更→身代わり→無効化",
-      "adventurerFormationStateNote": "常時効果として危険解決レイヤーで管理。"
+      "adventurerFormationStateNote": "常時効果として危険解決レイヤーで管理。",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-019.webp"
     },
     {
       "cardType": "adventurer",
@@ -798,7 +813,8 @@ window.BOARDGAME_DATA = {
       "adventurerFormationStateType": "単発",
       "adventurerFormationInterventionKind": "無効化",
       "adventurerFormationInterventionOrder": "対象変更→身代わり→無効化",
-      "adventurerFormationStateNote": "単発効果として危険解決レイヤーで管理。"
+      "adventurerFormationStateNote": "単発効果として危険解決レイヤーで管理。",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-022.webp"
     },
     {
       "cardType": "adventurer",
@@ -848,7 +864,8 @@ window.BOARDGAME_DATA = {
       "adventurerFormationStateType": "なし",
       "adventurerFormationInterventionKind": "なし",
       "adventurerFormationInterventionOrder": "対象変更→身代わり→無効化",
-      "adventurerFormationStateNote": "隊列効果なし。"
+      "adventurerFormationStateNote": "隊列効果なし。",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-024.webp"
     },
     {
       "cardType": "adventurer",
@@ -898,7 +915,8 @@ window.BOARDGAME_DATA = {
       "adventurerFormationStateType": "単発",
       "adventurerFormationInterventionKind": "身代わり",
       "adventurerFormationInterventionOrder": "対象変更→身代わり→無効化",
-      "adventurerFormationStateNote": "単発効果として危険解決レイヤーで管理。"
+      "adventurerFormationStateNote": "単発効果として危険解決レイヤーで管理。",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-003.webp"
     },
     {
       "cardType": "adventurer",
@@ -948,7 +966,8 @@ window.BOARDGAME_DATA = {
       "adventurerFormationStateType": "単発",
       "adventurerFormationInterventionKind": "身代わり",
       "adventurerFormationInterventionOrder": "対象変更→身代わり→無効化",
-      "adventurerFormationStateNote": "単発効果として危険解決レイヤーで管理。"
+      "adventurerFormationStateNote": "単発効果として危険解決レイヤーで管理。",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-023.webp"
     },
     {
       "cardType": "adventurer",
@@ -998,7 +1017,8 @@ window.BOARDGAME_DATA = {
       "adventurerFormationStateType": "単発",
       "adventurerFormationInterventionKind": "身代わり",
       "adventurerFormationInterventionOrder": "対象変更→身代わり→無効化",
-      "adventurerFormationStateNote": "単発効果として危険解決レイヤーで管理。"
+      "adventurerFormationStateNote": "単発効果として危険解決レイヤーで管理。",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-011.webp"
     },
     {
       "cardType": "adventurer",
@@ -1048,7 +1068,8 @@ window.BOARDGAME_DATA = {
       "adventurerFormationStateType": "単発",
       "adventurerFormationInterventionKind": "無効化",
       "adventurerFormationInterventionOrder": "対象変更→身代わり→無効化",
-      "adventurerFormationStateNote": "単発効果として危険解決レイヤーで管理。"
+      "adventurerFormationStateNote": "単発効果として危険解決レイヤーで管理。",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-013.webp"
     },
     {
       "cardType": "adventurer",
@@ -1098,7 +1119,8 @@ window.BOARDGAME_DATA = {
       "adventurerFormationStateType": "常時",
       "adventurerFormationInterventionKind": "無効化",
       "adventurerFormationInterventionOrder": "対象変更→身代わり→無効化",
-      "adventurerFormationStateNote": "常時効果として危険解決レイヤーで管理。"
+      "adventurerFormationStateNote": "常時効果として危険解決レイヤーで管理。",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-014.webp"
     },
     {
       "cardType": "adventurer",
@@ -1148,7 +1170,8 @@ window.BOARDGAME_DATA = {
       "adventurerFormationStateType": "単発",
       "adventurerFormationInterventionKind": "無効化",
       "adventurerFormationInterventionOrder": "対象変更→身代わり→無効化",
-      "adventurerFormationStateNote": "単発効果として危険解決レイヤーで管理。"
+      "adventurerFormationStateNote": "単発効果として危険解決レイヤーで管理。",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-026.webp"
     },
     {
       "cardType": "adventurer",
@@ -1198,7 +1221,8 @@ window.BOARDGAME_DATA = {
       "adventurerFormationStateType": "常時",
       "adventurerFormationInterventionKind": "無効化",
       "adventurerFormationInterventionOrder": "対象変更→身代わり→無効化",
-      "adventurerFormationStateNote": "常時効果として危険解決レイヤーで管理。"
+      "adventurerFormationStateNote": "常時効果として危険解決レイヤーで管理。",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-027.webp"
     },
     {
       "cardType": "adventurer",
@@ -1248,7 +1272,8 @@ window.BOARDGAME_DATA = {
       "adventurerFormationStateType": "なし",
       "adventurerFormationInterventionKind": "なし",
       "adventurerFormationInterventionOrder": "対象変更→身代わり→無効化",
-      "adventurerFormationStateNote": "隊列効果なし。"
+      "adventurerFormationStateNote": "隊列効果なし。",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-028.webp"
     },
     {
       "cardType": "adventurer",
@@ -1298,7 +1323,8 @@ window.BOARDGAME_DATA = {
       "adventurerFormationStateType": "単発",
       "adventurerFormationInterventionKind": "通常",
       "adventurerFormationInterventionOrder": "対象変更→身代わり→無効化",
-      "adventurerFormationStateNote": "危険カードによる離脱/除外の解決後に、山札公開と冒険者の追加参加を単発処理する。"
+      "adventurerFormationStateNote": "危険カードによる離脱/除外の解決後に、山札公開と冒険者の追加参加を単発処理する。",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-031.webp"
     },
     {
       "cardType": "adventurer",
@@ -1348,7 +1374,8 @@ window.BOARDGAME_DATA = {
       "adventurerFormationStateType": "単発",
       "adventurerFormationInterventionKind": "事前/後処理",
       "adventurerFormationInterventionOrder": "対象変更→身代わり→無効化",
-      "adventurerFormationStateNote": "危険カードを引く直前の事前処理として、危険山札上1枚の上/下配置を選択する。"
+      "adventurerFormationStateNote": "危険カードを引く直前の事前処理として、危険山札上1枚の上/下配置を選択する。",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-012.webp"
     },
     {
       "cardType": "adventurer",
@@ -1398,7 +1425,8 @@ window.BOARDGAME_DATA = {
       "adventurerFormationStateType": "常時",
       "adventurerFormationInterventionKind": "事前/後処理",
       "adventurerFormationInterventionOrder": "対象変更→身代わり→無効化",
-      "adventurerFormationStateNote": "常時効果として危険解決レイヤーで管理。"
+      "adventurerFormationStateNote": "常時効果として危険解決レイヤーで管理。",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-029.webp"
     },
     {
       "cardType": "adventurer",
@@ -1448,7 +1476,8 @@ window.BOARDGAME_DATA = {
       "adventurerFormationStateType": "なし",
       "adventurerFormationInterventionKind": "なし",
       "adventurerFormationInterventionOrder": "対象変更→身代わり→無効化",
-      "adventurerFormationStateNote": "隊列効果なし。"
+      "adventurerFormationStateNote": "隊列効果なし。",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-030.webp"
     },
     {
       "cardType": "adventurer",
@@ -1498,7 +1527,8 @@ window.BOARDGAME_DATA = {
       "adventurerFormationStateType": "単発",
       "adventurerFormationInterventionKind": "通常",
       "adventurerFormationInterventionOrder": "対象変更→身代わり→無効化",
-      "adventurerFormationStateNote": "危険カード公開後、公開時効果の発動前に引き直し確認を差し込む。"
+      "adventurerFormationStateNote": "危険カード公開後、公開時効果の発動前に引き直し確認を差し込む。",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-037.webp"
     },
     {
       "cardType": "adventurer",
@@ -1548,7 +1578,8 @@ window.BOARDGAME_DATA = {
       "adventurerFormationStateType": "単発",
       "adventurerFormationInterventionKind": "事前/後処理",
       "adventurerFormationInterventionOrder": "対象変更→身代わり→無効化",
-      "adventurerFormationStateNote": "単発効果として危険解決レイヤーで管理。"
+      "adventurerFormationStateNote": "単発効果として危険解決レイヤーで管理。",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-032.webp"
     },
     {
       "cardType": "adventurer",
@@ -1598,7 +1629,8 @@ window.BOARDGAME_DATA = {
       "adventurerFormationStateType": "単発",
       "adventurerFormationInterventionKind": "通常",
       "adventurerFormationInterventionOrder": "対象変更→身代わり→無効化",
-      "adventurerFormationStateNote": "単発効果として危険解決レイヤーで管理。"
+      "adventurerFormationStateNote": "単発効果として危険解決レイヤーで管理。",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-033.webp"
     },
     {
       "cardType": "adventurer",
@@ -1648,7 +1680,8 @@ window.BOARDGAME_DATA = {
       "adventurerFormationStateType": "継続",
       "adventurerFormationInterventionKind": "無効化",
       "adventurerFormationInterventionOrder": "対象変更→身代わり→無効化",
-      "adventurerFormationStateNote": "自身対象時の無効化後、クエスト中のパーティ離脱/除外無効フラグとして管理。"
+      "adventurerFormationStateNote": "自身対象時の無効化後、クエスト中のパーティ離脱/除外無効フラグとして管理。",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-038.webp"
     },
     {
       "cardType": "adventurer",
@@ -1698,7 +1731,8 @@ window.BOARDGAME_DATA = {
       "adventurerFormationStateType": "継続",
       "adventurerFormationInterventionKind": "通常",
       "adventurerFormationInterventionOrder": "対象変更→身代わり→無効化",
-      "adventurerFormationStateNote": "未公開クエスト挑戦時の危険カード枚数補正として結果に保持。"
+      "adventurerFormationStateNote": "未公開クエスト挑戦時の危険カード枚数補正として結果に保持。",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-015.webp"
     },
     {
       "cardType": "adventurer",
@@ -1748,7 +1782,8 @@ window.BOARDGAME_DATA = {
       "adventurerFormationStateType": "単発",
       "adventurerFormationInterventionKind": "無効化",
       "adventurerFormationInterventionOrder": "対象変更→身代わり→無効化",
-      "adventurerFormationStateNote": "単発効果として危険解決レイヤーで管理。"
+      "adventurerFormationStateNote": "単発効果として危険解決レイヤーで管理。",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-034.webp"
     },
     {
       "cardType": "adventurer",
@@ -1798,7 +1833,8 @@ window.BOARDGAME_DATA = {
       "adventurerFormationStateType": "単発",
       "adventurerFormationInterventionKind": "無効化",
       "adventurerFormationInterventionOrder": "対象変更→身代わり→無効化",
-      "adventurerFormationStateNote": "単発効果として危険解決レイヤーで管理。"
+      "adventurerFormationStateNote": "単発効果として危険解決レイヤーで管理。",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-036.webp"
     },
     {
       "cardType": "adventurer",
@@ -1848,7 +1884,8 @@ window.BOARDGAME_DATA = {
       "adventurerFormationStateType": "常時",
       "adventurerFormationInterventionKind": "無効化",
       "adventurerFormationInterventionOrder": "対象変更→身代わり→無効化",
-      "adventurerFormationStateNote": "常時効果として危険解決レイヤーで管理。"
+      "adventurerFormationStateNote": "常時効果として危険解決レイヤーで管理。",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-039.webp"
     },
     {
       "cardType": "adventurer",
@@ -1898,7 +1935,8 @@ window.BOARDGAME_DATA = {
       "adventurerFormationStateType": "単発",
       "adventurerFormationInterventionKind": "無効化",
       "adventurerFormationInterventionOrder": "対象変更→身代わり→無効化",
-      "adventurerFormationStateNote": "単発効果として危険解決レイヤーで管理。"
+      "adventurerFormationStateNote": "単発効果として危険解決レイヤーで管理。",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-035.webp"
     },
     {
       "cardType": "adventurer",
@@ -1948,7 +1986,8 @@ window.BOARDGAME_DATA = {
       "adventurerFormationStateType": "単発",
       "adventurerFormationInterventionKind": "無効化",
       "adventurerFormationInterventionOrder": "対象変更→身代わり→無効化",
-      "adventurerFormationStateNote": "単発効果として危険解決レイヤーで管理。"
+      "adventurerFormationStateNote": "単発効果として危険解決レイヤーで管理。",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-040.webp"
     },
     {
       "cardType": "adventurer",
@@ -1998,7 +2037,8 @@ window.BOARDGAME_DATA = {
       "adventurerFormationStateType": "常時",
       "adventurerFormationInterventionKind": "無効化",
       "adventurerFormationInterventionOrder": "対象変更→身代わり→無効化",
-      "adventurerFormationStateNote": "常時効果として危険解決レイヤーで管理。"
+      "adventurerFormationStateNote": "常時効果として危険解決レイヤーで管理。",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-041.webp"
     },
     {
       "cardType": "adventurer",
@@ -2048,7 +2088,8 @@ window.BOARDGAME_DATA = {
       "adventurerFormationStateType": "なし",
       "adventurerFormationInterventionKind": "なし",
       "adventurerFormationInterventionOrder": "対象変更→身代わり→無効化",
-      "adventurerFormationStateNote": "隊列効果なし。"
+      "adventurerFormationStateNote": "隊列効果なし。",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-042.webp"
     },
     {
       "cardType": "adventurer",
@@ -2098,7 +2139,8 @@ window.BOARDGAME_DATA = {
       "adventurerFormationStateType": "なし",
       "adventurerFormationInterventionKind": "なし",
       "adventurerFormationInterventionOrder": "対象変更→身代わり→無効化",
-      "adventurerFormationStateNote": "隊列効果なし。"
+      "adventurerFormationStateNote": "隊列効果なし。",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-043.webp"
     },
     {
       "cardType": "adventurer",
@@ -2148,7 +2190,8 @@ window.BOARDGAME_DATA = {
       "adventurerFormationStateType": "なし",
       "adventurerFormationInterventionKind": "なし",
       "adventurerFormationInterventionOrder": "対象変更→身代わり→無効化",
-      "adventurerFormationStateNote": "隊列効果なし。"
+      "adventurerFormationStateNote": "隊列効果なし。",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-044.webp"
     },
     {
       "cardType": "adventurer",
@@ -2198,7 +2241,8 @@ window.BOARDGAME_DATA = {
       "adventurerFormationStateType": "なし",
       "adventurerFormationInterventionKind": "なし",
       "adventurerFormationInterventionOrder": "対象変更→身代わり→無効化",
-      "adventurerFormationStateNote": "隊列効果なし。"
+      "adventurerFormationStateNote": "隊列効果なし。",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-045.webp"
     },
     {
       "cardType": "adventurer",
@@ -2248,7 +2292,8 @@ window.BOARDGAME_DATA = {
       "adventurerFormationStateType": "常時",
       "adventurerFormationInterventionKind": "無効化",
       "adventurerFormationInterventionOrder": "対象変更→身代わり→無効化",
-      "adventurerFormationStateNote": "常時効果として危険解決レイヤーで管理。"
+      "adventurerFormationStateNote": "常時効果として危険解決レイヤーで管理。",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-046.webp"
     },
     {
       "cardType": "adventurer",
@@ -2298,7 +2343,8 @@ window.BOARDGAME_DATA = {
       "adventurerFormationStateType": "なし",
       "adventurerFormationInterventionKind": "なし",
       "adventurerFormationInterventionOrder": "対象変更→身代わり→無効化",
-      "adventurerFormationStateNote": "隊列効果なし。"
+      "adventurerFormationStateNote": "隊列効果なし。",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-047.webp"
     },
     {
       "cardType": "adventurer",
@@ -2348,7 +2394,8 @@ window.BOARDGAME_DATA = {
       "adventurerFormationStateType": "単発",
       "adventurerFormationInterventionKind": "身代わり",
       "adventurerFormationInterventionOrder": "対象変更→身代わり→無効化",
-      "adventurerFormationStateNote": "単発効果として危険解決レイヤーで管理。"
+      "adventurerFormationStateNote": "単発効果として危険解決レイヤーで管理。",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-048.webp"
     },
     {
       "cardType": "adventurer",
@@ -2398,7 +2445,8 @@ window.BOARDGAME_DATA = {
       "adventurerFormationStateType": "単発",
       "adventurerFormationInterventionKind": "通常",
       "adventurerFormationInterventionOrder": "対象変更→身代わり→無効化",
-      "adventurerFormationStateNote": "単発効果として危険解決レイヤーで管理。"
+      "adventurerFormationStateNote": "単発効果として危険解決レイヤーで管理。",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-049.webp"
     },
     {
       "cardType": "adventurer",
@@ -2448,7 +2496,8 @@ window.BOARDGAME_DATA = {
       "adventurerFormationStateType": "単発",
       "adventurerFormationInterventionKind": "通常",
       "adventurerFormationInterventionOrder": "対象変更→身代わり→無効化",
-      "adventurerFormationStateNote": "単発効果として危険解決レイヤーで管理。"
+      "adventurerFormationStateNote": "単発効果として危険解決レイヤーで管理。",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-050.webp"
     },
     {
       "cardType": "adventurer",
@@ -2498,7 +2547,8 @@ window.BOARDGAME_DATA = {
       "adventurerFormationStateType": "常時",
       "adventurerFormationInterventionKind": "無効化",
       "adventurerFormationInterventionOrder": "対象変更→身代わり→無効化",
-      "adventurerFormationStateNote": "常時効果として危険解決レイヤーで管理。"
+      "adventurerFormationStateNote": "常時効果として危険解決レイヤーで管理。",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-051.webp"
     },
     {
       "cardType": "adventurer",
@@ -2548,7 +2598,8 @@ window.BOARDGAME_DATA = {
       "adventurerFormationStateType": "単発",
       "adventurerFormationInterventionKind": "通常",
       "adventurerFormationInterventionOrder": "対象変更→身代わり→無効化",
-      "adventurerFormationStateNote": "単発効果として危険解決レイヤーで管理。"
+      "adventurerFormationStateNote": "単発効果として危険解決レイヤーで管理。",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-052.webp"
     },
     {
       "cardType": "adventurer",
@@ -2592,7 +2643,8 @@ window.BOARDGAME_DATA = {
       "adventurerFormationAutomationCondition": "なし",
       "adventurerFormationImplementationStatus": "対象外",
       "adventurerFormationAutomationConfidence": "高",
-      "adventurerFormationAutomationNote": "隊列効果なし。"
+      "adventurerFormationAutomationNote": "隊列効果なし。",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-053.webp"
     }
   ],
   "operations": [
@@ -2622,7 +2674,8 @@ window.BOARDGAME_DATA = {
       "operationImplementationStatus": "選択UI",
       "operationAutomationNote": "金獲得は自動。自己除外は任意選択で処理する。",
       "operationAutomationConfidence": "高",
-      "operationAutomationPriority": 0
+      "operationAutomationPriority": 0,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-001.webp"
     },
     {
       "cardType": "operation",
@@ -2650,7 +2703,8 @@ window.BOARDGAME_DATA = {
       "operationImplementationStatus": "実装済み",
       "operationAutomationNote": "即時に1金を得る。",
       "operationAutomationConfidence": "高",
-      "operationAutomationPriority": 0
+      "operationAutomationPriority": 0,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-002.webp"
     },
     {
       "cardType": "operation",
@@ -2678,7 +2732,8 @@ window.BOARDGAME_DATA = {
       "operationImplementationStatus": "実装済み",
       "operationAutomationNote": "選択した手札1枚を捨て札にして2枚ドロー。",
       "operationAutomationConfidence": "高",
-      "operationAutomationPriority": 0
+      "operationAutomationPriority": 0,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-003.webp"
     },
     {
       "cardType": "operation",
@@ -2706,7 +2761,8 @@ window.BOARDGAME_DATA = {
       "operationImplementationStatus": "要UI追加",
       "operationAutomationNote": "山札上3枚を表示し、冒険者1枚を選択して手札へ。残りは捨て札。",
       "operationAutomationConfidence": "高",
-      "operationAutomationPriority": 0
+      "operationAutomationPriority": 0,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-004.webp"
     },
     {
       "cardType": "operation",
@@ -2734,7 +2790,8 @@ window.BOARDGAME_DATA = {
       "operationImplementationStatus": "実装済み",
       "operationAutomationNote": "即時に2金を得る。",
       "operationAutomationConfidence": "高",
-      "operationAutomationPriority": 0
+      "operationAutomationPriority": 0,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-006.webp"
     },
     {
       "cardType": "operation",
@@ -2762,7 +2819,8 @@ window.BOARDGAME_DATA = {
       "operationImplementationStatus": "部分実装済み",
       "operationAutomationNote": "ドローは自動。市場山札上を表示し、市場カード1枚との入替を選択。",
       "operationAutomationConfidence": "高",
-      "operationAutomationPriority": 0
+      "operationAutomationPriority": 0,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-009.webp"
     },
     {
       "cardType": "operation",
@@ -2790,7 +2848,8 @@ window.BOARDGAME_DATA = {
       "operationImplementationStatus": "実装済み",
       "operationAutomationNote": "除外する手札を選んだ場合のみ1枚ドロー。",
       "operationAutomationConfidence": "高",
-      "operationAutomationPriority": 0
+      "operationAutomationPriority": 0,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-012.webp"
     },
     {
       "cardType": "operation",
@@ -2818,7 +2877,8 @@ window.BOARDGAME_DATA = {
       "operationImplementationStatus": "要フラグ追加",
       "operationAutomationNote": "turnModifiers.leadershipBonus += 1。クエスト挑戦時に参照。",
       "operationAutomationConfidence": "高",
-      "operationAutomationPriority": 1
+      "operationAutomationPriority": 1,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-014.webp"
     },
     {
       "cardType": "operation",
@@ -2846,7 +2906,8 @@ window.BOARDGAME_DATA = {
       "operationImplementationStatus": "部分実装済み",
       "operationAutomationNote": "ドローは自動。統率+1は継続フラグに積む。",
       "operationAutomationConfidence": "高",
-      "operationAutomationPriority": 1
+      "operationAutomationPriority": 1,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-019.webp"
     },
     {
       "cardType": "operation",
@@ -2874,7 +2935,8 @@ window.BOARDGAME_DATA = {
       "operationImplementationStatus": "部分実装済み",
       "operationAutomationNote": "金は自動。未公開クエスト1枚を公開するか選択。",
       "operationAutomationConfidence": "高",
-      "operationAutomationPriority": 0
+      "operationAutomationPriority": 0,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-023.webp"
     },
     {
       "cardType": "operation",
@@ -2902,7 +2964,8 @@ window.BOARDGAME_DATA = {
       "operationImplementationStatus": "要フラグ追加",
       "operationAutomationNote": "金は自動。turnModifiers.ignoreDangerNullify = true。",
       "operationAutomationConfidence": "高",
-      "operationAutomationPriority": 2
+      "operationAutomationPriority": 2,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-024.webp"
     },
     {
       "cardType": "operation",
@@ -2930,7 +2993,8 @@ window.BOARDGAME_DATA = {
       "operationImplementationStatus": "実装済み",
       "operationAutomationNote": "選択後に2枚ドローし1金を得る。",
       "operationAutomationConfidence": "高",
-      "operationAutomationPriority": 0
+      "operationAutomationPriority": 0,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-025.webp"
     },
     {
       "cardType": "operation",
@@ -2958,7 +3022,8 @@ window.BOARDGAME_DATA = {
       "operationImplementationStatus": "要フラグ追加",
       "operationAutomationNote": "turnModifiers.preventNextDangerLeave = true。危険処理時に消費。",
       "operationAutomationConfidence": "高",
-      "operationAutomationPriority": 2
+      "operationAutomationPriority": 2,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-026.webp"
     },
     {
       "cardType": "operation",
@@ -2986,7 +3051,8 @@ window.BOARDGAME_DATA = {
       "operationImplementationStatus": "要UI追加",
       "operationAutomationNote": "危険山札上1枚を表示し、上/下を選ぶ。1金は自動。",
       "operationAutomationConfidence": "高",
-      "operationAutomationPriority": 0
+      "operationAutomationPriority": 0,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-027.webp"
     },
     {
       "cardType": "operation",
@@ -3014,7 +3080,8 @@ window.BOARDGAME_DATA = {
       "operationImplementationStatus": "実装済み",
       "operationAutomationNote": "市場から2コスト以下のカードを選んで捨て札へ。",
       "operationAutomationConfidence": "高",
-      "operationAutomationPriority": 0
+      "operationAutomationPriority": 0,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-028.webp"
     },
     {
       "cardType": "operation",
@@ -3042,7 +3109,8 @@ window.BOARDGAME_DATA = {
       "operationImplementationStatus": "要UI追加",
       "operationAutomationNote": "除外する手札を選んだ場合のみ1金を得る。",
       "operationAutomationConfidence": "高",
-      "operationAutomationPriority": 0
+      "operationAutomationPriority": 0,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-029.webp"
     },
     {
       "cardType": "operation",
@@ -3070,7 +3138,8 @@ window.BOARDGAME_DATA = {
       "operationImplementationStatus": "部分実装済み",
       "operationAutomationNote": "対象プレイヤー選択後、手札からランダム1枚を捨て札へ。",
       "operationAutomationConfidence": "高",
-      "operationAutomationPriority": 0
+      "operationAutomationPriority": 0,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-038.webp"
     },
     {
       "cardType": "operation",
@@ -3098,7 +3167,8 @@ window.BOARDGAME_DATA = {
       "operationImplementationStatus": "部分実装済み",
       "operationAutomationNote": "各相手に金策カード候補を出し、なければ公開確認ログ。",
       "operationAutomationConfidence": "中",
-      "operationAutomationPriority": 0
+      "operationAutomationPriority": 0,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-039.webp"
     },
     {
       "cardType": "operation",
@@ -3126,7 +3196,8 @@ window.BOARDGAME_DATA = {
       "operationImplementationStatus": "部分実装済み",
       "operationAutomationNote": "turnModifiers.cannotQuest = true。相手は冒険者1枚選択。",
       "operationAutomationConfidence": "高",
-      "operationAutomationPriority": 0
+      "operationAutomationPriority": 0,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-040.webp"
     },
     {
       "cardType": "operation",
@@ -3154,7 +3225,8 @@ window.BOARDGAME_DATA = {
       "operationImplementationStatus": "実装済み",
       "operationAutomationNote": "市場にある3コスト以下の冒険者のみ選択可能。獲得後、このカード自身を除外。候補がない場合は処理しない。",
       "operationAutomationConfidence": "高",
-      "operationAutomationPriority": 0
+      "operationAutomationPriority": 0,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-005.webp"
     },
     {
       "cardType": "operation",
@@ -3182,7 +3254,8 @@ window.BOARDGAME_DATA = {
       "operationImplementationStatus": "実装済み",
       "operationAutomationNote": "即時に3金を得る。",
       "operationAutomationConfidence": "高",
-      "operationAutomationPriority": 0
+      "operationAutomationPriority": 0,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-007.webp"
     },
     {
       "cardType": "operation",
@@ -3210,7 +3283,8 @@ window.BOARDGAME_DATA = {
       "operationImplementationStatus": "要自己移動追加",
       "operationAutomationNote": "2金獲得後、このカード自身を除外。",
       "operationAutomationConfidence": "高",
-      "operationAutomationPriority": 0
+      "operationAutomationPriority": 0,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-008.webp"
     },
     {
       "cardType": "operation",
@@ -3238,7 +3312,8 @@ window.BOARDGAME_DATA = {
       "operationImplementationStatus": "実装済み",
       "operationAutomationNote": "山札上2枚を表示し、任意の枚数を除外。除外しなかったカードは順番を保って山札の上に戻す。除外枚数×1金。",
       "operationAutomationConfidence": "高",
-      "operationAutomationPriority": 0
+      "operationAutomationPriority": 0,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-010.webp"
     },
     {
       "cardType": "operation",
@@ -3266,7 +3341,8 @@ window.BOARDGAME_DATA = {
       "operationImplementationStatus": "部分実装済み",
       "operationAutomationNote": "ドロー後、捨て札の冒険者1枚を選択して除外。",
       "operationAutomationConfidence": "高",
-      "operationAutomationPriority": 0
+      "operationAutomationPriority": 0,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-013.webp"
     },
     {
       "cardType": "operation",
@@ -3294,7 +3370,8 @@ window.BOARDGAME_DATA = {
       "operationImplementationStatus": "部分実装済み",
       "operationAutomationNote": "手札保持中は妨害無効化を提示可能。提示時は妨害無効のみ。運営効果として使用した場合は2金を得る。",
       "operationAutomationConfidence": "中",
-      "operationAutomationPriority": 2
+      "operationAutomationPriority": 2,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-015.webp"
     },
     {
       "cardType": "operation",
@@ -3322,7 +3399,8 @@ window.BOARDGAME_DATA = {
       "operationImplementationStatus": "実装済み",
       "operationAutomationNote": "即時に1金を得て1枚ドロー。",
       "operationAutomationConfidence": "高",
-      "operationAutomationPriority": 0
+      "operationAutomationPriority": 0,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-020.webp"
     },
     {
       "cardType": "operation",
@@ -3350,7 +3428,8 @@ window.BOARDGAME_DATA = {
       "operationImplementationStatus": "要フラグ追加",
       "operationAutomationNote": "1金は自動。turnModifiers.marketInspectThenBuy = true。",
       "operationAutomationConfidence": "中",
-      "operationAutomationPriority": 0
+      "operationAutomationPriority": 0,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-030.webp"
     },
     {
       "cardType": "operation",
@@ -3378,7 +3457,8 @@ window.BOARDGAME_DATA = {
       "operationImplementationStatus": "要フラグ追加",
       "operationAutomationNote": "turnModifiers.exileAsLeave = true。危険/効果処理時に選択可。",
       "operationAutomationConfidence": "高",
-      "operationAutomationPriority": 2
+      "operationAutomationPriority": 2,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-031.webp"
     },
     {
       "cardType": "operation",
@@ -3406,7 +3486,8 @@ window.BOARDGAME_DATA = {
       "operationImplementationStatus": "要実装",
       "operationAutomationNote": "1金は自動。相手ごとに山札上を公開し、種類で移動。",
       "operationAutomationConfidence": "高",
-      "operationAutomationPriority": 0
+      "operationAutomationPriority": 0,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-032.webp"
     },
     {
       "cardType": "operation",
@@ -3434,7 +3515,8 @@ window.BOARDGAME_DATA = {
       "operationImplementationStatus": "要フラグ追加",
       "operationAutomationNote": "2金は自動。turnModifiers.buyToDeckTop = true。",
       "operationAutomationConfidence": "高",
-      "operationAutomationPriority": 0
+      "operationAutomationPriority": 0,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-033.webp"
     },
     {
       "cardType": "operation",
@@ -3462,7 +3544,8 @@ window.BOARDGAME_DATA = {
       "operationImplementationStatus": "部分実装済み",
       "operationAutomationNote": "手札保持中は妨害無効化を提示可能。提示時は妨害無効のみ。運営効果として使用した場合はturnModifiers.preventDangerLeaveAll = true。",
       "operationAutomationConfidence": "高",
-      "operationAutomationPriority": 2
+      "operationAutomationPriority": 2,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-034.webp"
     },
     {
       "cardType": "operation",
@@ -3490,7 +3573,8 @@ window.BOARDGAME_DATA = {
       "operationImplementationStatus": "部分実装済み",
       "operationAutomationNote": "対象プレイヤー選択後、相手の手札1枚を選んで捨て札。自分は1金。",
       "operationAutomationConfidence": "高",
-      "operationAutomationPriority": 0
+      "operationAutomationPriority": 0,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-041.webp"
     },
     {
       "cardType": "operation",
@@ -3518,7 +3602,8 @@ window.BOARDGAME_DATA = {
       "operationImplementationStatus": "要UI追加",
       "operationAutomationNote": "手札保持中は妨害無効化を提示可能。提示時は妨害無効のみ。運営効果として使用した場合は山札上3枚から1枚選び手札へ、残り捨て札、1金。",
       "operationAutomationConfidence": "高",
-      "operationAutomationPriority": 2
+      "operationAutomationPriority": 2,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-042.webp"
     },
     {
       "cardType": "operation",
@@ -3546,7 +3631,8 @@ window.BOARDGAME_DATA = {
       "operationImplementationStatus": "実装済み",
       "operationAutomationNote": "自分は1枚ドロー。各相手は冒険者カードを1枚捨て札に置き、その後それぞれ1枚ドロー。冒険者が複数ある相手は選択モーダル。",
       "operationAutomationConfidence": "高",
-      "operationAutomationPriority": 0
+      "operationAutomationPriority": 0,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-043.webp"
     },
     {
       "cardType": "operation",
@@ -3574,7 +3660,8 @@ window.BOARDGAME_DATA = {
       "operationImplementationStatus": "部分実装済み",
       "operationAutomationNote": "手札保持中は妨害無効化を提示可能。提示時は妨害無効のみ。運営効果として使用した場合は2金を得る。",
       "operationAutomationConfidence": "中",
-      "operationAutomationPriority": 2
+      "operationAutomationPriority": 2,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-044.webp"
     },
     {
       "cardType": "operation",
@@ -3602,7 +3689,8 @@ window.BOARDGAME_DATA = {
       "operationImplementationStatus": "実装済み",
       "operationAutomationNote": "市場から3コスト以下のカードを選んで捨て札へ。",
       "operationAutomationConfidence": "高",
-      "operationAutomationPriority": 0
+      "operationAutomationPriority": 0,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-045.webp"
     },
     {
       "cardType": "operation",
@@ -3630,7 +3718,8 @@ window.BOARDGAME_DATA = {
       "operationImplementationStatus": "実装済み",
       "operationAutomationNote": "1枚ドローと2金は自動。任意枚数の手札除外を選択。",
       "operationAutomationConfidence": "高",
-      "operationAutomationPriority": 0
+      "operationAutomationPriority": 0,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-011.webp"
     },
     {
       "cardType": "operation",
@@ -3658,7 +3747,8 @@ window.BOARDGAME_DATA = {
       "operationImplementationStatus": "実装済み",
       "operationAutomationNote": "即時に2金を得て1枚ドロー。",
       "operationAutomationConfidence": "高",
-      "operationAutomationPriority": 0
+      "operationAutomationPriority": 0,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-016.webp"
     },
     {
       "cardType": "operation",
@@ -3686,7 +3776,8 @@ window.BOARDGAME_DATA = {
       "operationImplementationStatus": "要フラグ追加",
       "operationAutomationNote": "turnModifiers.leadershipBonus += 2、preventNextCalamityUntilNextTurn = true。",
       "operationAutomationConfidence": "高",
-      "operationAutomationPriority": 2
+      "operationAutomationPriority": 2,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-017.webp"
     },
     {
       "cardType": "operation",
@@ -3714,7 +3805,8 @@ window.BOARDGAME_DATA = {
       "operationImplementationStatus": "要フラグ追加",
       "operationAutomationNote": "turnModifiers.extraQuest += 1、afterQuestExileParticipants = true。",
       "operationAutomationConfidence": "高",
-      "operationAutomationPriority": 1
+      "operationAutomationPriority": 1,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-021.webp"
     },
     {
       "cardType": "operation",
@@ -3742,7 +3834,8 @@ window.BOARDGAME_DATA = {
       "operationImplementationStatus": "部分実装済み",
       "operationAutomationNote": "2金は自動。turnModifiers.rerollNextDanger = true。",
       "operationAutomationConfidence": "高",
-      "operationAutomationPriority": 3
+      "operationAutomationPriority": 3,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-022.webp"
     },
     {
       "cardType": "operation",
@@ -3770,7 +3863,8 @@ window.BOARDGAME_DATA = {
       "operationImplementationStatus": "要フラグ追加",
       "operationAutomationNote": "2金は自動。このターン次に引く危険カード1枚を無効化する。",
       "operationAutomationConfidence": "中",
-      "operationAutomationPriority": 3
+      "operationAutomationPriority": 3,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-035.webp"
     },
     {
       "cardType": "operation",
@@ -3798,7 +3892,8 @@ window.BOARDGAME_DATA = {
       "operationImplementationStatus": "実装済み",
       "operationAutomationNote": "未公開クエスト山札上1枚を公開クエストへ移動し、turnModifiers.expeditionQuestId に対象を保持。このターンそのクエスト挑戦時のみ危険枚数-1。",
       "operationAutomationConfidence": "高",
-      "operationAutomationPriority": 1
+      "operationAutomationPriority": 1,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-036.webp"
     },
     {
       "cardType": "operation",
@@ -3826,7 +3921,8 @@ window.BOARDGAME_DATA = {
       "operationImplementationStatus": "要UI追加",
       "operationAutomationNote": "自分の手札1枚を選択。相手はランダム1枚を捨て、冒険者なら除外へ変更。",
       "operationAutomationConfidence": "高",
-      "operationAutomationPriority": 0
+      "operationAutomationPriority": 0,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-046.webp"
     },
     {
       "cardType": "operation",
@@ -3854,7 +3950,8 @@ window.BOARDGAME_DATA = {
       "operationImplementationStatus": "部分実装済み",
       "operationAutomationNote": "手札保持中は妨害無効化を提示可能。提示時は妨害無効のみ。運営効果として使用した場合は3金と1枚ドロー。",
       "operationAutomationConfidence": "中",
-      "operationAutomationPriority": 2
+      "operationAutomationPriority": 2,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-047.webp"
     },
     {
       "cardType": "operation",
@@ -3882,7 +3979,8 @@ window.BOARDGAME_DATA = {
       "operationImplementationStatus": "実装済み",
       "operationAutomationNote": "使用カード以外の手札を全除外。未公開クエスト山札の一番上から1枚を自分の捨て札へ。購入/クエスト不可フラグ。",
       "operationAutomationConfidence": "中",
-      "operationAutomationPriority": 0
+      "operationAutomationPriority": 0,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-018.webp"
     },
     {
       "cardType": "operation",
@@ -3910,7 +4008,8 @@ window.BOARDGAME_DATA = {
       "operationImplementationStatus": "要フラグ追加",
       "operationAutomationNote": "2金は自動。turnModifiers.leadershipBonus += 2、battleExploreDangerCountDelta = -1。",
       "operationAutomationConfidence": "高",
-      "operationAutomationPriority": 1
+      "operationAutomationPriority": 1,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-037.webp"
     }
   ],
   "guilds": [
@@ -3929,7 +4028,8 @@ window.BOARDGAME_DATA = {
       "artPath": "assets/images/card_art/guilds/GLD-001.png",
       "framePath": "assets/images/card_frames/guild_default.png",
       "renderedPath": "assets/images/card_rendered/guilds/GLD-001.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/guilds/GLD-001.webp"
     },
     {
       "cardType": "guild",
@@ -3946,7 +4046,8 @@ window.BOARDGAME_DATA = {
       "artPath": "assets/images/card_art/guilds/GLD-002.png",
       "framePath": "assets/images/card_frames/guild_default.png",
       "renderedPath": "assets/images/card_rendered/guilds/GLD-002.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/guilds/GLD-002.webp"
     },
     {
       "cardType": "guild",
@@ -3963,7 +4064,8 @@ window.BOARDGAME_DATA = {
       "artPath": "assets/images/card_art/guilds/GLD-003.png",
       "framePath": "assets/images/card_frames/guild_default.png",
       "renderedPath": "assets/images/card_rendered/guilds/GLD-003.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/guilds/GLD-003.webp"
     },
     {
       "cardType": "guild",
@@ -3980,7 +4082,8 @@ window.BOARDGAME_DATA = {
       "artPath": "assets/images/card_art/guilds/GLD-004.png",
       "framePath": "assets/images/card_frames/guild_default.png",
       "renderedPath": "assets/images/card_rendered/guilds/GLD-004.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/guilds/GLD-004.webp"
     },
     {
       "cardType": "guild",
@@ -3997,7 +4100,8 @@ window.BOARDGAME_DATA = {
       "artPath": "assets/images/card_art/guilds/GLD-005.png",
       "framePath": "assets/images/card_frames/guild_default.png",
       "renderedPath": "assets/images/card_rendered/guilds/GLD-005.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/guilds/GLD-005.webp"
     },
     {
       "cardType": "guild",
@@ -4014,7 +4118,8 @@ window.BOARDGAME_DATA = {
       "artPath": "assets/images/card_art/guilds/GLD-006.png",
       "framePath": "assets/images/card_frames/guild_default.png",
       "renderedPath": "assets/images/card_rendered/guilds/GLD-006.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/guilds/GLD-006.webp"
     },
     {
       "cardType": "guild",
@@ -4031,7 +4136,8 @@ window.BOARDGAME_DATA = {
       "artPath": "assets/images/card_art/guilds/GLD-007.png",
       "framePath": "assets/images/card_frames/guild_default.png",
       "renderedPath": "assets/images/card_rendered/guilds/GLD-007.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/guilds/GLD-007.webp"
     },
     {
       "cardType": "guild",
@@ -4048,7 +4154,8 @@ window.BOARDGAME_DATA = {
       "artPath": "assets/images/card_art/guilds/GLD-008.png",
       "framePath": "assets/images/card_frames/guild_default.png",
       "renderedPath": "assets/images/card_rendered/guilds/GLD-008.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/guilds/GLD-008.webp"
     },
     {
       "cardType": "guild",
@@ -4065,7 +4172,8 @@ window.BOARDGAME_DATA = {
       "artPath": "assets/images/card_art/guilds/GLD-009.png",
       "framePath": "assets/images/card_frames/guild_default.png",
       "renderedPath": "assets/images/card_rendered/guilds/GLD-009.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/guilds/GLD-009.webp"
     },
     {
       "cardType": "guild",
@@ -4082,7 +4190,8 @@ window.BOARDGAME_DATA = {
       "artPath": "assets/images/card_art/guilds/GLD-010.png",
       "framePath": "assets/images/card_frames/guild_default.png",
       "renderedPath": "assets/images/card_rendered/guilds/GLD-010.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/guilds/GLD-010.webp"
     },
     {
       "cardType": "guild",
@@ -4099,7 +4208,8 @@ window.BOARDGAME_DATA = {
       "artPath": "assets/images/card_art/guilds/GLD-011.png",
       "framePath": "assets/images/card_frames/guild_default.png",
       "renderedPath": "assets/images/card_rendered/guilds/GLD-011.png",
-      "imageStatus": "実装済み"
+      "imageStatus": "実装済み",
+      "webArtPath": "assets/images/card_art_webp/guilds/GLD-011.webp"
     }
   ],
   "quests": [
@@ -4135,7 +4245,8 @@ window.BOARDGAME_DATA = {
       "questOperationImplementationStatus": "実装済み",
       "questOperationAutomationConfidence": "高",
       "questOperationAutomationNote": "クエスト成功/獲得時に1枚ドロー。",
-      "questOperationAutomationPriority": -1
+      "questOperationAutomationPriority": -1,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-001.webp"
     },
     {
       "cardType": "quest",
@@ -4169,7 +4280,8 @@ window.BOARDGAME_DATA = {
       "questOperationImplementationStatus": "実装済み",
       "questOperationAutomationConfidence": "高",
       "questOperationAutomationNote": "クエスト成功/獲得時に2金を得る。",
-      "questOperationAutomationPriority": -1
+      "questOperationAutomationPriority": -1,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-002.webp"
     },
     {
       "cardType": "quest",
@@ -4203,7 +4315,8 @@ window.BOARDGAME_DATA = {
       "questOperationImplementationStatus": "対象外",
       "questOperationAutomationConfidence": "高",
       "questOperationAutomationNote": "運営効果なし。",
-      "questOperationAutomationPriority": 0
+      "questOperationAutomationPriority": 0,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-003.webp"
     },
     {
       "cardType": "quest",
@@ -4237,7 +4350,8 @@ window.BOARDGAME_DATA = {
       "questOperationImplementationStatus": "実装済み",
       "questOperationAutomationConfidence": "高",
       "questOperationAutomationNote": "クエスト成功/獲得時に1枚ドロー。",
-      "questOperationAutomationPriority": -1
+      "questOperationAutomationPriority": -1,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-007.webp"
     },
     {
       "cardType": "quest",
@@ -4271,7 +4385,8 @@ window.BOARDGAME_DATA = {
       "questOperationImplementationStatus": "要フラグ追加",
       "questOperationAutomationConfidence": "高",
       "questOperationAutomationNote": "turnModifiers.leadershipBonus += 1。クエスト挑戦時に参照。",
-      "questOperationAutomationPriority": 1
+      "questOperationAutomationPriority": 1,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-010.webp"
     },
     {
       "cardType": "quest",
@@ -4305,7 +4420,8 @@ window.BOARDGAME_DATA = {
       "questOperationImplementationStatus": "実装済み",
       "questOperationAutomationConfidence": "高",
       "questOperationAutomationNote": "クエスト成功/獲得時に2金を得る。",
-      "questOperationAutomationPriority": -1
+      "questOperationAutomationPriority": -1,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-014.webp"
     },
     {
       "cardType": "quest",
@@ -4339,7 +4455,8 @@ window.BOARDGAME_DATA = {
       "questOperationImplementationStatus": "実装済み",
       "questOperationAutomationConfidence": "高",
       "questOperationAutomationNote": "クエスト成功/獲得時に1金を得る。",
-      "questOperationAutomationPriority": -1
+      "questOperationAutomationPriority": -1,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-015.webp"
     },
     {
       "cardType": "quest",
@@ -4373,7 +4490,8 @@ window.BOARDGAME_DATA = {
       "questOperationImplementationStatus": "実装済み",
       "questOperationAutomationConfidence": "高",
       "questOperationAutomationNote": "クエスト成功/獲得時に2金と1枚ドロー。",
-      "questOperationAutomationPriority": -1
+      "questOperationAutomationPriority": -1,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-018.webp"
     },
     {
       "cardType": "quest",
@@ -4407,7 +4525,8 @@ window.BOARDGAME_DATA = {
       "questOperationImplementationStatus": "実装済み",
       "questOperationAutomationConfidence": "高",
       "questOperationAutomationNote": "クエスト成功/獲得時に1金を得る。",
-      "questOperationAutomationPriority": -1
+      "questOperationAutomationPriority": -1,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-019.webp"
     },
     {
       "cardType": "quest",
@@ -4441,7 +4560,8 @@ window.BOARDGAME_DATA = {
       "questOperationImplementationStatus": "実装済み",
       "questOperationAutomationConfidence": "高",
       "questOperationAutomationNote": "クエスト成功/獲得時に1枚ドロー。",
-      "questOperationAutomationPriority": -1
+      "questOperationAutomationPriority": -1,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-020.webp"
     },
     {
       "cardType": "quest",
@@ -4475,7 +4595,8 @@ window.BOARDGAME_DATA = {
       "questOperationImplementationStatus": "実装済み",
       "questOperationAutomationConfidence": "高",
       "questOperationAutomationNote": "クエスト成功/獲得時に1金を得る。",
-      "questOperationAutomationPriority": -1
+      "questOperationAutomationPriority": -1,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-028.webp"
     },
     {
       "cardType": "quest",
@@ -4509,7 +4630,8 @@ window.BOARDGAME_DATA = {
       "questOperationImplementationStatus": "対象外",
       "questOperationAutomationConfidence": "高",
       "questOperationAutomationNote": "運営効果なし。",
-      "questOperationAutomationPriority": 0
+      "questOperationAutomationPriority": 0,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-004.webp"
     },
     {
       "cardType": "quest",
@@ -4543,7 +4665,8 @@ window.BOARDGAME_DATA = {
       "questOperationImplementationStatus": "実装済み",
       "questOperationAutomationConfidence": "高",
       "questOperationAutomationNote": "クエスト成功/獲得時に1金を得る。",
-      "questOperationAutomationPriority": -1
+      "questOperationAutomationPriority": -1,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-009.webp"
     },
     {
       "cardType": "quest",
@@ -4577,7 +4700,8 @@ window.BOARDGAME_DATA = {
       "questOperationImplementationStatus": "実装済み",
       "questOperationAutomationConfidence": "高",
       "questOperationAutomationNote": "手札の運営カード1枚を選択して除外した場合、2枚ドロー。",
-      "questOperationAutomationPriority": -1
+      "questOperationAutomationPriority": -1,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-011.webp"
     },
     {
       "cardType": "quest",
@@ -4611,7 +4735,8 @@ window.BOARDGAME_DATA = {
       "questOperationImplementationStatus": "要UI追加",
       "questOperationAutomationConfidence": "高",
       "questOperationAutomationNote": "手札の冒険者1枚を選び、自分または他プレイヤーの捨て札に置く。置き先選択UIが必要。",
-      "questOperationAutomationPriority": -1
+      "questOperationAutomationPriority": -1,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-012.webp"
     },
     {
       "cardType": "quest",
@@ -4645,7 +4770,8 @@ window.BOARDGAME_DATA = {
       "questOperationImplementationStatus": "実装済み",
       "questOperationAutomationConfidence": "高",
       "questOperationAutomationNote": "クエスト成功/獲得時に2金と1枚ドロー。",
-      "questOperationAutomationPriority": -1
+      "questOperationAutomationPriority": -1,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-016.webp"
     },
     {
       "cardType": "quest",
@@ -4679,7 +4805,8 @@ window.BOARDGAME_DATA = {
       "questOperationImplementationStatus": "対象外",
       "questOperationAutomationConfidence": "高",
       "questOperationAutomationNote": "運営効果なし。",
-      "questOperationAutomationPriority": 0
+      "questOperationAutomationPriority": 0,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-021.webp"
     },
     {
       "cardType": "quest",
@@ -4713,7 +4840,8 @@ window.BOARDGAME_DATA = {
       "questOperationImplementationStatus": "部分実装済み",
       "questOperationAutomationConfidence": "高",
       "questOperationAutomationNote": "未公開クエスト山札上1枚を確認表示し、戻す。",
-      "questOperationAutomationPriority": -1
+      "questOperationAutomationPriority": -1,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-022.webp"
     },
     {
       "cardType": "quest",
@@ -4747,7 +4875,8 @@ window.BOARDGAME_DATA = {
       "questOperationImplementationStatus": "実装済み",
       "questOperationAutomationConfidence": "高",
       "questOperationAutomationNote": "クエスト成功/獲得時に1枚ドロー。",
-      "questOperationAutomationPriority": -1
+      "questOperationAutomationPriority": -1,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-024.webp"
     },
     {
       "cardType": "quest",
@@ -4781,7 +4910,8 @@ window.BOARDGAME_DATA = {
       "questOperationImplementationStatus": "対象外",
       "questOperationAutomationConfidence": "高",
       "questOperationAutomationNote": "運営効果なし。",
-      "questOperationAutomationPriority": 0
+      "questOperationAutomationPriority": 0,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-026.webp"
     },
     {
       "cardType": "quest",
@@ -4815,7 +4945,8 @@ window.BOARDGAME_DATA = {
       "questOperationImplementationStatus": "実装済み",
       "questOperationAutomationConfidence": "高",
       "questOperationAutomationNote": "市場から条件に合うカード1枚を選び、自分の捨て札に置く。",
-      "questOperationAutomationPriority": -1
+      "questOperationAutomationPriority": -1,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-005.webp"
     },
     {
       "cardType": "quest",
@@ -4849,7 +4980,8 @@ window.BOARDGAME_DATA = {
       "questOperationImplementationStatus": "要フラグ追加",
       "questOperationAutomationConfidence": "高",
       "questOperationAutomationNote": "ドローは自動。turnModifiers.extraQuest += 1。",
-      "questOperationAutomationPriority": 1
+      "questOperationAutomationPriority": 1,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-006.webp"
     },
     {
       "cardType": "quest",
@@ -4883,7 +5015,8 @@ window.BOARDGAME_DATA = {
       "questOperationImplementationStatus": "対象外",
       "questOperationAutomationConfidence": "高",
       "questOperationAutomationNote": "運営効果なし。",
-      "questOperationAutomationPriority": 0
+      "questOperationAutomationPriority": 0,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-008.webp"
     },
     {
       "cardType": "quest",
@@ -4917,7 +5050,8 @@ window.BOARDGAME_DATA = {
       "questOperationImplementationStatus": "対象外",
       "questOperationAutomationConfidence": "高",
       "questOperationAutomationNote": "運営効果なし。",
-      "questOperationAutomationPriority": 0
+      "questOperationAutomationPriority": 0,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-013.webp"
     },
     {
       "cardType": "quest",
@@ -4951,7 +5085,8 @@ window.BOARDGAME_DATA = {
       "questOperationImplementationStatus": "対象外",
       "questOperationAutomationConfidence": "高",
       "questOperationAutomationNote": "運営効果なし。",
-      "questOperationAutomationPriority": 0
+      "questOperationAutomationPriority": 0,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-017.webp"
     },
     {
       "cardType": "quest",
@@ -4985,7 +5120,8 @@ window.BOARDGAME_DATA = {
       "questOperationImplementationStatus": "実装済み",
       "questOperationAutomationConfidence": "高",
       "questOperationAutomationNote": "クエスト成功/獲得時に2金を得る。",
-      "questOperationAutomationPriority": -1
+      "questOperationAutomationPriority": -1,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-023.webp"
     },
     {
       "cardType": "quest",
@@ -5019,7 +5155,8 @@ window.BOARDGAME_DATA = {
       "questOperationImplementationStatus": "実装済み",
       "questOperationAutomationConfidence": "高",
       "questOperationAutomationNote": "クエスト成功/獲得時に2金を得る。",
-      "questOperationAutomationPriority": -1
+      "questOperationAutomationPriority": -1,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-025.webp"
     },
     {
       "cardType": "quest",
@@ -5053,7 +5190,8 @@ window.BOARDGAME_DATA = {
       "questOperationImplementationStatus": "対象外",
       "questOperationAutomationConfidence": "高",
       "questOperationAutomationNote": "運営効果なし。",
-      "questOperationAutomationPriority": 0
+      "questOperationAutomationPriority": 0,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-027.webp"
     },
     {
       "cardType": "quest",
@@ -5087,7 +5225,8 @@ window.BOARDGAME_DATA = {
       "questOperationImplementationStatus": "実装済み",
       "questOperationAutomationConfidence": "高",
       "questOperationAutomationNote": "クエスト成功/獲得時に1金を得る。",
-      "questOperationAutomationPriority": -1
+      "questOperationAutomationPriority": -1,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-029.webp"
     },
     {
       "cardType": "quest",
@@ -5121,7 +5260,8 @@ window.BOARDGAME_DATA = {
       "questOperationImplementationStatus": "部分実装済み",
       "questOperationAutomationConfidence": "高",
       "questOperationAutomationNote": "任意で手札1枚を選んで除外。",
-      "questOperationAutomationPriority": -1
+      "questOperationAutomationPriority": -1,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-030.webp"
     },
     {
       "cardType": "quest",
@@ -5155,7 +5295,8 @@ window.BOARDGAME_DATA = {
       "questOperationImplementationStatus": "要フラグ追加",
       "questOperationAutomationConfidence": "高",
       "questOperationAutomationNote": "turnModifiers.ignoreDangerNullify = true。",
-      "questOperationAutomationPriority": 2
+      "questOperationAutomationPriority": 2,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-031.webp"
     },
     {
       "cardType": "quest",
@@ -5189,7 +5330,8 @@ window.BOARDGAME_DATA = {
       "questOperationImplementationStatus": "要フラグ追加",
       "questOperationAutomationConfidence": "高",
       "questOperationAutomationNote": "手札提示タイミングで防御フラグとして処理。",
-      "questOperationAutomationPriority": 2
+      "questOperationAutomationPriority": 2,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-032.webp"
     },
     {
       "cardType": "quest",
@@ -5223,7 +5365,8 @@ window.BOARDGAME_DATA = {
       "questOperationImplementationStatus": "要実装",
       "questOperationAutomationConfidence": "高",
       "questOperationAutomationNote": "自分は2枚ドロー、他プレイヤー全員は1枚ドロー。",
-      "questOperationAutomationPriority": -1
+      "questOperationAutomationPriority": -1,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-033.webp"
     },
     {
       "cardType": "quest",
@@ -5257,7 +5400,8 @@ window.BOARDGAME_DATA = {
       "questOperationImplementationStatus": "実装済み",
       "questOperationAutomationConfidence": "高",
       "questOperationAutomationNote": "OPR-039 先買いの約束と同じ処理。各相手に金策カード候補を出し、なければ公開確認ログ。",
-      "questOperationAutomationPriority": 0
+      "questOperationAutomationPriority": 0,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-034.webp"
     },
     {
       "cardType": "quest",
@@ -5291,7 +5435,8 @@ window.BOARDGAME_DATA = {
       "questOperationImplementationStatus": "対象外",
       "questOperationAutomationConfidence": "高",
       "questOperationAutomationNote": "運営効果なし。",
-      "questOperationAutomationPriority": 0
+      "questOperationAutomationPriority": 0,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-035.webp"
     },
     {
       "cardType": "quest",
@@ -5325,7 +5470,8 @@ window.BOARDGAME_DATA = {
       "questOperationImplementationStatus": "実装済み",
       "questOperationAutomationConfidence": "高",
       "questOperationAutomationNote": "クエスト成功/獲得時に3金を得る。",
-      "questOperationAutomationPriority": -1
+      "questOperationAutomationPriority": -1,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-036.webp"
     }
   ],
   "dangers": [
@@ -5360,7 +5506,8 @@ window.BOARDGAME_DATA = {
       "dangerConditionSnapshotRule": "条件判定時点の隊列参照",
       "dangerTargetDuplicateRule": "重複対象は1回（その後/順に等は順次）",
       "dangerAbilityNullifyRule": "なし",
-      "dangerLeaveExileConversionHook": "離脱→除外"
+      "dangerLeaveExileConversionHook": "離脱→除外",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-001.webp"
     },
     {
       "cardType": "danger",
@@ -5393,7 +5540,8 @@ window.BOARDGAME_DATA = {
       "dangerConditionSnapshotRule": "条件判定時点の隊列参照",
       "dangerTargetDuplicateRule": "重複対象は1回（その後/順に等は順次）",
       "dangerAbilityNullifyRule": "なし",
-      "dangerLeaveExileConversionHook": "除外→離脱"
+      "dangerLeaveExileConversionHook": "除外→離脱",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-002.webp"
     },
     {
       "cardType": "danger",
@@ -5426,7 +5574,8 @@ window.BOARDGAME_DATA = {
       "dangerConditionSnapshotRule": "条件判定時点の隊列参照",
       "dangerTargetDuplicateRule": "重複対象は1回（その後/順に等は順次）",
       "dangerAbilityNullifyRule": "一時補正（能力無効化）",
-      "dangerLeaveExileConversionHook": "なし"
+      "dangerLeaveExileConversionHook": "なし",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-003.webp"
     },
     {
       "cardType": "danger",
@@ -5459,7 +5608,8 @@ window.BOARDGAME_DATA = {
       "dangerConditionSnapshotRule": "条件判定時点の隊列参照",
       "dangerTargetDuplicateRule": "重複対象は1回（その後/順に等は順次）",
       "dangerAbilityNullifyRule": "なし",
-      "dangerLeaveExileConversionHook": "離脱→除外"
+      "dangerLeaveExileConversionHook": "離脱→除外",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-004.webp"
     },
     {
       "cardType": "danger",
@@ -5492,7 +5642,8 @@ window.BOARDGAME_DATA = {
       "dangerConditionSnapshotRule": "条件判定時点の隊列参照",
       "dangerTargetDuplicateRule": "重複対象は1回（その後/順に等は順次）",
       "dangerAbilityNullifyRule": "なし",
-      "dangerLeaveExileConversionHook": "なし"
+      "dangerLeaveExileConversionHook": "なし",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-005.webp"
     },
     {
       "cardType": "danger",
@@ -5526,7 +5677,8 @@ window.BOARDGAME_DATA = {
       "dangerConditionSnapshotRule": "条件判定時点の隊列参照",
       "dangerTargetDuplicateRule": "重複対象は1回（その後/順に等は順次）",
       "dangerAbilityNullifyRule": "なし",
-      "dangerLeaveExileConversionHook": "なし"
+      "dangerLeaveExileConversionHook": "なし",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-006.webp"
     },
     {
       "cardType": "danger",
@@ -5560,7 +5712,8 @@ window.BOARDGAME_DATA = {
       "dangerConditionSnapshotRule": "条件判定時点の隊列参照",
       "dangerTargetDuplicateRule": "重複対象は1回（その後/順に等は順次）",
       "dangerAbilityNullifyRule": "なし",
-      "dangerLeaveExileConversionHook": "なし"
+      "dangerLeaveExileConversionHook": "なし",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-007.webp"
     },
     {
       "cardType": "danger",
@@ -5593,7 +5746,8 @@ window.BOARDGAME_DATA = {
       "dangerConditionSnapshotRule": "条件判定時点の隊列参照",
       "dangerTargetDuplicateRule": "重複対象は1回（その後/順に等は順次）",
       "dangerAbilityNullifyRule": "なし",
-      "dangerLeaveExileConversionHook": "除外→離脱"
+      "dangerLeaveExileConversionHook": "除外→離脱",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-008.webp"
     },
     {
       "cardType": "danger",
@@ -5626,7 +5780,8 @@ window.BOARDGAME_DATA = {
       "dangerConditionSnapshotRule": "条件判定時点の隊列参照",
       "dangerTargetDuplicateRule": "重複対象は1回（その後/順に等は順次）",
       "dangerAbilityNullifyRule": "一時補正（能力無効化）",
-      "dangerLeaveExileConversionHook": "なし"
+      "dangerLeaveExileConversionHook": "なし",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-009.webp"
     },
     {
       "cardType": "danger",
@@ -5659,7 +5814,8 @@ window.BOARDGAME_DATA = {
       "dangerConditionSnapshotRule": "条件判定時点の隊列参照",
       "dangerTargetDuplicateRule": "重複対象は1回（その後/順に等は順次）",
       "dangerAbilityNullifyRule": "一時補正（能力無効化）",
-      "dangerLeaveExileConversionHook": "なし"
+      "dangerLeaveExileConversionHook": "なし",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-010.webp"
     },
     {
       "cardType": "danger",
@@ -5692,7 +5848,8 @@ window.BOARDGAME_DATA = {
       "dangerConditionSnapshotRule": "条件判定時点の隊列参照",
       "dangerTargetDuplicateRule": "重複対象は1回（その後/順に等は順次）",
       "dangerAbilityNullifyRule": "なし",
-      "dangerLeaveExileConversionHook": "離脱→除外"
+      "dangerLeaveExileConversionHook": "離脱→除外",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-011.webp"
     },
     {
       "cardType": "danger",
@@ -5725,7 +5882,8 @@ window.BOARDGAME_DATA = {
       "dangerConditionSnapshotRule": "条件判定時点の隊列参照",
       "dangerTargetDuplicateRule": "重複対象は1回（その後/順に等は順次）",
       "dangerAbilityNullifyRule": "なし",
-      "dangerLeaveExileConversionHook": "除外→離脱"
+      "dangerLeaveExileConversionHook": "除外→離脱",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-012.webp"
     },
     {
       "cardType": "danger",
@@ -5758,7 +5916,8 @@ window.BOARDGAME_DATA = {
       "dangerConditionSnapshotRule": "条件判定時点の隊列参照",
       "dangerTargetDuplicateRule": "重複対象は1回（その後/順に等は順次）",
       "dangerAbilityNullifyRule": "なし",
-      "dangerLeaveExileConversionHook": "なし"
+      "dangerLeaveExileConversionHook": "なし",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-013.webp"
     },
     {
       "cardType": "danger",
@@ -5791,7 +5950,8 @@ window.BOARDGAME_DATA = {
       "dangerConditionSnapshotRule": "条件判定時点の隊列参照",
       "dangerTargetDuplicateRule": "重複対象は1回（その後/順に等は順次）",
       "dangerAbilityNullifyRule": "一時補正（能力無効化）",
-      "dangerLeaveExileConversionHook": "なし"
+      "dangerLeaveExileConversionHook": "なし",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-014.webp"
     },
     {
       "cardType": "danger",
@@ -5824,7 +5984,8 @@ window.BOARDGAME_DATA = {
       "dangerConditionSnapshotRule": "条件判定時点の隊列参照",
       "dangerTargetDuplicateRule": "重複対象は1回（その後/順に等は順次）",
       "dangerAbilityNullifyRule": "なし",
-      "dangerLeaveExileConversionHook": "離脱→除外"
+      "dangerLeaveExileConversionHook": "離脱→除外",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-015.webp"
     },
     {
       "cardType": "danger",
@@ -5857,7 +6018,8 @@ window.BOARDGAME_DATA = {
       "dangerConditionSnapshotRule": "条件判定時点の隊列参照",
       "dangerTargetDuplicateRule": "重複対象は1回（その後/順に等は順次）",
       "dangerAbilityNullifyRule": "一時補正（能力無効化）",
-      "dangerLeaveExileConversionHook": "なし"
+      "dangerLeaveExileConversionHook": "なし",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-016.webp"
     },
     {
       "cardType": "danger",
@@ -5890,7 +6052,8 @@ window.BOARDGAME_DATA = {
       "dangerConditionSnapshotRule": "条件判定時点の隊列参照",
       "dangerTargetDuplicateRule": "重複対象は1回（その後/順に等は順次）",
       "dangerAbilityNullifyRule": "なし",
-      "dangerLeaveExileConversionHook": "なし"
+      "dangerLeaveExileConversionHook": "なし",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-017.webp"
     },
     {
       "cardType": "danger",
@@ -5923,7 +6086,8 @@ window.BOARDGAME_DATA = {
       "dangerConditionSnapshotRule": "条件判定時点の隊列参照",
       "dangerTargetDuplicateRule": "重複対象は1回（その後/順に等は順次）",
       "dangerAbilityNullifyRule": "なし",
-      "dangerLeaveExileConversionHook": "なし"
+      "dangerLeaveExileConversionHook": "なし",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-018.webp"
     },
     {
       "cardType": "danger",
@@ -5957,7 +6121,8 @@ window.BOARDGAME_DATA = {
       "dangerConditionSnapshotRule": "条件判定時点の隊列参照",
       "dangerTargetDuplicateRule": "重複対象は1回（その後/順に等は順次）",
       "dangerAbilityNullifyRule": "なし",
-      "dangerLeaveExileConversionHook": "なし"
+      "dangerLeaveExileConversionHook": "なし",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-019.webp"
     },
     {
       "cardType": "danger",
@@ -5991,7 +6156,8 @@ window.BOARDGAME_DATA = {
       "dangerConditionSnapshotRule": "条件判定時点の隊列参照",
       "dangerTargetDuplicateRule": "重複対象は1回（その後/順に等は順次）",
       "dangerAbilityNullifyRule": "なし",
-      "dangerLeaveExileConversionHook": "除外→離脱"
+      "dangerLeaveExileConversionHook": "除外→離脱",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-020.webp"
     },
     {
       "cardType": "danger",
@@ -6024,7 +6190,8 @@ window.BOARDGAME_DATA = {
       "dangerConditionSnapshotRule": "条件判定時点の隊列参照",
       "dangerTargetDuplicateRule": "重複対象は1回（その後/順に等は順次）",
       "dangerAbilityNullifyRule": "なし",
-      "dangerLeaveExileConversionHook": "除外→離脱"
+      "dangerLeaveExileConversionHook": "除外→離脱",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-021.webp"
     },
     {
       "cardType": "danger",
@@ -6057,7 +6224,8 @@ window.BOARDGAME_DATA = {
       "dangerConditionSnapshotRule": "条件判定時点の隊列参照",
       "dangerTargetDuplicateRule": "重複対象は1回（その後/順に等は順次）",
       "dangerAbilityNullifyRule": "なし",
-      "dangerLeaveExileConversionHook": "なし"
+      "dangerLeaveExileConversionHook": "なし",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-022.webp"
     },
     {
       "cardType": "danger",
@@ -6090,7 +6258,8 @@ window.BOARDGAME_DATA = {
       "dangerConditionSnapshotRule": "条件判定時点の隊列参照",
       "dangerTargetDuplicateRule": "重複対象は1回（その後/順に等は順次）",
       "dangerAbilityNullifyRule": "なし",
-      "dangerLeaveExileConversionHook": "除外→離脱"
+      "dangerLeaveExileConversionHook": "除外→離脱",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-023.webp"
     },
     {
       "cardType": "danger",
@@ -6123,7 +6292,8 @@ window.BOARDGAME_DATA = {
       "dangerConditionSnapshotRule": "条件判定時点の隊列参照",
       "dangerTargetDuplicateRule": "重複対象は1回（その後/順に等は順次）",
       "dangerAbilityNullifyRule": "なし",
-      "dangerLeaveExileConversionHook": "離脱→除外"
+      "dangerLeaveExileConversionHook": "離脱→除外",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-024.webp"
     },
     {
       "cardType": "danger",
@@ -6156,7 +6326,8 @@ window.BOARDGAME_DATA = {
       "dangerConditionSnapshotRule": "条件判定時点の隊列参照",
       "dangerTargetDuplicateRule": "重複対象は1回（その後/順に等は順次）",
       "dangerAbilityNullifyRule": "なし",
-      "dangerLeaveExileConversionHook": "離脱→除外"
+      "dangerLeaveExileConversionHook": "離脱→除外",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-025.webp"
     },
     {
       "cardType": "danger",
@@ -6189,7 +6360,8 @@ window.BOARDGAME_DATA = {
       "dangerConditionSnapshotRule": "条件判定時点の隊列参照",
       "dangerTargetDuplicateRule": "重複対象は1回（その後/順に等は順次）",
       "dangerAbilityNullifyRule": "なし",
-      "dangerLeaveExileConversionHook": "除外→離脱"
+      "dangerLeaveExileConversionHook": "除外→離脱",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-026.webp"
     },
     {
       "cardType": "danger",
@@ -6222,7 +6394,8 @@ window.BOARDGAME_DATA = {
       "dangerConditionSnapshotRule": "条件判定時点の隊列参照",
       "dangerTargetDuplicateRule": "重複対象は1回（その後/順に等は順次）",
       "dangerAbilityNullifyRule": "なし",
-      "dangerLeaveExileConversionHook": "なし"
+      "dangerLeaveExileConversionHook": "なし",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-027.webp"
     },
     {
       "cardType": "danger",
@@ -6255,7 +6428,8 @@ window.BOARDGAME_DATA = {
       "dangerConditionSnapshotRule": "条件判定時点の隊列参照",
       "dangerTargetDuplicateRule": "重複対象は1回（その後/順に等は順次）",
       "dangerAbilityNullifyRule": "なし",
-      "dangerLeaveExileConversionHook": "離脱→除外"
+      "dangerLeaveExileConversionHook": "離脱→除外",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-028.webp"
     },
     {
       "cardType": "danger",
@@ -6288,7 +6462,8 @@ window.BOARDGAME_DATA = {
       "dangerConditionSnapshotRule": "条件判定時点の隊列参照",
       "dangerTargetDuplicateRule": "重複対象は1回（その後/順に等は順次）",
       "dangerAbilityNullifyRule": "なし",
-      "dangerLeaveExileConversionHook": "除外→離脱"
+      "dangerLeaveExileConversionHook": "除外→離脱",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-029.webp"
     },
     {
       "cardType": "danger",
@@ -6321,7 +6496,8 @@ window.BOARDGAME_DATA = {
       "dangerConditionSnapshotRule": "条件判定時点の隊列参照",
       "dangerTargetDuplicateRule": "重複対象は1回（その後/順に等は順次）",
       "dangerAbilityNullifyRule": "なし",
-      "dangerLeaveExileConversionHook": "なし"
+      "dangerLeaveExileConversionHook": "なし",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-030.webp"
     },
     {
       "cardType": "danger",
@@ -6355,7 +6531,8 @@ window.BOARDGAME_DATA = {
       "dangerConditionSnapshotRule": "条件判定時点の隊列参照",
       "dangerTargetDuplicateRule": "重複対象は1回（その後/順に等は順次）",
       "dangerAbilityNullifyRule": "なし",
-      "dangerLeaveExileConversionHook": "なし"
+      "dangerLeaveExileConversionHook": "なし",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-031.webp"
     },
     {
       "cardType": "danger",
@@ -6388,7 +6565,8 @@ window.BOARDGAME_DATA = {
       "dangerConditionSnapshotRule": "条件判定時点の隊列参照",
       "dangerTargetDuplicateRule": "重複対象は1回（その後/順に等は順次）",
       "dangerAbilityNullifyRule": "なし",
-      "dangerLeaveExileConversionHook": "除外→離脱"
+      "dangerLeaveExileConversionHook": "除外→離脱",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-032.webp"
     },
     {
       "cardType": "danger",
@@ -6421,7 +6599,8 @@ window.BOARDGAME_DATA = {
       "dangerConditionSnapshotRule": "条件判定時点の隊列参照",
       "dangerTargetDuplicateRule": "重複対象は1回（その後/順に等は順次）",
       "dangerAbilityNullifyRule": "一時補正（能力無効化）",
-      "dangerLeaveExileConversionHook": "離脱→除外"
+      "dangerLeaveExileConversionHook": "離脱→除外",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-033.webp"
     },
     {
       "cardType": "danger",
@@ -6454,7 +6633,8 @@ window.BOARDGAME_DATA = {
       "dangerConditionSnapshotRule": "条件判定時点の隊列参照",
       "dangerTargetDuplicateRule": "重複対象は1回（その後/順に等は順次）",
       "dangerAbilityNullifyRule": "一時補正（能力無効化）",
-      "dangerLeaveExileConversionHook": "離脱→除外"
+      "dangerLeaveExileConversionHook": "離脱→除外",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-034.webp"
     },
     {
       "cardType": "danger",
@@ -6487,7 +6667,8 @@ window.BOARDGAME_DATA = {
       "dangerConditionSnapshotRule": "条件判定時点の隊列参照",
       "dangerTargetDuplicateRule": "重複対象は1回（その後/順に等は順次）",
       "dangerAbilityNullifyRule": "一時補正（能力無効化）",
-      "dangerLeaveExileConversionHook": "離脱→除外"
+      "dangerLeaveExileConversionHook": "離脱→除外",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-035.webp"
     },
     {
       "cardType": "danger",
@@ -6520,7 +6701,8 @@ window.BOARDGAME_DATA = {
       "dangerConditionSnapshotRule": "条件判定時点の隊列参照",
       "dangerTargetDuplicateRule": "重複対象は1回（その後/順に等は順次）",
       "dangerAbilityNullifyRule": "一時補正（能力無効化）",
-      "dangerLeaveExileConversionHook": "離脱→除外"
+      "dangerLeaveExileConversionHook": "離脱→除外",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-036.webp"
     },
     {
       "cardType": "danger",
@@ -6553,7 +6735,8 @@ window.BOARDGAME_DATA = {
       "dangerConditionSnapshotRule": "条件判定時点の隊列参照",
       "dangerTargetDuplicateRule": "重複対象は1回（その後/順に等は順次）",
       "dangerAbilityNullifyRule": "一時補正（能力無効化）",
-      "dangerLeaveExileConversionHook": "離脱→除外"
+      "dangerLeaveExileConversionHook": "離脱→除外",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-037.webp"
     },
     {
       "cardType": "danger",
@@ -6586,7 +6769,8 @@ window.BOARDGAME_DATA = {
       "dangerConditionSnapshotRule": "条件判定時点の隊列参照",
       "dangerTargetDuplicateRule": "重複対象は1回（その後/順に等は順次）",
       "dangerAbilityNullifyRule": "なし",
-      "dangerLeaveExileConversionHook": "離脱→除外"
+      "dangerLeaveExileConversionHook": "離脱→除外",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-038.webp"
     },
     {
       "cardType": "danger",
@@ -6619,7 +6803,8 @@ window.BOARDGAME_DATA = {
       "dangerConditionSnapshotRule": "条件判定時点の隊列参照",
       "dangerTargetDuplicateRule": "重複対象は1回（その後/順に等は順次）",
       "dangerAbilityNullifyRule": "なし",
-      "dangerLeaveExileConversionHook": "離脱→除外"
+      "dangerLeaveExileConversionHook": "離脱→除外",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-039.webp"
     },
     {
       "cardType": "danger",
@@ -6652,7 +6837,8 @@ window.BOARDGAME_DATA = {
       "dangerConditionSnapshotRule": "条件判定時点の隊列参照",
       "dangerTargetDuplicateRule": "重複対象は1回（その後/順に等は順次）",
       "dangerAbilityNullifyRule": "なし",
-      "dangerLeaveExileConversionHook": "除外→離脱"
+      "dangerLeaveExileConversionHook": "除外→離脱",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-040.webp"
     },
     {
       "cardType": "danger",
@@ -6685,7 +6871,8 @@ window.BOARDGAME_DATA = {
       "dangerConditionSnapshotRule": "条件判定時点の隊列参照",
       "dangerTargetDuplicateRule": "重複対象は1回（その後/順に等は順次）",
       "dangerAbilityNullifyRule": "なし",
-      "dangerLeaveExileConversionHook": "なし"
+      "dangerLeaveExileConversionHook": "なし",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-041.webp"
     },
     {
       "cardType": "danger",
@@ -6718,7 +6905,8 @@ window.BOARDGAME_DATA = {
       "dangerConditionSnapshotRule": "条件判定時点の隊列参照",
       "dangerTargetDuplicateRule": "重複対象は1回（その後/順に等は順次）",
       "dangerAbilityNullifyRule": "なし",
-      "dangerLeaveExileConversionHook": "離脱→除外"
+      "dangerLeaveExileConversionHook": "離脱→除外",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-042.webp"
     },
     {
       "cardType": "danger",
@@ -6751,7 +6939,8 @@ window.BOARDGAME_DATA = {
       "dangerConditionSnapshotRule": "条件判定時点の隊列参照",
       "dangerTargetDuplicateRule": "重複対象は1回（その後/順に等は順次）",
       "dangerAbilityNullifyRule": "なし",
-      "dangerLeaveExileConversionHook": "離脱→除外"
+      "dangerLeaveExileConversionHook": "離脱→除外",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-043.webp"
     },
     {
       "cardType": "danger",
@@ -6784,7 +6973,8 @@ window.BOARDGAME_DATA = {
       "dangerConditionSnapshotRule": "条件判定時点の隊列参照",
       "dangerTargetDuplicateRule": "重複対象は1回（その後/順に等は順次）",
       "dangerAbilityNullifyRule": "なし",
-      "dangerLeaveExileConversionHook": "離脱→除外"
+      "dangerLeaveExileConversionHook": "離脱→除外",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-044.webp"
     },
     {
       "cardType": "danger",
@@ -6817,7 +7007,8 @@ window.BOARDGAME_DATA = {
       "dangerConditionSnapshotRule": "条件判定時点の隊列参照",
       "dangerTargetDuplicateRule": "重複対象は1回（その後/順に等は順次）",
       "dangerAbilityNullifyRule": "一時補正（能力無効化）",
-      "dangerLeaveExileConversionHook": "なし"
+      "dangerLeaveExileConversionHook": "なし",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-045.webp"
     },
     {
       "cardType": "danger",
@@ -6850,7 +7041,8 @@ window.BOARDGAME_DATA = {
       "dangerConditionSnapshotRule": "条件判定時点の隊列参照",
       "dangerTargetDuplicateRule": "重複対象は1回（その後/順に等は順次）",
       "dangerAbilityNullifyRule": "なし",
-      "dangerLeaveExileConversionHook": "除外→離脱"
+      "dangerLeaveExileConversionHook": "除外→離脱",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-046.webp"
     },
     {
       "cardType": "danger",
@@ -6884,7 +7076,8 @@ window.BOARDGAME_DATA = {
       "dangerConditionSnapshotRule": "条件判定時点の隊列参照",
       "dangerTargetDuplicateRule": "重複対象は1回（その後/順に等は順次）",
       "dangerAbilityNullifyRule": "なし",
-      "dangerLeaveExileConversionHook": "なし"
+      "dangerLeaveExileConversionHook": "なし",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-047.webp"
     },
     {
       "cardType": "danger",
@@ -6917,7 +7110,8 @@ window.BOARDGAME_DATA = {
       "dangerConditionSnapshotRule": "条件判定時点の隊列参照",
       "dangerTargetDuplicateRule": "重複対象は1回（その後/順に等は順次）",
       "dangerAbilityNullifyRule": "なし",
-      "dangerLeaveExileConversionHook": "除外→離脱"
+      "dangerLeaveExileConversionHook": "除外→離脱",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-048.webp"
     },
     {
       "cardType": "danger",
@@ -6950,7 +7144,8 @@ window.BOARDGAME_DATA = {
       "dangerConditionSnapshotRule": "条件判定時点の隊列参照",
       "dangerTargetDuplicateRule": "重複対象は1回（その後/順に等は順次）",
       "dangerAbilityNullifyRule": "なし",
-      "dangerLeaveExileConversionHook": "除外→離脱"
+      "dangerLeaveExileConversionHook": "除外→離脱",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-049.webp"
     },
     {
       "cardType": "danger",
@@ -6983,7 +7178,8 @@ window.BOARDGAME_DATA = {
       "dangerConditionSnapshotRule": "条件判定時点の隊列参照",
       "dangerTargetDuplicateRule": "重複対象は1回（その後/順に等は順次）",
       "dangerAbilityNullifyRule": "なし",
-      "dangerLeaveExileConversionHook": "除外→離脱"
+      "dangerLeaveExileConversionHook": "除外→離脱",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-050.webp"
     },
     {
       "cardType": "danger",
@@ -7016,7 +7212,8 @@ window.BOARDGAME_DATA = {
       "dangerConditionSnapshotRule": "条件判定時点の隊列参照",
       "dangerTargetDuplicateRule": "重複対象は1回（その後/順に等は順次）",
       "dangerAbilityNullifyRule": "一時補正（能力無効化）",
-      "dangerLeaveExileConversionHook": "なし"
+      "dangerLeaveExileConversionHook": "なし",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-051.webp"
     },
     {
       "cardType": "danger",
@@ -7049,7 +7246,8 @@ window.BOARDGAME_DATA = {
       "dangerConditionSnapshotRule": "条件判定時点の隊列参照",
       "dangerTargetDuplicateRule": "重複対象は1回（その後/順に等は順次）",
       "dangerAbilityNullifyRule": "なし",
-      "dangerLeaveExileConversionHook": "除外→離脱"
+      "dangerLeaveExileConversionHook": "除外→離脱",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-052.webp"
     }
   ],
   "images": [
@@ -7066,7 +7264,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-001.webp"
     },
     {
       "cardId": "ADV-004",
@@ -7081,7 +7280,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-004.webp"
     },
     {
       "cardId": "ADV-006",
@@ -7096,7 +7296,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-006.webp"
     },
     {
       "cardId": "ADV-007",
@@ -7111,7 +7312,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-007.webp"
     },
     {
       "cardId": "ADV-008",
@@ -7126,7 +7328,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-008.webp"
     },
     {
       "cardId": "ADV-016",
@@ -7141,7 +7344,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-016.webp"
     },
     {
       "cardId": "ADV-017",
@@ -7156,7 +7360,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-017.webp"
     },
     {
       "cardId": "ADV-020",
@@ -7171,7 +7376,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-020.webp"
     },
     {
       "cardId": "ADV-021",
@@ -7186,7 +7392,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-021.webp"
     },
     {
       "cardId": "ADV-025",
@@ -7201,7 +7408,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-025.webp"
     },
     {
       "cardId": "ADV-005",
@@ -7216,7 +7424,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-005.webp"
     },
     {
       "cardId": "ADV-009",
@@ -7231,7 +7440,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-009.webp"
     },
     {
       "cardId": "ADV-010",
@@ -7246,7 +7456,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-010.webp"
     },
     {
       "cardId": "ADV-018",
@@ -7261,7 +7472,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-018.webp"
     },
     {
       "cardId": "ADV-019",
@@ -7276,7 +7488,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-019.webp"
     },
     {
       "cardId": "ADV-022",
@@ -7291,7 +7504,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-022.webp"
     },
     {
       "cardId": "ADV-024",
@@ -7306,7 +7520,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-024.webp"
     },
     {
       "cardId": "ADV-003",
@@ -7321,7 +7536,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-003.webp"
     },
     {
       "cardId": "ADV-023",
@@ -7336,7 +7552,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-023.webp"
     },
     {
       "cardId": "ADV-011",
@@ -7351,7 +7568,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-011.webp"
     },
     {
       "cardId": "ADV-013",
@@ -7366,7 +7584,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-013.webp"
     },
     {
       "cardId": "ADV-014",
@@ -7381,7 +7600,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-014.webp"
     },
     {
       "cardId": "ADV-026",
@@ -7396,7 +7616,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-026.webp"
     },
     {
       "cardId": "ADV-027",
@@ -7411,7 +7632,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-027.webp"
     },
     {
       "cardId": "ADV-028",
@@ -7426,7 +7648,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-028.webp"
     },
     {
       "cardId": "ADV-031",
@@ -7441,7 +7664,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-031.webp"
     },
     {
       "cardId": "ADV-012",
@@ -7456,7 +7680,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-012.webp"
     },
     {
       "cardId": "ADV-029",
@@ -7471,7 +7696,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-029.webp"
     },
     {
       "cardId": "ADV-030",
@@ -7486,7 +7712,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-030.webp"
     },
     {
       "cardId": "ADV-037",
@@ -7501,7 +7728,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-037.webp"
     },
     {
       "cardId": "ADV-032",
@@ -7516,7 +7744,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-032.webp"
     },
     {
       "cardId": "ADV-033",
@@ -7531,7 +7760,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-033.webp"
     },
     {
       "cardId": "ADV-038",
@@ -7546,7 +7776,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-038.webp"
     },
     {
       "cardId": "ADV-015",
@@ -7561,7 +7792,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-015.webp"
     },
     {
       "cardId": "ADV-034",
@@ -7576,7 +7808,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-034.webp"
     },
     {
       "cardId": "ADV-036",
@@ -7591,7 +7824,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-036.webp"
     },
     {
       "cardId": "ADV-039",
@@ -7606,7 +7840,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-039.webp"
     },
     {
       "cardId": "ADV-035",
@@ -7621,7 +7856,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-035.webp"
     },
     {
       "cardId": "OPR-001",
@@ -7636,7 +7872,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-001.webp"
     },
     {
       "cardId": "OPR-002",
@@ -7651,7 +7888,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-002.webp"
     },
     {
       "cardId": "OPR-003",
@@ -7666,7 +7904,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-003.webp"
     },
     {
       "cardId": "OPR-004",
@@ -7681,7 +7920,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-004.webp"
     },
     {
       "cardId": "OPR-006",
@@ -7696,7 +7936,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-006.webp"
     },
     {
       "cardId": "OPR-009",
@@ -7711,7 +7952,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-009.webp"
     },
     {
       "cardId": "OPR-012",
@@ -7726,7 +7968,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-012.webp"
     },
     {
       "cardId": "OPR-014",
@@ -7741,7 +7984,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-014.webp"
     },
     {
       "cardId": "OPR-019",
@@ -7756,7 +8000,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-019.webp"
     },
     {
       "cardId": "OPR-023",
@@ -7771,7 +8016,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-023.webp"
     },
     {
       "cardId": "OPR-024",
@@ -7786,7 +8032,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-024.webp"
     },
     {
       "cardId": "OPR-025",
@@ -7801,7 +8048,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-025.webp"
     },
     {
       "cardId": "OPR-026",
@@ -7816,7 +8064,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-026.webp"
     },
     {
       "cardId": "OPR-027",
@@ -7831,7 +8080,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-027.webp"
     },
     {
       "cardId": "OPR-028",
@@ -7846,7 +8096,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-028.webp"
     },
     {
       "cardId": "OPR-029",
@@ -7861,7 +8112,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-029.webp"
     },
     {
       "cardId": "OPR-038",
@@ -7876,7 +8128,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-038.webp"
     },
     {
       "cardId": "OPR-039",
@@ -7891,7 +8144,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-039.webp"
     },
     {
       "cardId": "OPR-040",
@@ -7906,7 +8160,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-040.webp"
     },
     {
       "cardId": "OPR-005",
@@ -7921,7 +8176,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-005.webp"
     },
     {
       "cardId": "OPR-007",
@@ -7936,7 +8192,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-007.webp"
     },
     {
       "cardId": "OPR-008",
@@ -7951,7 +8208,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-008.webp"
     },
     {
       "cardId": "OPR-010",
@@ -7966,7 +8224,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-010.webp"
     },
     {
       "cardId": "OPR-013",
@@ -7981,7 +8240,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-013.webp"
     },
     {
       "cardId": "OPR-015",
@@ -7996,7 +8256,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-015.webp"
     },
     {
       "cardId": "OPR-020",
@@ -8011,7 +8272,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-020.webp"
     },
     {
       "cardId": "OPR-030",
@@ -8026,7 +8288,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-030.webp"
     },
     {
       "cardId": "OPR-031",
@@ -8041,7 +8304,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-031.webp"
     },
     {
       "cardId": "OPR-032",
@@ -8056,7 +8320,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-032.webp"
     },
     {
       "cardId": "OPR-033",
@@ -8071,7 +8336,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-033.webp"
     },
     {
       "cardId": "OPR-034",
@@ -8086,7 +8352,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-034.webp"
     },
     {
       "cardId": "OPR-041",
@@ -8101,7 +8368,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-041.webp"
     },
     {
       "cardId": "OPR-042",
@@ -8116,7 +8384,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-042.webp"
     },
     {
       "cardId": "OPR-043",
@@ -8131,7 +8400,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-043.webp"
     },
     {
       "cardId": "OPR-044",
@@ -8146,7 +8416,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-044.webp"
     },
     {
       "cardId": "OPR-045",
@@ -8161,7 +8432,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-045.webp"
     },
     {
       "cardId": "OPR-011",
@@ -8176,7 +8448,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-011.webp"
     },
     {
       "cardId": "OPR-016",
@@ -8191,7 +8464,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-016.webp"
     },
     {
       "cardId": "OPR-017",
@@ -8206,7 +8480,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-017.webp"
     },
     {
       "cardId": "OPR-021",
@@ -8221,7 +8496,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-021.webp"
     },
     {
       "cardId": "OPR-022",
@@ -8236,7 +8512,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-022.webp"
     },
     {
       "cardId": "OPR-035",
@@ -8251,7 +8528,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-035.webp"
     },
     {
       "cardId": "OPR-036",
@@ -8266,7 +8544,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-036.webp"
     },
     {
       "cardId": "OPR-046",
@@ -8281,7 +8560,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-046.webp"
     },
     {
       "cardId": "OPR-047",
@@ -8296,7 +8576,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-047.webp"
     },
     {
       "cardId": "OPR-018",
@@ -8311,7 +8592,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-018.webp"
     },
     {
       "cardId": "OPR-037",
@@ -8326,7 +8608,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/operations/OPR-037.webp"
     },
     {
       "cardId": "GLD-001",
@@ -8341,7 +8624,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/guilds/GLD-001.webp"
     },
     {
       "cardId": "GLD-002",
@@ -8356,7 +8640,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/guilds/GLD-002.webp"
     },
     {
       "cardId": "GLD-003",
@@ -8371,7 +8656,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/guilds/GLD-003.webp"
     },
     {
       "cardId": "GLD-004",
@@ -8386,7 +8672,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/guilds/GLD-004.webp"
     },
     {
       "cardId": "GLD-005",
@@ -8401,7 +8688,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/guilds/GLD-005.webp"
     },
     {
       "cardId": "GLD-006",
@@ -8416,7 +8704,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/guilds/GLD-006.webp"
     },
     {
       "cardId": "GLD-007",
@@ -8431,7 +8720,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/guilds/GLD-007.webp"
     },
     {
       "cardId": "GLD-008",
@@ -8446,7 +8736,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/guilds/GLD-008.webp"
     },
     {
       "cardId": "GLD-009",
@@ -8461,7 +8752,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/guilds/GLD-009.webp"
     },
     {
       "cardId": "GLD-010",
@@ -8476,7 +8768,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/guilds/GLD-010.webp"
     },
     {
       "cardId": "GLD-011",
@@ -8491,7 +8784,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/guilds/GLD-011.webp"
     },
     {
       "cardId": "QST-001",
@@ -8506,7 +8800,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-001.webp"
     },
     {
       "cardId": "QST-002",
@@ -8521,7 +8816,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-002.webp"
     },
     {
       "cardId": "QST-003",
@@ -8536,7 +8832,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-003.webp"
     },
     {
       "cardId": "QST-007",
@@ -8551,7 +8848,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-007.webp"
     },
     {
       "cardId": "QST-010",
@@ -8566,7 +8864,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-010.webp"
     },
     {
       "cardId": "QST-014",
@@ -8581,7 +8880,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-014.webp"
     },
     {
       "cardId": "QST-015",
@@ -8596,7 +8896,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-015.webp"
     },
     {
       "cardId": "QST-018",
@@ -8611,7 +8912,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-018.webp"
     },
     {
       "cardId": "QST-019",
@@ -8626,7 +8928,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-019.webp"
     },
     {
       "cardId": "QST-020",
@@ -8641,7 +8944,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-020.webp"
     },
     {
       "cardId": "QST-028",
@@ -8656,7 +8960,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-028.webp"
     },
     {
       "cardId": "QST-004",
@@ -8671,7 +8976,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-004.webp"
     },
     {
       "cardId": "QST-009",
@@ -8686,7 +8992,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-009.webp"
     },
     {
       "cardId": "QST-011",
@@ -8701,7 +9008,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-011.webp"
     },
     {
       "cardId": "QST-012",
@@ -8716,7 +9024,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-012.webp"
     },
     {
       "cardId": "QST-016",
@@ -8731,7 +9040,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-016.webp"
     },
     {
       "cardId": "QST-021",
@@ -8746,7 +9056,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-021.webp"
     },
     {
       "cardId": "QST-022",
@@ -8761,7 +9072,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-022.webp"
     },
     {
       "cardId": "QST-024",
@@ -8776,7 +9088,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-024.webp"
     },
     {
       "cardId": "QST-026",
@@ -8791,7 +9104,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-026.webp"
     },
     {
       "cardId": "QST-005",
@@ -8806,7 +9120,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-005.webp"
     },
     {
       "cardId": "QST-006",
@@ -8821,7 +9136,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-006.webp"
     },
     {
       "cardId": "QST-008",
@@ -8836,7 +9152,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-008.webp"
     },
     {
       "cardId": "QST-013",
@@ -8851,7 +9168,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-013.webp"
     },
     {
       "cardId": "QST-017",
@@ -8866,7 +9184,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-017.webp"
     },
     {
       "cardId": "QST-023",
@@ -8881,7 +9200,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-023.webp"
     },
     {
       "cardId": "QST-025",
@@ -8896,7 +9216,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-025.webp"
     },
     {
       "cardId": "QST-027",
@@ -8911,7 +9232,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-027.webp"
     },
     {
       "cardId": "QST-029",
@@ -8926,7 +9248,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-029.webp"
     },
     {
       "cardId": "QST-030",
@@ -8941,7 +9264,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-030.webp"
     },
     {
       "cardId": "QST-031",
@@ -8956,7 +9280,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-031.webp"
     },
     {
       "cardId": "QST-032",
@@ -8971,7 +9296,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-032.webp"
     },
     {
       "cardId": "QST-033",
@@ -8986,7 +9312,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-033.webp"
     },
     {
       "cardId": "QST-034",
@@ -9001,7 +9328,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-034.webp"
     },
     {
       "cardId": "QST-035",
@@ -9016,7 +9344,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-035.webp"
     },
     {
       "cardId": "QST-036",
@@ -9031,7 +9360,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/quests/QST-036.webp"
     },
     {
       "cardId": "DNG-001",
@@ -9046,7 +9376,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-001.webp"
     },
     {
       "cardId": "DNG-002",
@@ -9061,7 +9392,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-002.webp"
     },
     {
       "cardId": "DNG-003",
@@ -9076,7 +9408,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-003.webp"
     },
     {
       "cardId": "DNG-004",
@@ -9091,7 +9424,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-004.webp"
     },
     {
       "cardId": "DNG-005",
@@ -9106,7 +9440,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-005.webp"
     },
     {
       "cardId": "DNG-006",
@@ -9121,7 +9456,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-006.webp"
     },
     {
       "cardId": "DNG-007",
@@ -9136,7 +9472,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-007.webp"
     },
     {
       "cardId": "DNG-008",
@@ -9151,7 +9488,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-008.webp"
     },
     {
       "cardId": "DNG-009",
@@ -9166,7 +9504,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-009.webp"
     },
     {
       "cardId": "DNG-010",
@@ -9181,7 +9520,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-010.webp"
     },
     {
       "cardId": "DNG-011",
@@ -9196,7 +9536,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-011.webp"
     },
     {
       "cardId": "DNG-012",
@@ -9211,7 +9552,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-012.webp"
     },
     {
       "cardId": "DNG-013",
@@ -9226,7 +9568,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-013.webp"
     },
     {
       "cardId": "DNG-014",
@@ -9241,7 +9584,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-014.webp"
     },
     {
       "cardId": "DNG-015",
@@ -9256,7 +9600,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-015.webp"
     },
     {
       "cardId": "DNG-016",
@@ -9271,7 +9616,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-016.webp"
     },
     {
       "cardId": "DNG-017",
@@ -9286,7 +9632,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-017.webp"
     },
     {
       "cardId": "DNG-018",
@@ -9301,7 +9648,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-018.webp"
     },
     {
       "cardId": "DNG-019",
@@ -9316,7 +9664,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-019.webp"
     },
     {
       "cardId": "DNG-020",
@@ -9331,7 +9680,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-020.webp"
     },
     {
       "cardId": "DNG-021",
@@ -9346,7 +9696,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-021.webp"
     },
     {
       "cardId": "DNG-022",
@@ -9361,7 +9712,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-022.webp"
     },
     {
       "cardId": "DNG-023",
@@ -9376,7 +9728,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-023.webp"
     },
     {
       "cardId": "DNG-024",
@@ -9391,7 +9744,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-024.webp"
     },
     {
       "cardId": "DNG-025",
@@ -9406,7 +9760,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-025.webp"
     },
     {
       "cardId": "DNG-026",
@@ -9421,7 +9776,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-026.webp"
     },
     {
       "cardId": "DNG-027",
@@ -9436,7 +9792,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-027.webp"
     },
     {
       "cardId": "DNG-028",
@@ -9451,7 +9808,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-028.webp"
     },
     {
       "cardId": "DNG-029",
@@ -9466,7 +9824,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-029.webp"
     },
     {
       "cardId": "DNG-030",
@@ -9481,7 +9840,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-030.webp"
     },
     {
       "cardId": "DNG-031",
@@ -9496,7 +9856,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-031.webp"
     },
     {
       "cardId": "DNG-032",
@@ -9511,7 +9872,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-032.webp"
     },
     {
       "cardId": "DNG-033",
@@ -9526,7 +9888,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-033.webp"
     },
     {
       "cardId": "DNG-034",
@@ -9541,7 +9904,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-034.webp"
     },
     {
       "cardId": "DNG-035",
@@ -9556,7 +9920,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-035.webp"
     },
     {
       "cardId": "DNG-036",
@@ -9571,7 +9936,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-036.webp"
     },
     {
       "cardId": "DNG-037",
@@ -9586,7 +9952,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-037.webp"
     },
     {
       "cardId": "DNG-038",
@@ -9601,7 +9968,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-038.webp"
     },
     {
       "cardId": "DNG-039",
@@ -9616,7 +9984,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-039.webp"
     },
     {
       "cardId": "DNG-040",
@@ -9631,7 +10000,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": null
+      "notes": null,
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-040.webp"
     },
     {
       "cardId": "DNG-041",
@@ -9646,7 +10016,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": "ラッキー"
+      "notes": "ラッキー",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-041.webp"
     },
     {
       "cardId": "DNG-042",
@@ -9661,7 +10032,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": "デバフ"
+      "notes": "デバフ",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-042.webp"
     },
     {
       "cardId": "DNG-043",
@@ -9676,7 +10048,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": "デバフ"
+      "notes": "デバフ",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-043.webp"
     },
     {
       "cardId": "DNG-044",
@@ -9691,7 +10064,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": "デバフ"
+      "notes": "デバフ",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-044.webp"
     },
     {
       "cardId": "DNG-045",
@@ -9706,7 +10080,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": "デバフ"
+      "notes": "デバフ",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-045.webp"
     },
     {
       "cardId": "DNG-046",
@@ -9721,7 +10096,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": "デバフ"
+      "notes": "デバフ",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-046.webp"
     },
     {
       "cardId": "DNG-047",
@@ -9736,7 +10112,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": "災厄"
+      "notes": "災厄",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-047.webp"
     },
     {
       "cardId": "DNG-048",
@@ -9751,7 +10128,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": "デバフ"
+      "notes": "デバフ",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-048.webp"
     },
     {
       "cardId": "DNG-049",
@@ -9766,7 +10144,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": "デバフ"
+      "notes": "デバフ",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-049.webp"
     },
     {
       "cardId": "DNG-050",
@@ -9781,7 +10160,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": "デバフ"
+      "notes": "デバフ",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-050.webp"
     },
     {
       "cardId": "DNG-051",
@@ -9796,7 +10176,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": "デバフ"
+      "notes": "デバフ",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-051.webp"
     },
     {
       "cardId": "DNG-052",
@@ -9811,7 +10192,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": "デバフ"
+      "notes": "デバフ",
+      "webArtPath": "assets/images/card_art_webp/dangers/DNG-052.webp"
     },
     {
       "cardId": "ADV-040",
@@ -9826,7 +10208,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": "冒険者追加サンプルから採用"
+      "notes": "冒険者追加サンプルから採用",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-040.webp"
     },
     {
       "cardId": "ADV-041",
@@ -9841,7 +10224,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": "冒険者追加サンプルから採用"
+      "notes": "冒険者追加サンプルから採用",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-041.webp"
     },
     {
       "cardId": "ADV-042",
@@ -9856,7 +10240,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": "冒険者追加サンプルから採用"
+      "notes": "冒険者追加サンプルから採用",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-042.webp"
     },
     {
       "cardId": "ADV-043",
@@ -9871,7 +10256,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": "冒険者追加サンプルから採用"
+      "notes": "冒険者追加サンプルから採用",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-043.webp"
     },
     {
       "cardId": "ADV-044",
@@ -9886,7 +10272,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": "冒険者追加サンプルから採用"
+      "notes": "冒険者追加サンプルから採用",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-044.webp"
     },
     {
       "cardId": "ADV-045",
@@ -9901,7 +10288,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": "冒険者追加サンプルから採用"
+      "notes": "冒険者追加サンプルから採用",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-045.webp"
     },
     {
       "cardId": "ADV-046",
@@ -9916,7 +10304,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": "冒険者追加サンプルから採用"
+      "notes": "冒険者追加サンプルから採用",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-046.webp"
     },
     {
       "cardId": "ADV-047",
@@ -9931,7 +10320,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": "冒険者追加サンプルから採用"
+      "notes": "冒険者追加サンプルから採用",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-047.webp"
     },
     {
       "cardId": "ADV-048",
@@ -9946,7 +10336,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": "冒険者追加サンプルから採用"
+      "notes": "冒険者追加サンプルから採用",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-048.webp"
     },
     {
       "cardId": "ADV-049",
@@ -9961,7 +10352,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": "冒険者追加サンプルから採用"
+      "notes": "冒険者追加サンプルから採用",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-049.webp"
     },
     {
       "cardId": "ADV-050",
@@ -9976,7 +10368,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": "冒険者追加サンプルから採用"
+      "notes": "冒険者追加サンプルから採用",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-050.webp"
     },
     {
       "cardId": "ADV-051",
@@ -9991,7 +10384,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": "冒険者追加サンプルから採用"
+      "notes": "冒険者追加サンプルから採用",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-051.webp"
     },
     {
       "cardId": "ADV-052",
@@ -10006,7 +10400,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": "冒険者追加サンプルから採用"
+      "notes": "冒険者追加サンプルから採用",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-052.webp"
     },
     {
       "cardId": "ADV-053",
@@ -10021,7 +10416,8 @@ window.BOARDGAME_DATA = {
       "negativePrompt": null,
       "generatedAt": null,
       "version": "v1",
-      "notes": "初期配布カードとして追加"
+      "notes": "初期配布カードとして追加",
+      "webArtPath": "assets/images/card_art_webp/adventurers/ADV-053.webp"
     }
   ],
   "dangerAutomationOptions": {
