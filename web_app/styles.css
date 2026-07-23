@@ -1882,6 +1882,10 @@ body[data-player-count="4"] .opponentPlayerPanel strong {
   padding: 22px;
 }
 
+#cardDetailModal {
+  z-index: 40;
+}
+
 .modalOverlay.hidden {
   display: none;
 }

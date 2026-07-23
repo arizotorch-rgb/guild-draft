@@ -7297,8 +7297,61 @@ function renderHandInterference() {
   });
 }
 
+function ensureGameHelperNodes() {
+  let activeDock = $("#activePlayerDock");
+  if (!activeDock) {
+    activeDock = document.createElement("div");
+    activeDock.id = "activePlayerDock";
+    activeDock.className = "activePlayerDock";
+    $("#handArea").before(activeDock);
+  }
+  let turnGuide = $("#turnGuidanceDock");
+  if (!turnGuide) {
+    turnGuide = document.createElement("div");
+    turnGuide.id = "turnGuidanceDock";
+    turnGuide.className = "turnGuidanceDock";
+    $("#handArea").after(turnGuide);
+  }
+  return { activeDock, turnGuide };
+}
+
+function renderGameStandby() {
+  document.body.dataset.playerCount = "0";
+  const { activeDock, turnGuide } = ensureGameHelperNodes();
+  const count = selectedPlayerCount();
+  $("#gameCounters").innerHTML = [
+    `人数 ${count}`,
+    "ゲーム開始前",
+    "ゲーム開始を押すと配布します",
+  ]
+    .map((text) => `<span class="statPill">${escapeHtml(text)}</span>`)
+    .join("");
+  const detailCounters = $("#gameDetailCounters");
+  if (detailCounters) detailCounters.innerHTML = "";
+  activeDock.innerHTML = `<div class="emptyState gameStandbyState"><strong>準備中</strong><span>人数を選んでゲーム開始を押してください。</span></div>`;
+  turnGuide.innerHTML = `<div class="turnGuidance waiting"><strong>プレイ準備</strong><span>開始前は山札・市場・手札をまだ作りません。</span></div>`;
+  $("#playersArea").innerHTML = "";
+  $("#handArea").innerHTML = "";
+  $("#gamePublicQuests").innerHTML = "";
+  $("#gameMarket").innerHTML = "";
+  $("#gameResult").innerHTML = "";
+  $("#gameLog").innerHTML = "";
+  ["endTurnButton", "autoMoneyButton", "refreshGameMarketButton"].forEach((id) => {
+    const button = document.getElementById(id);
+    if (button) button.disabled = true;
+  });
+  renderQuestModal();
+  renderMarketAssistModal();
+  renderHandAssistModal();
+  renderOperationChoiceModal();
+  renderInterferenceShieldModal();
+}
+
 function renderGame() {
-  if (!gameState.started) newGame();
+  if (!gameState.started) {
+    renderGameStandby();
+    return;
+  }
   const activePlayer = currentPlayer();
   const player = localPlayer();
   const localIndex = localPlayerIndex();
@@ -7376,20 +7429,7 @@ function renderGame() {
       </div>
     `;
   };
-  let activeDock = $("#activePlayerDock");
-  if (!activeDock) {
-    activeDock = document.createElement("div");
-    activeDock.id = "activePlayerDock";
-    activeDock.className = "activePlayerDock";
-    $("#handArea").before(activeDock);
-  }
-  let turnGuide = $("#turnGuidanceDock");
-  if (!turnGuide) {
-    turnGuide = document.createElement("div");
-    turnGuide.id = "turnGuidanceDock";
-    turnGuide.className = "turnGuidanceDock";
-    $("#handArea").after(turnGuide);
-  }
+  const { activeDock, turnGuide } = ensureGameHelperNodes();
   turnGuide.innerHTML = renderTurnGuidance(onlineLocked);
   activeDock.innerHTML = playerPanelHtml(player, localIndex, "selfPlayerPanel");
   renderHandDockControls();
@@ -7827,7 +7867,7 @@ function setupEvents() {
 fillEffectSelects();
 setupEvents();
 renderCards();
-newGame();
+renderGame();
 renderEffectTest();
 applyViewChrome();
 

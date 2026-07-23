@@ -9,6 +9,9 @@ const projectRoot = path.resolve(__dirname, "..");
 const webRoot = path.join(projectRoot, "web_app");
 const sourceRoot = path.join(webRoot, "assets", "images", "card_art");
 const outputRoot = path.join(webRoot, "assets", "images", "card_art_webp");
+const customWebCrops = {
+  "ADV-035": { aspectRatio: 16 / 9, gravity: "north" },
+};
 const collectionFiles = {
   adventurers: "adventurers.json",
   operations: "operations.json",
@@ -22,6 +25,7 @@ function parseArgs(argv) {
     width: 960,
     quality: 76,
     force: false,
+    cardIds: new Set(),
   };
   for (let index = 2; index < argv.length; index += 1) {
     const arg = argv[index];
@@ -29,6 +33,8 @@ function parseArgs(argv) {
       args.width = Number(argv[++index]);
     } else if (arg === "--quality") {
       args.quality = Number(argv[++index]);
+    } else if (arg === "--card") {
+      args.cardIds.add(String(argv[++index] || "").trim());
     } else if (arg === "--force") {
       args.force = true;
     } else if (arg === "--help" || arg === "-h") {
@@ -46,6 +52,7 @@ function usage() {
   return [
     "Usage:",
     "  node tools/generate_web_art.mjs [--width 960] [--quality 76] [--force]",
+    "  node tools/generate_web_art.mjs --card ADV-035 --force",
     "",
     "Creates WebP files under web_app/assets/images/card_art_webp/.",
     "Original PNG files under web_app/assets/images/card_art/ are kept for print/card production.",
@@ -126,6 +133,21 @@ function updateRecord(records, idKey, id, webArtPath, collectionName) {
   if (record) record.webArtPath = webArtPath;
 }
 
+function buildSharpPipeline(sharp, sourcePath, image, args) {
+  const customCrop = customWebCrops[image.cardId];
+  const base = sharp(sourcePath).rotate();
+  if (!customCrop) {
+    return base.resize({ width: args.width, withoutEnlargement: true });
+  }
+  return base.resize({
+    width: args.width,
+    height: Math.round(args.width / customCrop.aspectRatio),
+    fit: "cover",
+    position: customCrop.gravity,
+    withoutEnlargement: true,
+  });
+}
+
 async function syncDataFiles(generated) {
   const imagesPath = path.join(webRoot, "cards", "images.json");
   const imagesJson = await readJson(imagesPath);
@@ -175,6 +197,7 @@ async function main() {
 
   for (const image of images || []) {
     if (!image.artPath) continue;
+    if (args.cardIds.size && !args.cardIds.has(image.cardId)) continue;
     const sourcePath = path.join(webRoot, image.artPath);
     const webArtPath = webPathForArt(image.artPath);
     if (!webArtPath) continue;
@@ -197,9 +220,7 @@ async function main() {
       }
     }
 
-    await sharp(sourcePath)
-      .rotate()
-      .resize({ width: args.width, withoutEnlargement: true })
+    await buildSharpPipeline(sharp, sourcePath, image, args)
       .webp({ quality: args.quality, effort: 5 })
       .toFile(outputPath);
     const outputStat = await fs.stat(outputPath);

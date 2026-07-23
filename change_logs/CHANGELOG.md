@@ -1,6 +1,9 @@
 ﻿# Changelog
 
 ## 2026-07-23
+- `ADV-035 「暁光」アリア` のWeb表示用WebPを、紙カード用PNGを保持したまま上部中心の横長クロップで再生成。`tools/generate_web_art.mjs` にカード単位の `--card` 指定と個別クロップ設定を追加し、今後の個別WebP調整を再現できるよう変更。
+- アプリ起動時に自動でゲーム開始していた挙動を修正。ゲーム開始ボタンを押すまでは山札・市場・手札を生成せず、準備中の案内だけを表示するよう変更。
+- 情報収集などの選択モーダルからカード詳細を開いたとき、詳細モーダルが背面に隠れる問題を修正。カード詳細モーダルを他の処理モーダルより前面に表示するよう調整。
 - Webアプリ用の画像軽量化を追加。紙カード用PNGは `web_app/assets/images/card_art/` に残し、Web表示用WebPを `web_app/assets/images/card_art_webp/` に198枚生成。カードデータに `webArtPath` を追加し、アプリ表示はWebP優先・PNGフォールバックに変更。
 - 画像軽量化スクリプト `tools/generate_web_art.mjs` と運用メモ `docs/image_optimization.md` を追加。今回の変換ではカード画像が約531.67MBから約20.39MBになり、約511.28MB削減。
 - WebP配信用に `web_app/server.mjs` のMIME定義と静的アセットキャッシュを調整。Render本番では変換用依存を入れないようBuild Commandを `npm install --omit=dev` に変更。
