@@ -1,0 +1,32 @@
+{
+  "bundle": "boardgame_web_portable",
+  "portable": true,
+  "open": "index.html",
+  "outputs": {
+    "adventurers.json": {
+      "count": 51,
+      "sheet": "冒険者カード"
+    },
+    "operations.json": {
+      "count": 47,
+      "sheet": "運営カード"
+    },
+    "guilds.json": {
+      "count": 11,
+      "sheet": "ギルドカード"
+    },
+    "quests.json": {
+      "count": 36,
+      "sheet": "クエストカード"
+    },
+    "dangers.json": {
+      "count": 52,
+      "sheet": "危険カード"
+    },
+    "images.json": {
+      "count": 197,
+      "sheet": "画像管理"
+    }
+  },
+  "duplicateIds": {}
+}

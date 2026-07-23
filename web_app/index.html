@@ -1,0 +1,289 @@
+﻿<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ボードゲーム Webテスト</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="appHeader">
+      <div>
+        <h1>ボードゲーム Webテスト</h1>
+        <p id="summary">カード一覧と半自動プレイを確認できます</p>
+      </div>
+      <nav class="modeTabs" aria-label="表示切替">
+        <button class="tabButton active" type="button" data-view="viewer">カード一覧</button>
+        <button class="tabButton" type="button" data-view="game">半自動プレイ</button>
+        <button class="tabButton" type="button" data-view="effect">効果テスト</button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="view active" id="viewerView">
+        <div class="toolbar">
+          <input id="searchInput" type="search" placeholder="カード名・ID・効果で検索" />
+          <select id="typeFilter" aria-label="カード種別">
+            <option value="all">すべて</option>
+            <option value="adventurer">冒険者</option>
+            <option value="operation">運営</option>
+            <option value="guild">ギルド</option>
+            <option value="quest">クエスト</option>
+            <option value="danger">危険</option>
+          </select>
+          <select id="rankFilter" aria-label="ランク">
+            <option value="all">全ランク</option>
+            <option value="D">D</option>
+            <option value="C">C</option>
+            <option value="B">B</option>
+            <option value="A">A</option>
+            <option value="S">S</option>
+          </select>
+          <select id="dangerAutomationFilter" aria-label="危険処理">
+            <option value="all">危険処理すべて</option>
+          </select>
+        </div>
+        <section class="stats" id="stats"></section>
+        <section class="cardGrid" id="cardGrid"></section>
+      </section>
+
+      <section class="view" id="gameView">
+        <div class="gameHeader">
+          <div class="gamePrimaryActions">
+            <label class="playerCountControl" for="playerCountSelect">
+              <span>人数</span>
+              <select id="playerCountSelect" aria-label="プレイヤー人数">
+                <option value="2">2人</option>
+                <option value="3">3人</option>
+                <option value="4" selected>4人</option>
+              </select>
+            </label>
+            <button class="primaryButton" type="button" id="newGameButton">ゲーム開始</button>
+          </div>
+          <div class="counterStrip" id="gameCounters"></div>
+          <button class="endTurnButton" type="button" id="endTurnButton">ターン終了</button>
+          <details class="gameDetailPanel">
+            <summary>詳細</summary>
+            <div class="gameDetailContent">
+              <div class="counterStrip detailCounterStrip" id="gameDetailCounters"></div>
+              <div class="onlinePanel" id="onlinePanel">
+                <strong>オンライン</strong>
+                <input type="text" id="onlineRoomInput" placeholder="ルームID" aria-label="ルームID">
+                <select id="onlineSeatSelect" aria-label="席">
+                  <option value="0">P1</option>
+                  <option value="1">P2</option>
+                  <option value="2">P3</option>
+                  <option value="3">P4</option>
+                  <option value="spectator">観戦</option>
+                </select>
+                <button type="button" id="onlineCreateButton">作成</button>
+                <button type="button" id="onlineJoinButton">参加</button>
+                <button type="button" id="onlineLeaveButton">切断</button>
+                <span id="onlineStatus">未接続</span>
+                <span id="onlineSeats" class="onlineSeats"></span>
+              </div>
+              <div class="buttonRow">
+                <button type="button" id="boardFocusToggleButton">盤面最大化</button>
+                <button type="button" id="onlineLaunchButton">起動</button>
+              </div>
+            </div>
+          </details>
+          <div class="onlineAnnouncement hidden" id="onlineAnnouncement" aria-live="polite"></div>
+        </div>
+
+        <section class="gameLayout">
+          <div class="zone playerZone">
+            <div class="zoneHeader">
+              <h2>プレイヤー</h2>
+            </div>
+            <div id="playersArea"></div>
+          </div>
+
+          <div class="zone handZone">
+            <div class="zoneHeader">
+              <h2>手札</h2>
+            </div>
+            <div class="slotGrid hand" id="handArea"></div>
+          </div>
+
+          <div class="zone questZone">
+            <div class="zoneHeader">
+              <h2>クエスト</h2>
+            </div>
+            <div class="slotGrid three" id="gamePublicQuests"></div>
+          </div>
+
+          <div class="zone marketZone">
+            <div class="zoneHeader">
+              <h2>市場</h2>
+              <div class="buttonRow">
+                <button type="button" id="openMarketAssistButton">市場一覧</button>
+                <button type="button" id="refreshGameMarketButton">市場1枚更新</button>
+              </div>
+            </div>
+            <div class="slotGrid market" id="gameMarket"></div>
+          </div>
+
+          <div class="zone resultZone">
+            <div class="zoneHeader">
+              <h2>判定 / 効果確認</h2>
+            </div>
+            <div id="gameResult"></div>
+          </div>
+
+          <div class="zone logZone">
+            <div class="zoneHeader">
+              <h2>ログ</h2>
+              <button type="button" id="clearGameLogButton">クリア</button>
+            </div>
+            <ol class="eventLog" id="gameLog"></ol>
+          </div>
+        </section>
+      </section>
+
+      <section class="view" id="effectView">
+        <section class="effectLayout">
+          <div class="zone">
+            <div class="zoneHeader">
+              <h2>条件</h2>
+              <button class="primaryButton" type="button" id="evaluateButton">判定</button>
+            </div>
+            <div class="formStack">
+              <label>
+                クエスト
+                <select id="effectQuestSelect"></select>
+              </label>
+              <label>
+                危険カード
+                <select id="effectDangerSelect"></select>
+              </label>
+              <label>
+                検証メモ
+                <textarea id="effectNote" rows="5" placeholder="処理に迷った点、強すぎる効果、調整案など"></textarea>
+              </label>
+            </div>
+          </div>
+
+          <div class="zone">
+            <div class="zoneHeader">
+              <h2>パーティ</h2>
+              <div class="buttonRow">
+                <button type="button" id="randomPartyButton">ランダム</button>
+                <button type="button" id="clearPartyButton">クリア</button>
+              </div>
+            </div>
+            <div class="partyControls">
+              <select id="adventurerSelect"></select>
+              <button type="button" id="addAdventurerButton">追加</button>
+            </div>
+            <div class="partyList" id="partyList"></div>
+          </div>
+
+          <div class="zone resultZone">
+            <div class="zoneHeader">
+              <h2>判定結果</h2>
+              <button type="button" id="recordEffectLogButton">結果をログへ</button>
+            </div>
+            <div id="effectResult"></div>
+          </div>
+
+          <div class="zone">
+            <div class="zoneHeader">
+              <h2>効果テストログ</h2>
+              <button type="button" id="clearEffectLogButton">クリア</button>
+            </div>
+            <ol class="eventLog" id="effectLog"></ol>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <template id="cardTemplate">
+      <article class="cardItem">
+        <div class="cardTop">
+          <span class="typeBadge"></span>
+          <span class="rankBadge"></span>
+        </div>
+        <h2></h2>
+        <p class="cardId"></p>
+        <dl class="meta"></dl>
+        <p class="effect"></p>
+      </article>
+    </template>
+
+    <div class="modalOverlay hidden" id="questModal" role="dialog" aria-modal="true" aria-labelledby="questModalTitle">
+      <div class="questModalPanel">
+        <div class="modalHeader">
+          <h2 id="questModalTitle">クエスト処理</h2>
+          <button type="button" id="closeQuestModalButton">閉じる</button>
+        </div>
+        <div id="questModalBody"></div>
+      </div>
+    </div>
+
+    <div class="modalOverlay hidden" id="cardDetailModal" role="dialog" aria-modal="true" aria-labelledby="cardDetailTitle">
+      <div class="cardDetailPanel">
+        <div class="modalHeader">
+          <h2 id="cardDetailTitle">カード詳細</h2>
+          <button type="button" id="closeCardDetailButton">閉じる</button>
+        </div>
+        <div id="cardDetailBody"></div>
+      </div>
+    </div>
+
+    <div class="modalOverlay hidden" id="marketAssistModal" role="dialog" aria-modal="true" aria-labelledby="marketAssistTitle">
+      <div class="marketAssistPanel">
+        <div class="modalHeader">
+          <div>
+            <h2 id="marketAssistTitle">市場一覧</h2>
+            <p id="marketAssistSummary"></p>
+          </div>
+          <button type="button" id="closeMarketAssistButton">閉じる</button>
+        </div>
+        <div class="marketAssistGrid" id="marketAssistBody"></div>
+      </div>
+    </div>
+
+    <div class="modalOverlay hidden" id="handAssistModal" role="dialog" aria-modal="true" aria-labelledby="handAssistTitle">
+      <div class="handAssistPanel">
+        <div class="modalHeader">
+          <div>
+            <h2 id="handAssistTitle">手札一覧</h2>
+            <p id="handAssistSummary"></p>
+          </div>
+          <button type="button" id="closeHandAssistButton">閉じる</button>
+        </div>
+        <div class="handAssistGrid" id="handAssistBody"></div>
+      </div>
+    </div>
+
+    <div class="modalOverlay hidden" id="operationChoiceModal" role="dialog" aria-modal="true" aria-labelledby="operationChoiceTitle">
+      <div class="operationChoicePanel">
+        <div class="modalHeader">
+          <div>
+            <h2 id="operationChoiceTitle">運営効果処理</h2>
+            <p id="operationChoiceSummary"></p>
+          </div>
+          <button type="button" id="closeOperationChoiceButton">閉じる</button>
+        </div>
+        <div id="operationChoiceBody"></div>
+      </div>
+    </div>
+
+    <div class="modalOverlay hidden" id="interferenceShieldModal" role="dialog" aria-modal="true" aria-labelledby="interferenceShieldTitle">
+      <div class="interferenceShieldPanel">
+        <div class="modalHeader">
+          <div>
+            <h2 id="interferenceShieldTitle">妨害無効</h2>
+            <p id="interferenceShieldSummary"></p>
+          </div>
+          <button type="button" id="closeInterferenceShieldButton">閉じる</button>
+        </div>
+        <div id="interferenceShieldBody"></div>
+      </div>
+    </div>
+
+    <script src="./data.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>

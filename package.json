@@ -1,0 +1,13 @@
+{
+  "name": "boardgame-project-latest",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node web_app/server.mjs",
+    "check": "node --check web_app/app.js && node --check web_app/server.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
